@@ -1,0 +1,148 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Curso from "@components/Curso.astro";
+import EstudianteItem from "@components/estudiante/EstudianteItem.astro";
+
+import {
+  ESPECIALIDADES,
+  DOCENTE_ESPECIALIDAD,
+  ESTUDIANTES,
+  IDocenteEspecialidad,
+  IDocente
+} from "@interfaces/datatypes";
+
+export async function getStaticPaths() {
+  return ESPECIALIDADES.map((especialidad) => {
+    return {
+      params: { id: especialidad.id },
+      props: { especialidad },
+    };
+  });
+}
+
+interface Props {
+  id: number
+}
+
+const { id } = Astro.params;
+const { especialidad } = Astro.props;
+
+const teachers = DOCENTE_ESPECIALIDAD.find((esp: IDocenteEspecialidad) => esp.id == id);
+
+const getEstudiantesByDocenteId = (docenteId: number) => {
+  return (
+    ESTUDIANTES.find((estudiante) => estudiante.id == docenteId) || {
+      estudiantes: [],
+    }
+  );
+};
+---
+
+<BaseLayout title={especialidad.title}>
+  {
+    teachers!.docentes.map((docente: IDocente) => (
+      <>
+        <Curso docente={docente}>
+          {getEstudiantesByDocenteId(docente.id).estudiantes.map(
+            (estudiante, index) => (
+              <EstudianteItem
+                estudiante={estudiante}
+                addBackground={(index + 1) % 2 != 0}
+              />
+            ),
+          )}
+        </Curso>
+        <br />
+      </>
+    ))
+  }
+</BaseLayout>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.1/firebase-app.js";
+  import {
+    getDatabase,
+    ref,
+    onValue,
+    update,
+  } from "https://www.gstatic.com/firebasejs/10.12.1/firebase-database.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDMqMR1VQjtzZQqqTUvPak0or8goZhQphk",
+    authDomain: "bth-san-julian-e1397.firebaseapp.com",
+    databaseURL: "https://bth-san-julian-e1397-default-rtdb.firebaseio.com",
+    projectId: "bth-san-julian-e1397",
+    storageBucket: "bth-san-julian-e1397.appspot.com",
+    messagingSenderId: "236594009526",
+    appId: "1:236594009526:web:471ae96b4d8164cef55d17",
+    measurementId: "G-JX1ZPQE3NX",
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const database = getDatabase(app);
+
+  const onListener = () => {
+    const databaseName = document.title;
+    const dataRef = ref(database, `${databaseName}`);
+    onValue(dataRef, (snapshot) => {
+      const data = snapshot.val();
+      updateAssistance(data);
+    });
+  };
+
+  const updateAssistance = (data) => {
+    data.forEach((estudiante) => {
+      const onlineElement = document.querySelector(
+        `[data-registered="${estudiante.id}"]`,
+      );
+      const checkedElement = document.querySelector(
+        `[data-checkbox="${estudiante.id}"]`,
+      );
+
+      if (checkedElement && checkedElement.checked != estudiante.registered) {
+        checkedElement.checked = estudiante.registered;
+      }
+
+      if (onlineElement) {
+        let className = "offline";
+        if (estudiante.assistance == "P") {
+          className = "online";
+        }
+
+        if (estudiante.assistance == "A") {
+          className = "late";
+        }
+
+        const online = onlineElement.classList.item(1);
+        if (online != className) {
+          onlineElement.classList.remove("online", "offline", "late");
+          onlineElement.classList.add(className);
+        }
+      }
+    });
+  };
+
+  const updateRegistered = (userId: number, value: boolean) => {
+    const databaseName = document.title;
+    const userRef = ref(database, `${databaseName}/${userId}`);
+
+    update(userRef, { registered: value })
+      .then(() => {})
+      .catch((error: any) => {});
+  };
+
+  addEventListener("load", () => {
+    const estudiantesHTML = document.querySelectorAll("[type='checkbox']");
+    const estudiantes = Array.from(estudiantesHTML);
+
+    estudiantes.forEach((estudiante) => {
+      estudiante.addEventListener("change", (evt) => {
+        const id = evt.target.getAttribute("data-checkbox");
+        const value = evt.target.checked;
+        updateRegistered( Number(id) - 1, value);
+      });
+    });
+
+    onListener();
+  });
+</script>

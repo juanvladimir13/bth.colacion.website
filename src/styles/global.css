@@ -1,0 +1,113 @@
+:root {
+  --apple-50: #f0fdf3;
+  --apple-100: #ddfbe4;
+  --apple-200: #bdf5cc;
+  --apple-300: #89eca4;
+  --apple-400: #4eda75;
+  --apple-500: #24b34c;
+  --apple-600: #1a9f3f;
+  --apple-700: #187d35;
+  --apple-800: #18632e;
+  --apple-900: #165128;
+  --apple-950: #062d13;
+  --silver-50: #f7f7f7;
+  --silver-100: #ededed;
+  --silver-200: #dfdfdf;
+  --silver-300: #c7c7c7;
+  --silver-400: #adadad;
+  --silver-500: #999999;
+  --silver-600: #888888;
+  --silver-700: #7b7b7b;
+  --silver-800: #676767;
+  --silver-900: #545454;
+  --silver-950: #363636;
+  --white: #FFFFFF;
+  --black: #000000;
+
+  --margin-pc-container: 20px;
+  --padding-pc-container: 30px;
+  --margin-tablet-container: 15px;
+  --padding-tablet-container: 20px;
+  --width-tablet-container: 768px;
+  --width-pc-container: 992px;
+
+  --text-32: 2rem;
+  --text-30: 1.875rem;
+  --text-28: 1.8rem;
+  --text-26: 1.625rem;
+  --text-25: 1.6rem;
+  --text-24: 1.5rem;
+  --text-22: 1.375rem;
+  --text-20: 1.3rem;
+  --text-18: 1.1rem;
+  --text-base: 1rem;
+  --text-14: 0.875rem;
+  --text-12: 0.8rem;
+  --text-10: 0.6rem;
+  --text-8: 0.5rem;
+  --text-6: 0.4rem;
+  --text-5: 0.3rem;
+
+  --gap: 10px;
+  --gap-sm: 15px;
+  --gap-md: 20px;
+  --gap-lg: 40px;
+
+  --margin-sm: 15px;
+  --padding: 10px;
+
+  --margin-sm: 15px;
+  --padding-sm: 20px;
+
+  --margin-md: 15px;
+  --padding-md: 40px;
+
+  --margin-lg: 20px;
+  --padding-lg: 80px;
+
+  --margin-xl: 20px;
+  --padding-xl: 100px;
+
+  --width-md: 768px;
+  --width-lg: 992px;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+html {
+  box-sizing: border-box;
+  font-family: Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.online {
+  background-color: var(--apple-700);
+}
+
+.late {
+  background-color: red;
+}
+
+.offline {
+  background-color: var(--silver-200);
+}
+
+@media screen and (min-width: 479px) {}
+
+@media screen and (min-width: 575px) {}
+
+@media screen and (min-width: 767px) {}
+
+@media screen and (min-width: 993px) {}
+
+@media screen and (min-width: 1201px) {}

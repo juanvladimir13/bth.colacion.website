@@ -1,0 +1,51 @@
+---
+import { IEspecialidad } from "@interfaces/datatypes";
+
+interface Props {
+  especialidad: IEspecialidad;
+  index: number;
+  baseUrl: string;
+  addBackground?: boolean;
+}
+const { especialidad, index, baseUrl, addBackground = false } = Astro.props;
+const { id, nombre, cantTitulados } = especialidad;
+---
+
+<a
+  href={`${baseUrl}/${id}`}
+  class:list={["carrera-item ", { carreraBackground: addBackground }]}
+>
+  <p><span>{index}</span> {nombre}</p>
+  <span>{cantTitulados}</span>
+</a>
+
+<style>
+  .carrera-item {
+    height: 50px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 10px;
+    color: var(--apple-950);
+    border-radius: 8px;
+    border: 1px solid var(--silver-200);
+    margin-bottom: 10px;
+  }
+
+  .carreraBackground {
+    background-color: var(--silver-50);
+  }
+
+  .carrera-item > p {
+    font-size: var(--text-base);
+  }
+
+  .carrera-item > p > span {
+    font-size: var(--text-22);
+    padding: 0px 5px;
+  }
+
+  .carrera-item > span {
+  }
+</style>

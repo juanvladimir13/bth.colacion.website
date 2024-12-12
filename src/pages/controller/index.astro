@@ -1,0 +1,9 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Especialidades from "@components/especialidad/Especialidades.astro";
+import { ESPECIALIDADES } from "@interfaces/datatypes";
+---
+
+<BaseLayout>
+  <Especialidades especialidades={ESPECIALIDADES} baseUrl="/controller" />
+</BaseLayout>

@@ -1,0 +1,64 @@
+---
+import { IEstudiante } from "@interfaces/datatypes";
+interface Props {
+  estudiante: IEstudiante;
+  addBackground?: boolean;
+  online?: boolean;
+}
+
+const { estudiante, online = false, addBackground = false } = Astro.props;
+const { id, nombre, ue } = estudiante;
+
+const classEstado = online
+  ? "estudiante-estado online"
+  : "estudiante-estado offline";
+---
+
+<div class:list={["container", { addBackground: addBackground }]}>
+  <div class="estudiante">
+    <p class="estudiante-nombre">{nombre}</p>
+    <p class="estudiante-ue">{ue}</p>
+  </div>
+  <span class={classEstado} data-registered={id}></span>
+  <input type="checkbox" data-checkbox={id} />
+</div>
+
+<style>
+  .container {
+    height: 70px;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: grid;
+    grid-template-columns: 1fr 20px 20px;
+    column-gap: 5px;
+    align-items: center;
+  }
+
+  .addBackground {
+    background-color: var(--apple-50);
+  }
+
+  .estudiante-nombre {
+    color: var(--apple-950);
+    font-size: var(--text-20);
+    line-height: var(--text-20);
+    margin-bottom: 3px;
+  }
+
+  .estudiante-ue {
+    color: var(--silver-500);
+    font-size: var(--text-18);
+  }
+
+  .estudiante-estado {
+    width: 20px;
+    height: 20px;
+    background-blend-mode: normal;
+    border-radius: 10px;
+  }
+
+  div > input {
+    width: 18px;
+    height: 18px;
+  }
+</style>

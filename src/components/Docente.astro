@@ -1,0 +1,54 @@
+---
+import { IDocente } from "@interfaces/datatypes";
+
+interface Props {
+  docente: IDocente
+}
+
+const { docente } = Astro.props;
+const { nombre, paralelo } = docente;
+---
+
+<div>
+  <span class="titulo">Docente</span>
+  <span class="titulo-paralelo">Paralelo</span>
+  <p class="nombre">{nombre}</p>
+  <p class="paralelo">{paralelo}</p>
+</div>
+
+<style>
+  div {
+    padding: 3px 10px;
+    display: grid;
+    grid-template-columns: 1fr 55px;
+    column-gap: 5px;
+    align-items: center;
+    height: 65px;
+    border-radius: 8px;
+    border: 1px solid var(--silver-200);
+    margin-bottom: 10px;
+  }
+
+  .titulo,
+  .titulo-paralelo {
+    font-size: var(--text-base);
+    color: var(--silver-500);
+  }
+
+  .nombre {
+    font-size: var(--text-20);
+    color: var(--silver-700);
+    line-height: var(--text-20);
+    font-weight: 500;
+  }
+
+  .titulo-paralelo {
+    justify-self: center;
+  }
+
+  .paralelo {
+    font-size: var(--text-28);
+    color: var(--apple-950);
+    justify-self: center;
+  }
+</style>

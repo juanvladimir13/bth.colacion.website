@@ -1,0 +1,22 @@
+---
+import { IDocente } from "@interfaces/datatypes";
+import Docente from "./Docente.astro";
+
+interface Props {
+  docente: IDocente;
+}
+
+const { docente } = Astro.props;
+---
+
+<div class="curso-container">
+  <Docente docente={docente} />
+  <slot />
+</div>
+
+<style>
+  .curso-container {
+    padding: 0px var(--padding);
+    max-width: 425px;
+  }
+</style>
