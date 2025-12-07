@@ -7,7 +7,7 @@ interface Props {
 }
 
 const { estudiante, online = false, addBackground = false } = Astro.props;
-const { id, nombre, ue } = estudiante;
+const { id, nombres, apellidos, ue } = estudiante;
 
 const classEstado = online
   ? "estudiante-estado online"
@@ -16,11 +16,11 @@ const classEstado = online
 
 <div class:list={["estudiante-container", { addBackground: addBackground }]}>
   <div class="estudiante">
-    <p class="estudiante-nombre">{nombre}</p>
+    <p class="estudiante-nombre" id=`estudiante-nombre-${id}`>{apellidos} {nombres}</p>
     <p class="estudiante-ue">{ue}</p>
   </div>
   <span class={classEstado} data-registered={id}></span>
-  <input type="checkbox" data-checkbox={id} />
+  <input type="checkbox" id=`data-checkbox-${id}` />
 </div>
 
 <style>
@@ -56,6 +56,11 @@ const classEstado = online
     height: 20px;
     background-blend-mode: normal;
     border-radius: 10px;
+  }
+
+  .estudiante-through {
+    /*text-decoration: line-through;*/
+    color: var(--silver-500);
   }
 
   div > input {

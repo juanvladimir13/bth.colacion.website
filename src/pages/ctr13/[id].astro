@@ -1,9 +1,7 @@
 ---
-import {
-  ESPECIALIDADES,
-  DOCENTE_ESPECIALIDAD,
-  ESTUDIANTES
-} from "@datatypes/data";
+import ESPECIALIDADES from "@content/carreras.yml";
+import DOCENTE_ESPECIALIDAD from "@content/docente-especialidad.yml";
+import ESTUDIANTES from "@content/estudiantes.yml";
 
 import type {
   IDocenteEspecialidad,
@@ -34,16 +32,18 @@ const teachers = DOCENTE_ESPECIALIDAD.find(
   (esp: IDocenteEspecialidad) => esp.id == id,
 );
 const getEstudiantesByDocenteId = (docenteId: number) => {
-  return (
-    ESTUDIANTES.find((estudiante) => estudiante.id == docenteId) || {
-      estudiantes: [],
-    }
-  );
+  return {
+    estudiantes: ESTUDIANTES.filter(
+      (estudiante) => estudiante.curso_id === docenteId
+    ),
+  };
 };
 ---
 
 <BaseLayout title={especialidad.title}>
   <div class="container-fluid">
+    <h2 class="title">{especialidad.nombre}</h2>
+    <p class="subtitle">Orden de ingreso</p>
     {
       teachers!.docentes.map((docente: IDocente) => (
         <>
@@ -63,6 +63,21 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
     }
   </div>
 </BaseLayout>
+
+<style>
+  h2 {
+  margin: 0px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--green-950);
+  text-align: center;
+  font-size: var(--text-18);
+  font-weight: 300;
+  margin-bottom: 15px;
+}
+</style>
 
 <script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.1/firebase-app.js";
@@ -106,12 +121,13 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
   };
 
   const updateAssistance = (data) => {
-    data.forEach((estudiante) => {
+    for (const key in data) {
+      const estudiante = data[key];
       const assistancePuntual = document.querySelector(
-        `[data-puntual="${estudiante.id}"]`,
+        `[data-puntual="${key}"]`,
       );
       const assistanceAtrasado = document.querySelector(
-        `[data-atrasado="${estudiante.id}"]`,
+        `[data-atrasado="${key}"]`,
       );
 
       if (assistanceAtrasado && assistancePuntual) {
@@ -128,7 +144,7 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
           assistanceAtrasado.checked = true;
         }
       }
-    });
+    }
   };
 
   addEventListener("load", () => {
@@ -139,7 +155,7 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
       estudiante.addEventListener("change", (evt) => {
         const id = evt.target.getAttribute("data-id");
         const value = evt.target.value;
-        updateEstudiante(Number(id) - 1, value);
+        updateEstudiante(id, value);
       });
     });
 

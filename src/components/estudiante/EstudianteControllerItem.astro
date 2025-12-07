@@ -6,14 +6,13 @@ interface Props {
 }
 
 const { estudiante, addBackground = false } = Astro.props;
-const { id, nombre } = estudiante;
+const { id, nombres, apellidos } = estudiante;
 
 const elementId = `estudiante-${id}`;
 ---
 
 <div class:list={["estudiante-container", { addBackground: addBackground }]}>
-  <span class="index">{id}</span>
-  <p class="estudiante-nombre">{nombre}</p>
+  <p class="estudiante-nombre">{apellidos} {nombres}</p>
   <input
     type="radio"
     class="checkbox checkbox-puntual"
@@ -38,18 +37,13 @@ const elementId = `estudiante-${id}`;
     padding-left: 10px;
     padding-right: 10px;
     display: grid;
-    grid-template-columns: 30px 1fr 20px 20px;
+    grid-template-columns: 1fr 20px 20px;
     column-gap: 5px;
     align-items: center;
   }
 
   .addBackground {
     background-color: var(--apple-50);
-  }
-
-  .index {
-    font-size: var(--text-18);
-    color: var(--apple-950);
   }
 
   .estudiante-nombre {

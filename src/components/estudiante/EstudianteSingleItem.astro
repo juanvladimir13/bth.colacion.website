@@ -6,11 +6,11 @@ interface Props {
 }
 
 const { estudiante, addBackground = false } = Astro.props;
-const { nombre, ue } = estudiante;
+const { nombres, apellidos, ue } = estudiante;
 ---
 
 <div class:list={["estudiante-container", { addBackground: addBackground }]}>
-  <p class="estudiante-nombre">{nombre}</p>
+  <p class="estudiante-nombre">{apellidos} {nombres}</p>
   <p class="estudiante-ue">{ue}</p>
 </div>
 

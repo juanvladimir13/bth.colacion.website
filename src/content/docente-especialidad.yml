@@ -1,0 +1,90 @@
+- id: 1
+  especialidad: "SISTEMAS INFORMÁTICOS"
+  docentes:
+    - id: 11
+      nombre: "Lic. Luis Edmundo Mamani Paredez"
+      paralelo: "A"
+    - id: 12
+      nombre: "Lic. Elias Belmonte Chauca"
+      paralelo: "B"
+    - id: 13
+      nombre: "Lic. Silvina Mayerlin Velasquez Gutierrez"
+      paralelo: "C"
+    - id: 14
+      nombre: "Ing. Juan Vladimir Ramirez Flores"
+      paralelo: "D"
+    - id: 15
+      nombre: "Lic. Juan Martinez Mamani"
+      paralelo: "E"
+
+- id: 2
+  especialidad: "CONSTRUCCIÓN CIVIL"
+  docentes:
+    - id: 19
+      nombre: "Lic. Richard Vasquez Pérez"
+      paralelo: "A"
+
+- id: 3
+  especialidad: "CONTADURÍA GENERAL"
+  docentes:
+    - id: 26
+      nombre: "Lic. Luis Rimberto Yelma Cisneros"
+      paralelo: "A"
+    - id: 27
+      nombre: "Lic. Martha Colque Ali"
+      paralelo: "B"
+    - id: 69
+      nombre: "Lic. Teófilo Gabriel Camiño Santos"
+      paralelo: "C"
+
+- id: 4
+  especialidad: "ELECTRÓNICA"
+  docentes:
+    - id: 32
+      nombre: "Lic. Favio Esteban Suárez Pizarro"
+      paralelo: "A"
+    - id: 33
+      nombre: "Ing. Juan Marco Uño Cruz"
+      paralelo: "B"
+
+- id: 5
+  especialidad: "GASTRONOMÍA"
+  docentes:
+    - id: 43
+      nombre: "Lic. Dorcas Villarpando Diaz"
+      paralelo: "A"
+    - id: 44
+      nombre: "Lic. Arminda Albis Calizaya"
+      paralelo: "B"
+    - id: 45
+      nombre: "Lic. Carla Patricia Palenque Cazón"
+      paralelo: "C"
+    - id: 46
+      nombre: "Lic. Esther Tarifa Tarifa"
+      paralelo: "D"
+
+- id: 6
+  especialidad: "MECÁNICA AUTOMOTRIZ"
+  docentes:
+    - id: 56
+      nombre: "Lic. Ismael Zuna Condori"
+      paralelo: "A"
+    - id: 57
+      nombre: "Lic. Wilber Calderón Vallejos"
+      paralelo: "B"
+    - id: 58
+      nombre: "Tec. Alexander Ramos Diaz"
+      paralelo: "C"
+    - id: 59
+      nombre: "Tec. Rider Ramirez Alfonzo"
+      paralelo: "D"
+
+- id: 7
+  especialidad: "TEXTILES Y CONFECCIONES"
+  docentes:
+    - id: 65
+      nombre: "Lic. Evarista Diaz Vargas"
+      paralelo: "A"
+    - id: 66
+      nombre: "Lic. Marizol Segovia Cazón"
+      paralelo: "B"

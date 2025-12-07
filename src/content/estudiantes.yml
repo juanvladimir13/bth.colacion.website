@@ -1,0 +1,2737 @@
+---
+-
+    curso_id: 11
+    id: 190
+    nombres: Anabel
+    apellidos: Achucarro Masivi
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 184
+    nombres: Noemi Nicol
+    apellidos: Aricoma Mayta
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 185
+    nombres: Yeily Jhoany
+    apellidos: Azurduy Ribera
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 174
+    nombres: Ana Lizbeth
+    apellidos: Caceres Sanchez
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 193
+    nombres: Luis David
+    apellidos: Choque Diaz
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 192
+    nombres: Emily Abril
+    apellidos: Condori Lopez
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 176
+    nombres: Lucero Camile
+    apellidos: Cueto Mendo
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 177
+    nombres: Thais Candy
+    apellidos: Endara Zelaya
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 194
+    nombres: Bethel Anahi
+    apellidos: Equice Paico
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 191
+    nombres: Andrews
+    apellidos: Fernandez Cespedes
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 195
+    nombres: Ruth Roxana
+    apellidos: Franco Tinuco
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 189
+    nombres: Camilo
+    apellidos: Jimenez Guzman
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 188
+    nombres: Rubi
+    apellidos: Melgar Salazar
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 178
+    nombres: Roy
+    apellidos: Meriles Corma
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 197
+    nombres: Juan Pablo
+    apellidos: Perez Terrazas
+    ue: Enrique de Ossó III
+-
+    curso_id: 11
+    id: 180
+    nombres: Jhessica Evita
+    apellidos: Sullca Mamani
+    ue: Enrique de Ossó III
+-
+    curso_id: 11
+    id: 181
+    nombres: Lucas
+    apellidos: Terrazas Perez
+    ue: Enrique de Ossó III
+-
+    curso_id: 11
+    id: 196
+    nombres: Ani Yoli
+    apellidos: Vargas Morales
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 198
+    nombres: Dulce Nathalie
+    apellidos: Vasquez Garrado
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 199
+    nombres: Lineth Nayeli
+    apellidos: Villa Limachi
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 11
+    id: 183
+    nombres: Abigail
+    apellidos: Yucra Escalante
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 12
+    id: 222
+    nombres: Mariel Mayerly
+    apellidos: Alejandro Rodriguez
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 218
+    nombres: Nivar Alexis
+    apellidos: Alizares Molina
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 217
+    nombres: Aline
+    apellidos: Alvarado Saucedo
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 216
+    nombres: Wilian Brayan
+    apellidos: Arias Garcia
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 215
+    nombres: Kely
+    apellidos: Barrientos Juchani
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 214
+    nombres: Elin
+    apellidos: Cazon Medina
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 221
+    nombres: Gladis
+    apellidos: Chara Humanis
+    ue: Guillermo Jordán
+-
+    curso_id: 12
+    id: 212
+    nombres: Wilmer
+    apellidos: Escalera Cayo
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 211
+    nombres: Bruno Alexander
+    apellidos: Flores Rodriguez
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 200
+    nombres: Alexander
+    apellidos: Guzman Mamani
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 210
+    nombres: Marietta Patricia
+    apellidos: Leaños Caceres
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 219
+    nombres: Leonel
+    apellidos: Marcelo Quichu
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 12
+    id: 209
+    nombres: Lucas Gabriel
+    apellidos: Orellana Reyes
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 208
+    nombres: Jesus Adrian
+    apellidos: Ortiz Choquevillca
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 207
+    nombres: Alejandro
+    apellidos: Pinto Mercado
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 206
+    nombres: Mario Lucero
+    apellidos: Plasencia Avendaño
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 205
+    nombres: Abel
+    apellidos: Polares Pinto
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 204
+    nombres: Jhon Rhichar
+    apellidos: Poma Fernandez
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 203
+    nombres: Jhon Alex
+    apellidos: Puma Soto
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 202
+    nombres: Andrea
+    apellidos: Saldaña Aucachi
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 201
+    nombres: Anahi
+    apellidos: Vaca Picha
+    ue: Enrique de Ossó III
+-
+    curso_id: 12
+    id: 223
+    nombres: Diego Claret
+    apellidos: Vasquez Cruz
+    ue: Enrique de Ossó III
+-
+    curso_id: 13
+    id: 231
+    nombres: Yoselin Maite
+    apellidos: Alcivia Santos
+    ue: Patujú
+-
+    curso_id: 13
+    id: 237
+    nombres: Fabiana Nicole
+    apellidos: Arce Leandro
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 244
+    nombres: Sonia
+    apellidos: Caba Rojas
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 245
+    nombres: Wilson Saul
+    apellidos: Calderon Apaza
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 230
+    nombres: Ezequiel Octavio
+    apellidos: Cayampi Vicente
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 243
+    nombres: Mayker
+    apellidos: Choque Huaranca
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 232
+    nombres: Jessica Kelly
+    apellidos: Choque Rios
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 234
+    nombres: Reyna
+    apellidos: Diaz Llaveta
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 235
+    nombres: Franz Giovanni
+    apellidos: Flores Taboada
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 236
+    nombres: Yoselin Esmilda
+    apellidos: Guaman Mayta
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 227
+    nombres: Alex
+    apellidos: Hurtado Condori
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 226
+    nombres: Yandira
+    apellidos: Jimenez Mosua
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 2172
+    nombres: Jhaneth 
+    apellidos: Mamani Huisa
+    ue: Patujú
+-
+    curso_id: 13
+    id: 2174
+    nombres: Amine Nikol
+    apellidos: Mancilla Choque 
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 2173
+    nombres: Yhamine Nikol 
+    apellidos: Mancilla Choque 
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 224
+    nombres: Nilda
+    apellidos: Mollo Ramos
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 242
+    nombres: Deysi
+    apellidos: Navarro Cardozo
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 241
+    nombres: Jhumayliz
+    apellidos: Orosco Rojas
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 240
+    nombres: Noel
+    apellidos: Rivera Sanchez
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 229
+    nombres: Pablo Daniel
+    apellidos: Rodriguez Mamani
+    ue: Patujú
+-
+    curso_id: 13
+    id: 233
+    nombres: Maxiel
+    apellidos: Terrazas Mendia
+    ue: Patujú
+-
+    curso_id: 13
+    id: 239
+    nombres: Nelida Madai
+    apellidos: Vedia Caseres
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 13
+    id: 225
+    nombres: Maily Nelvis
+    apellidos: Villa Limachi
+    ue: Santa Clara
+-
+    curso_id: 13
+    id: 228
+    nombres: Gladymir
+    apellidos: Villca Guzman
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 13
+    id: 238
+    nombres: Luis Jhorlan
+    apellidos: Yucra Serrano
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 14
+    id: 12
+    nombres: Massiel
+    apellidos: Aguilar Alcibia
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 18
+    nombres: Shirley Tsaded
+    apellidos: Arce Peñaranda
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 13
+    nombres: Raul Daner
+    apellidos: Carvajal Sanchez
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 19
+    nombres: Estefany Arantxa
+    apellidos: Chiliquinga Cruz
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 1
+    nombres: Anibal Fernando
+    apellidos: Colque Iraña
+    ue: 12 de Abril
+-
+    curso_id: 14
+    id: 21
+    nombres: Luis Fernando
+    apellidos: Condo Copa
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 2166
+    nombres: Jerson
+    apellidos: Cordova Ance
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 3
+    nombres: Tommy Erick
+    apellidos: Delgadillo Claure
+    ue: El Progreso
+-
+    curso_id: 14
+    id: 20
+    nombres: Wagner
+    apellidos: Escalante Ayupe
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 17
+    nombres: Lucas Salvador
+    apellidos: Flores Pericon
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 10
+    nombres: Ahiyed Ayelen
+    apellidos: Garcia Vargas
+    ue: 12 de Abril
+-
+    curso_id: 14
+    id: 14
+    nombres: Juan Jose
+    apellidos: Gervacio Miranda
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 16
+    nombres: Michael Vagner
+    apellidos: Huaylla Aguilar
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 6
+    nombres: Valeria
+    apellidos: Huiri Mendez
+    ue: 12 de Abril
+-
+    curso_id: 14
+    id: 2
+    nombres: Leonel Matias
+    apellidos: Mamani Pacsi
+    ue: 12 de Abril
+-
+    curso_id: 14
+    id: 15
+    nombres: Fernanda
+    apellidos: Peña Vaca
+    ue: Enrique de Ossó III
+-
+    curso_id: 14
+    id: 22
+    nombres: Maicol
+    apellidos: Portillo Marquez
+    ue: José David Berríos
+-
+    curso_id: 14
+    id: 2165
+    nombres: Nezareth
+    apellidos: Ramos Ureña
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 14
+    id: 9
+    nombres: Haylen
+    apellidos: Rivera Bravo
+    ue: 12 de Abril
+-
+    curso_id: 14
+    id: 7
+    nombres: Carla Carolina
+    apellidos: Rojas Flores
+    ue: 12 de Abril
+-
+    curso_id: 14
+    id: 11
+    nombres: Maria Fernanda
+    apellidos: Trujillo Saldaña
+    ue: 12 de Abril
+-
+    curso_id: 14
+    id: 8
+    nombres: Jheydi
+    apellidos: Valencia Paita
+    ue: 12 de Abril
+-
+    curso_id: 14
+    id: 5
+    nombres: Marisol
+    apellidos: Zarate Sonabi
+    ue: 12 de Abril
+-
+    curso_id: 15
+    id: 263
+    nombres: Jhon Lee
+    apellidos: Ajaya Rojas
+    ue: Guillermo Jordán
+-
+    curso_id: 15
+    id: 262
+    nombres: Anabel
+    apellidos: Alcibia Medrano
+    ue: Guillermo Jordán
+-
+    curso_id: 15
+    id: 261
+    nombres: Ruth Leidy
+    apellidos: Arenas Flores
+    ue: Guillermo Jordán
+-
+    curso_id: 15
+    id: 260
+    nombres: Lisa Morelia
+    apellidos: Baron Alvarado
+    ue: Guillermo Jordán
+-
+    curso_id: 15
+    id: 2182
+    nombres: Mijael
+    apellidos: Bonifacio Condori
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 15
+    id: 249
+    nombres: Yessica
+    apellidos: Bustillos Llaveta
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 257
+    nombres: Anilda
+    apellidos: Choque Colque
+    ue: El Progreso
+-
+    curso_id: 15
+    id: 250
+    nombres: Nelicia
+    apellidos: Colque Nuñez
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 256
+    nombres: Milena
+    apellidos: Delgadillo Mendez
+    ue: El Progreso
+-
+    curso_id: 15
+    id: 2249
+    nombres: Yhadil Adilson
+    apellidos: Fernandez Camacho
+    ue: Guillermo Jordán
+-
+    curso_id: 15
+    id: 255
+    nombres: Linnet
+    apellidos: Flores Potosi
+    ue: El Progreso
+-
+    curso_id: 15
+    id: 254
+    nombres: Tania
+    apellidos: Juaniquina Masias
+    ue: El Progreso
+-
+    curso_id: 15
+    id: 251
+    nombres: Damaris Nicol
+    apellidos: Mamani Rivera
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 259
+    nombres: John Nahuel
+    apellidos: Martinez Quispe
+    ue: Guillermo Jordán
+-
+    curso_id: 15
+    id: 246
+    nombres: Shirley
+    apellidos: Mendoza Sacari
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 258
+    nombres: Marianna
+    apellidos: Miranda Rodriguez
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 15
+    id: 252
+    nombres: Noelia
+    apellidos: Nuñez Vela
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 247
+    nombres: Ruth Abigail
+    apellidos: Prañez Flores
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 267
+    nombres: Cristhian
+    apellidos: Ramos Ninaja
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 266
+    nombres: Yaneth
+    apellidos: Rivera Copa
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 265
+    nombres: Dilan Nestor
+    apellidos: Salvador Paredez
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 264
+    nombres: Carmen Rosa
+    apellidos: Siza Miranda
+    ue: José David Berríos
+-
+    curso_id: 15
+    id: 253
+    nombres: Jazmin Allison
+    apellidos: Yucra Duran
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 431
+    nombres: Marisol
+    apellidos: Aldana Marquez
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 434
+    nombres: Luz Marina
+    apellidos: Avalos Piñas
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 436
+    nombres: Erick
+    apellidos: Colque Jain
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 422
+    nombres: Anni Jhaseel
+    apellidos: Condori Cuestas
+    ue: José David Berríos
+-
+    curso_id: 19
+    id: 430
+    nombres: Adanael
+    apellidos: Condori Serrudo
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 418
+    nombres: Emanuel Reynaldo
+    apellidos: Coro Ortiz
+    ue: Enrique de Ossó III
+-
+    curso_id: 19
+    id: 419
+    nombres: Carlos Daniel
+    apellidos: Cortez Lopez
+    ue: Enrique de Ossó III
+-
+    curso_id: 19
+    id: 425
+    nombres: Mariana
+    apellidos: Flores Salvatierra
+    ue: José David Berríos
+-
+    curso_id: 19
+    id: 439
+    nombres: Jhudit Ayelen
+    apellidos: Gomez Manguta
+    ue: Guillermo Jordán
+-
+    curso_id: 19
+    id: 427
+    nombres: Yhimy
+    apellidos: Ledezma Acuña
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 437
+    nombres: Josue Yair
+    apellidos: Llanos Maiqui
+    ue: Guillermo Jordán
+-
+    curso_id: 19
+    id: 433
+    nombres: Miguel Angel
+    apellidos: Lopez Pinto
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 432
+    nombres: Jose Armando
+    apellidos: Mamani Mancilla
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 417
+    nombres: Jose David
+    apellidos: Pacsi Aguirre
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 19
+    id: 415
+    nombres: Cinthia
+    apellidos: Pecho Vedia
+    ue: Guillermo Jordán
+-
+    curso_id: 19
+    id: 435
+    nombres: Emanuel
+    apellidos: Perez Zeballos
+    ue: Guillermo Jordán
+-
+    curso_id: 19
+    id: 420
+    nombres: Vanesa Yesica
+    apellidos: Puma Camacho
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 19
+    id: 429
+    nombres: Misael
+    apellidos: Quino Huaylla
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 421
+    nombres: Ilce
+    apellidos: Quiroz Llanos
+    ue: Patujú
+-
+    curso_id: 19
+    id: 438
+    nombres: Maria Mercedes
+    apellidos: Ramirez Ignacio
+    ue: Guillermo Jordán
+-
+    curso_id: 19
+    id: 426
+    nombres: Freddy
+    apellidos: Rosado Lopez
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 428
+    nombres: Heiddy
+    apellidos: Sanches Navia
+    ue: 12 de Abril
+-
+    curso_id: 19
+    id: 424
+    nombres: Jose Fernando
+    apellidos: Serrano Caraballo
+    ue: José David Berríos
+-
+    curso_id: 19
+    id: 423
+    nombres: Melany Alison
+    apellidos: Vargas Choque
+    ue: José David Berríos
+-
+    curso_id: 19
+    id: 416
+    nombres: Jesus Reinaldo
+    apellidos: Zurita Beltran
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 26
+    id: 549
+    nombres: Shuliana
+    apellidos: Alvarez Quispe
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 533
+    nombres: Luis Fernando
+    apellidos: Angulo Mamani
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 530
+    nombres: Liseth Betty
+    apellidos: Borda Quispe
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 542
+    nombres: Ana Luisa
+    apellidos: Burgos Landivar
+    ue: Patujú
+-
+    curso_id: 26
+    id: 529
+    nombres: Jimena
+    apellidos: Cabrera Chambi
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 545
+    nombres: Graciela
+    apellidos: Caceres Rivera
+    ue: Patujú
+-
+    curso_id: 26
+    id: 540
+    nombres: Alex Fernando
+    apellidos: Condori Flores
+    ue: Patujú
+-
+    curso_id: 26
+    id: 527
+    nombres: Ander Jhens
+    apellidos: Coronel Flores
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 528
+    nombres: Heyddy Abigail
+    apellidos: Cruz Mendez
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 546
+    nombres: Yulenia
+    apellidos: Falon Huanca
+    ue: Patujú
+-
+    curso_id: 26
+    id: 531
+    nombres: Jhon Hailton
+    apellidos: Guzman Choque
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 537
+    nombres: Noemy
+    apellidos: Javier Zelaya
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 544
+    nombres: Jhonatan
+    apellidos: Llanos Cardenas
+    ue: Patujú
+-
+    curso_id: 26
+    id: 526
+    nombres: Gabriel
+    apellidos: Loza Arcibia
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 548
+    nombres: Isabel
+    apellidos: Maximo Ayala
+    ue: Patujú
+-
+    curso_id: 26
+    id: 539
+    nombres: Ingrid
+    apellidos: Noza Moreno
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 541
+    nombres: Yosselin Lisbeth
+    apellidos: Olmos Montaño
+    ue: Patujú
+-
+    curso_id: 26
+    id: 550
+    nombres: Eliana
+    apellidos: Quecaña Murillo
+    ue: 12 de Abril
+-
+    curso_id: 26
+    id: 535
+    nombres: Jhon Efrain
+    apellidos: Ramos Copa
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 547
+    nombres: Madelein Camila
+    apellidos: Rivera Martinez
+    ue: Patujú
+-
+    curso_id: 26
+    id: 536
+    nombres: Beatriz
+    apellidos: Rojas Andrade
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 532
+    nombres: Jesus Omar
+    apellidos: Roman Quichu
+    ue: Guillermo Jordán
+-
+    curso_id: 26
+    id: 585
+    nombres: Limz Marco
+    apellidos: Sanizo Cruz
+    ue: Guillermo Jordán
+-
+    curso_id: 27
+    id: 571
+    nombres: Esteban Franco
+    apellidos: Choque Dyck
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 27
+    id: 573
+    nombres: Josue Alexander
+    apellidos: Choque Ovando
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 27
+    id: 559
+    nombres: Ibeth
+    apellidos: Cruz Estrada
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 27
+    id: 555
+    nombres: Benjamin Zacarias
+    apellidos: Fuentes Flores
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 551
+    nombres: Liz Ailen
+    apellidos: Linez Huaranca
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 27
+    id: 2175
+    nombres: Sulema
+    apellidos: Llaveta Calle
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 27
+    id: 574
+    nombres: Luis Claudio
+    apellidos: Llaveta Zarate
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 27
+    id: 563
+    nombres: Jhojan Yoel
+    apellidos: Lopez Supepi
+    ue: El Progreso
+-
+    curso_id: 27
+    id: 558
+    nombres: Zulma
+    apellidos: Mamani Saavedra
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 27
+    id: 554
+    nombres: Diego Armando
+    apellidos: Mamani Yelma
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 565
+    nombres: Luz Madani
+    apellidos: Martinez Manguta
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 560
+    nombres: Maria Del Carmen
+    apellidos: Martinez Palacios
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 27
+    id: 564
+    nombres: Brenda
+    apellidos: Mercado Mojica
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 568
+    nombres: Richard
+    apellidos: Olivera Llaveta
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 567
+    nombres: Aron
+    apellidos: Palma Montaño
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 569
+    nombres: Jose Alexander
+    apellidos: Perez Olivera
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 556
+    nombres: Freddy
+    apellidos: Ramos Ignacio
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 561
+    nombres: Carla Dayana
+    apellidos: Rivera Calderon
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 552
+    nombres: Jose Armando
+    apellidos: Rivera Choque
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 557
+    nombres: Delicia
+    apellidos: Rivera Montero
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 553
+    nombres: Marco Antonio
+    apellidos: Sanchez Cordova
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 570
+    nombres: Freddy Stiven
+    apellidos: Socaño Ari
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 566
+    nombres: Joel Ivan
+    apellidos: Soto Sequeli
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 562
+    nombres: Mily Natalia
+    apellidos: Torrico Cespedes
+    ue: José David Berríos
+-
+    curso_id: 27
+    id: 572
+    nombres: Victor Hugo
+    apellidos: Vasquez Levito
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 32
+    id: 717
+    nombres: Luis Miguel
+    apellidos: Barrios Zeballos
+    ue: José David Berríos
+-
+    curso_id: 32
+    id: 707
+    nombres: Abigail
+    apellidos: Bellido Soto
+    ue: El Progreso
+-
+    curso_id: 32
+    id: 711
+    nombres: Jhon Jairo
+    apellidos: Claros Santos
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 32
+    id: 703
+    nombres: Daniel
+    apellidos: Copa Rodriguez
+    ue: Guillermo Jordán
+-
+    curso_id: 32
+    id: 708
+    nombres: Santiago
+    apellidos: Felix Taca
+    ue: El Progreso
+-
+    curso_id: 32
+    id: 704
+    nombres: Miguel Angel
+    apellidos: Huanca Saucedo
+    ue: Guillermo Jordán
+-
+    curso_id: 32
+    id: 1591
+    nombres: Cliver Gustavo
+    apellidos: Huarachi Paco
+    ue: Guillermo Jordán
+-
+    curso_id: 32
+    id: 712
+    nombres: Rodrigo
+    apellidos: Jimenez Chuve
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 32
+    id: 701
+    nombres: Pawel Fabricio
+    apellidos: Ledezma Salazar
+    ue: Enrique de Ossó III
+-
+    curso_id: 32
+    id: 705
+    nombres: Lidia
+    apellidos: Moscoso Moscoso
+    ue: Guillermo Jordán
+-
+    curso_id: 32
+    id: 718
+    nombres: Ruben Dario
+    apellidos: Nava Paco
+    ue: José David Berríos
+-
+    curso_id: 32
+    id: 713
+    nombres: Celena
+    apellidos: Quispe Rocha
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 32
+    id: 714
+    nombres: Jose Alejandro
+    apellidos: Rios Ayaviri
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 32
+    id: 709
+    nombres: Ayde
+    apellidos: Sanchez Navia
+    ue: El Progreso
+-
+    curso_id: 32
+    id: 719
+    nombres: Eydan Jhojan
+    apellidos: Siles Soliz
+    ue: José David Berríos
+-
+    curso_id: 32
+    id: 715
+    nombres: Miguel Lucas
+    apellidos: Timuco Lopez
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 32
+    id: 706
+    nombres: Jhennifer
+    apellidos: Torrez Bravo
+    ue: Guillermo Jordán
+-
+    curso_id: 32
+    id: 710
+    nombres: Ana Heiddy
+    apellidos: Torrico Garcia
+    ue: El Progreso
+-
+    curso_id: 32
+    id: 716
+    nombres: Isabel
+    apellidos: Viraca Quispe
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 32
+    id: 720
+    nombres: Yamil
+    apellidos: Zurita Condori
+    ue: José David Berríos
+-
+    curso_id: 33
+    id: 743
+    nombres: Ivan
+    apellidos: Alpiri Mariaca
+    ue: Patujú
+-
+    curso_id: 33
+    id: 734
+    nombres: Ronal Diego
+    apellidos: Aratea Chumacero
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 33
+    id: 744
+    nombres: Ronaldo
+    apellidos: Ayza Fernandez
+    ue: Santa Clara
+-
+    curso_id: 33
+    id: 742
+    nombres: Edwin
+    apellidos: Caceres Gervacio
+    ue: 12 de Abril
+-
+    curso_id: 33
+    id: 724
+    nombres: Rodrigo Heber
+    apellidos: Chauca Velasquez
+    ue: Guillermo Jordán
+-
+    curso_id: 33
+    id: 741
+    nombres: Luis Mario
+    apellidos: Colque Cuty
+    ue: Patujú
+-
+    curso_id: 33
+    id: 740
+    nombres: Daniel
+    apellidos: Cruz Mamani
+    ue: Patujú
+-
+    curso_id: 33
+    id: 739
+    nombres: Breydi
+    apellidos: Dominguez Mamani
+    ue: Patujú
+-
+    curso_id: 33
+    id: 738
+    nombres: Edgar
+    apellidos: Estrada Jarpa
+    ue: 12 de Abril
+-
+    curso_id: 33
+    id: 726
+    nombres: Jose Fernando
+    apellidos: Garcia Terceros
+    ue: Patujú
+-
+    curso_id: 33
+    id: 737
+    nombres: Xavi
+    apellidos: Huarachi Molle
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 33
+    id: 736
+    nombres: Eric Yamil
+    apellidos: Janco Zegarra
+    ue: Santa Clara
+-
+    curso_id: 33
+    id: 735
+    nombres: Jose Luis
+    apellidos: Kalli Paco
+    ue: 12 de Abril
+-
+    curso_id: 33
+    id: 733
+    nombres: Juan Rene
+    apellidos: Llanos Esteves
+    ue: Patujú
+-
+    curso_id: 33
+    id: 732
+    nombres: David
+    apellidos: Mendoza Ramos
+    ue: Patujú
+-
+    curso_id: 33
+    id: 722
+    nombres: Jose Manuel
+    apellidos: Montaño Humana
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 33
+    id: 731
+    nombres: Deisy Silvana
+    apellidos: Ribera Coronel
+    ue: 12 de Abril
+-
+    curso_id: 33
+    id: 745
+    nombres: Heytor
+    apellidos: Roman Perez
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 33
+    id: 730
+    nombres: Rodrigo
+    apellidos: Torrez Escalante
+    ue: Santa Clara
+-
+    curso_id: 43
+    id: 930
+    nombres: Bianka Dayana
+    apellidos: Arias Guazace
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 941
+    nombres: Aneth Veronica
+    apellidos: Calderon Salazar
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 921
+    nombres: Carlos Ignacio
+    apellidos: Candia Candia
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 932
+    nombres: Alejandro Leonel
+    apellidos:  Cespedes
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 939
+    nombres: Emily Paola
+    apellidos: Cespedes Alanis
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 928
+    nombres: Mily Aracely
+    apellidos: Cespedes Alcibia
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 934
+    nombres: Luis Fernando
+    apellidos: Coñaca Condori
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 943
+    nombres: Romina
+    apellidos: Cuellar Fernandez
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 935
+    nombres: Ander Shnaider
+    apellidos: Delgadillo Paz
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 927
+    nombres: Cecia
+    apellidos: Encinas Vargas
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 942
+    nombres: Lorena Araceli
+    apellidos: Flores Huarina
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 931
+    nombres: Andrea
+    apellidos: Gonzales Paredes
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 944
+    nombres: Edgar
+    apellidos: Iporre Paco
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 938
+    nombres: Jhamile
+    apellidos: Lopez Filigrana
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 936
+    nombres: Luis Daniel
+    apellidos: Martinez Santos
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 924
+    nombres: Yadiel
+    apellidos: Montaño Aymoro
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 940
+    nombres: Reily
+    apellidos: Montaño Cartagena
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 933
+    nombres: Mili Alicia
+    apellidos: Narvaez Avalos
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 926
+    nombres: Vania
+    apellidos: Ochoa Condori
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 925
+    nombres: Daniela
+    apellidos: Ochoa Montero
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 937
+    nombres: Yanitze Alejandra
+    apellidos: Peña Moralez
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 922
+    nombres: Ruth
+    apellidos: Tango Mallon
+    ue: El Progreso
+-
+    curso_id: 43
+    id: 929
+    nombres: Algelica Jholee
+    apellidos: Ugarte Cerrudo
+    ue: Enrique de Ossó III
+-
+    curso_id: 43
+    id: 923
+    nombres: Claudia
+    apellidos: Valeriano Canchi
+    ue: El Progreso
+-
+    curso_id: 44
+    id: 960
+    nombres: Irene
+    apellidos: Canaza Rodriguez
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 954
+    nombres: Gabi Jimena
+    apellidos: Colque Humana
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 948
+    nombres: Romy
+    apellidos: Eguez Huallpa
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 949
+    nombres: Lisbeth
+    apellidos: Fernandez Serrudo
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 952
+    nombres: Letty Esmeralda
+    apellidos: Fuentes Vidaurre
+    ue: Patujú
+-
+    curso_id: 44
+    id: 956
+    nombres: Jose Enrique
+    apellidos: Heredia Zurita
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 959
+    nombres: Anabel
+    apellidos: Hinojosa Incata
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 961
+    nombres: Brigney
+    apellidos: Ibarra Cabezas
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 963
+    nombres: Cristian
+    apellidos: Ibarra Cabezas
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 953
+    nombres: Luz Bella
+    apellidos: Kalisaya Amador
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 945
+    nombres: Melany Pilar
+    apellidos: Magne Ruiz
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 950
+    nombres: Daniel
+    apellidos: Mancilla Yucra
+    ue: El Progreso
+-
+    curso_id: 44
+    id: 951
+    nombres: Ronny Demetrio
+    apellidos: Mendez Ramirez
+    ue: Guillermo Jordán
+-
+    curso_id: 44
+    id: 957
+    nombres: Raimol Rodrigo
+    apellidos: Moreno Chambi
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 958
+    nombres: Mariana
+    apellidos: Orellana Jimenez
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 955
+    nombres: Magdiel
+    apellidos: Pinto Leon
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 946
+    nombres: Maria Jose
+    apellidos: Quintana Ramirez
+    ue: Patujú
+-
+    curso_id: 44
+    id: 964
+    nombres: Jose Alfredo
+    apellidos: Ramirez Vedia
+    ue: Patujú
+-
+    curso_id: 44
+    id: 947
+    nombres: Lisbeth
+    apellidos: Ramirez Vedia
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 44
+    id: 962
+    nombres: Amelia
+    apellidos: Torres Hilarion
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 45
+    id: 987
+    nombres: Wendy
+    apellidos: Callacopa Parra
+    ue: Guillermo Jordán
+-
+    curso_id: 45
+    id: 975
+    nombres: Natalia
+    apellidos: Campos Ramos
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 972
+    nombres: Genesis
+    apellidos: Eguez Mendoza
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 973
+    nombres: Jhomelin
+    apellidos: Eguez Mendoza
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 985
+    nombres: Noemi
+    apellidos: Flores Medrano
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 984
+    nombres: Robert Maiker
+    apellidos: Guareray Perez
+    ue: Guillermo Jordán
+-
+    curso_id: 45
+    id: 983
+    nombres: Jennifer
+    apellidos: Leon Gonzales
+    ue: Guillermo Jordán
+-
+    curso_id: 45
+    id: 981
+    nombres: Jhon Alex
+    apellidos: Mamani Felipe
+    ue: Guillermo Jordán
+-
+    curso_id: 45
+    id: 982
+    nombres: Alejandra
+    apellidos: Martinez Veliz
+    ue: Guillermo Jordán
+-
+    curso_id: 45
+    id: 966
+    nombres: Gema
+    apellidos: Medina Calle
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 980
+    nombres: Rossio
+    apellidos: Medoza Cruz
+    ue: Guillermo Jordán
+-
+    curso_id: 45
+    id: 971
+    nombres: Mayerlin
+    apellidos: Montalvo Mendoza
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 970
+    nombres: Lizbeth
+    apellidos: Pinto Poquechoque
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 978
+    nombres: Monica
+    apellidos: Quiroga Choque
+    ue: Guillermo Jordán
+-
+    curso_id: 45
+    id: 969
+    nombres: Nilda
+    apellidos: Ramos Huaytari
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 979
+    nombres: Jorge
+    apellidos: Salazar Flores
+    ue: Guillermo Jordán
+-
+    curso_id: 45
+    id: 968
+    nombres: Rosmery
+    apellidos: Valencia Gutierrez
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 967
+    nombres: Joel
+    apellidos: Valeriano Condori
+    ue: José David Berríos
+-
+    curso_id: 45
+    id: 977
+    nombres: Jeydi
+    apellidos: Vargas Vela
+    ue: Guillermo Jordán
+-
+    curso_id: 45
+    id: 976
+    nombres: Nehemias Nahun
+    apellidos: Villca Aldana
+    ue: Guillermo Jordán
+-
+    curso_id: 46
+    id: 997
+    nombres: Nahomi Katerin
+    apellidos: Alarcon Yavi
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 1011
+    nombres: Yessica
+    apellidos: Caero Marcelo
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 996
+    nombres: Nayeli
+    apellidos: Carlos Marcelo
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 1006
+    nombres: Marfa
+    apellidos: Carrizo Condori
+    ue: 12 de Abril
+-
+    curso_id: 46
+    id: 1008
+    nombres: Deysi
+    apellidos: Enriquez Mamani
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 1001
+    nombres: Yessica
+    apellidos: Fernandez Santos
+    ue: Santa Clara
+-
+    curso_id: 46
+    id: 1005
+    nombres: Jose Daniel
+    apellidos: Flores Ramos
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 1009
+    nombres: Maria Ines
+    apellidos: Gonzales Mico
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 992
+    nombres: Rosmery
+    apellidos: Muñoz Condo
+    ue: 12 de Abril
+-
+    curso_id: 46
+    id: 1007
+    nombres: Marilin
+    apellidos: Nina Santos
+    ue: 12 de Abril
+-
+    curso_id: 46
+    id: 990
+    nombres: Polhy Bitner
+    apellidos: Ortiz Vedia
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 991
+    nombres: Claudia
+    apellidos: Paicho Nicolas
+    ue: Santa Clara
+-
+    curso_id: 46
+    id: 1002
+    nombres: Jhasmin
+    apellidos: Pereira Andrade
+    ue: 12 de Abril
+-
+    curso_id: 46
+    id: 998
+    nombres: Kevin
+    apellidos: Quispe Mojica
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 994
+    nombres: Yenny
+    apellidos: Quispe Paredes
+    ue: 12 de Abril
+-
+    curso_id: 46
+    id: 989
+    nombres: Damaris
+    apellidos: Quispe Rojas
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 1000
+    nombres: Nathaly
+    apellidos: Rivero Abrego
+    ue: 12 de Abril
+-
+    curso_id: 46
+    id: 1004
+    nombres: Carola Liliana
+    apellidos: Saavedra Cuellar
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 46
+    id: 993
+    nombres: Jose Danner
+    apellidos: Socaño Urbano
+    ue: 12 de Abril
+-
+    curso_id: 46
+    id: 995
+    nombres: Heidy Yael
+    apellidos: Sonabi Duran
+    ue: 12 de Abril
+-
+    curso_id: 46
+    id: 1010
+    nombres: Ervin
+    apellidos: Vasques Campusano
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 1012
+    nombres: Jose Armando
+    apellidos: Viraca Choque
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 46
+    id: 999
+    nombres: Erik
+    apellidos: Yucra Aguilar
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 56
+    id: 1244
+    nombres: Jose Armando
+    apellidos: Aparicio Escalante
+    ue: El Progreso
+-
+    curso_id: 56
+    id: 1252
+    nombres: Roly Leandro
+    apellidos: Barbosa Guzman
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1238
+    nombres: Thiago Haniel
+    apellidos: Campos Cari
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1249
+    nombres: Erick Yamil
+    apellidos: Characayo Paco
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1245
+    nombres: Raul
+    apellidos: Chura Noguera
+    ue: Patujú
+-
+    curso_id: 56
+    id: 1251
+    nombres: Erwin Daniel
+    apellidos: Enriquez Iriarte
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1242
+    nombres: Luis Fernando
+    apellidos: Flores Choque
+    ue: 12 de Abril
+-
+    curso_id: 56
+    id: 1250
+    nombres: Jhilmar
+    apellidos: Flores Nava
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1253
+    nombres: Saul
+    apellidos: Gomez Condori
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1255
+    nombres: Ricki Maicol
+    apellidos: Gomez Jimenez
+    ue: 12 de Abril
+-
+    curso_id: 56
+    id: 1257
+    nombres: Abel Josue
+    apellidos: Gutierrez Arancibia
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1258
+    nombres: Jorge Luis
+    apellidos: Mamani Chavez
+    ue: 12 de Abril
+-
+    curso_id: 56
+    id: 1246
+    nombres: Kevin
+    apellidos: Moscoso Albino
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1239
+    nombres: Moises
+    apellidos: Ortuño Rodriguez
+    ue: 12 de Abril
+-
+    curso_id: 56
+    id: 1254
+    nombres: Esequiel
+    apellidos: Pucho Sanches
+    ue: 12 de Abril
+-
+    curso_id: 56
+    id: 1237
+    nombres: Ivan
+    apellidos: Quispe Caseres
+    ue: 12 de Abril
+-
+    curso_id: 56
+    id: 1247
+    nombres: Jose Luis
+    apellidos: Santos Garcia
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1248
+    nombres: Jose Armando
+    apellidos: Urbano Flores
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1243
+    nombres: Nestor Leonel
+    apellidos: Vallejos Moroco
+    ue: 12 de Abril
+-
+    curso_id: 56
+    id: 1240
+    nombres: David
+    apellidos: Vargas Estrada
+    ue: 12 de Abril
+-
+    curso_id: 56
+    id: 1256
+    nombres: Roberto Marcelo
+    apellidos: Vidal Mitha
+    ue: Enrique de Ossó III
+-
+    curso_id: 56
+    id: 1236
+    nombres: Noel
+    apellidos: Villca Martinez
+    ue: 12 de Abril
+-
+    curso_id: 56
+    id: 1241
+    nombres: Alexander
+    apellidos: Yelma Cisneros
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1277
+    nombres: Juan Gustavo
+    apellidos: Ayllon Condori
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 57
+    id: 1264
+    nombres: Miguel Angel
+    apellidos: Campos Arias
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1262
+    nombres: Jose Manuel
+    apellidos: Cardenas Alaca
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1281
+    nombres: Yamil
+    apellidos: Carrasco Arancibia
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1265
+    nombres: Roger Fabio
+    apellidos: Caseres Farfan
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1273
+    nombres: Maikol
+    apellidos: Cespedes Encinas
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 57
+    id: 1274
+    nombres: Chanel
+    apellidos: Chura Serrano
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1275
+    nombres: Rodrigo
+    apellidos: Condori Espinoza
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1268
+    nombres: Widen
+    apellidos: Cruz Gerbacio
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1278
+    nombres: Ruben
+    apellidos: Cruz Marcelo
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 57
+    id: 1269
+    nombres: Juan Gabriel
+    apellidos: Gervacio Salinas
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 57
+    id: 1263
+    nombres: Jeremy
+    apellidos: Gonzales Leon
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1272
+    nombres: Mainer
+    apellidos: Hinojosa Wira
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 57
+    id: 1259
+    nombres: Juan Rene
+    apellidos: Huallpa Soliz
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1261
+    nombres: Jorge
+    apellidos: Humanis Mamani
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1276
+    nombres: Gemuel
+    apellidos: Maiqui Perez
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1260
+    nombres: Juan Manuel
+    apellidos: Puma Huallpa
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1271
+    nombres: Nicolas Fayer
+    apellidos: Rivera Bravo
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 57
+    id: 1270
+    nombres: Jose Luis
+    apellidos: Solano Gomez
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1266
+    nombres: Moises
+    apellidos: Vargas Martinez
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1267
+    nombres: Ademir Manuel
+    apellidos: Vasquez Reyes
+    ue: Guillermo Jordán
+-
+    curso_id: 57
+    id: 1280
+    nombres: Luis Hernan
+    apellidos: Yucra Serrano
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 58
+    id: 1303
+    nombres: Jhon Keyner
+    apellidos: Albis Cabrera
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1285
+    nombres: Ismael
+    apellidos: Balanza Gonzales
+    ue: Patujú
+-
+    curso_id: 58
+    id: 1304
+    nombres: Jhon Edson
+    apellidos: Carata Zeballos
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1295
+    nombres: Josue Manuel
+    apellidos: Cespedes Contreras
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1298
+    nombres: Juan David
+    apellidos: Chambi Chura
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1301
+    nombres: Jose Armando
+    apellidos: Choque Pinto
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1296
+    nombres: Yerson
+    apellidos: Escobar Chino
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1290
+    nombres: Ruddy
+    apellidos: Fernandez Juchani
+    ue: Patujú
+-
+    curso_id: 58
+    id: 1299
+    nombres: Yhostin Yoan
+    apellidos: Flores Sejas
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1300
+    nombres: Jose Miguel
+    apellidos: Girba Flores
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1302
+    nombres: Riquelme
+    apellidos: Huanca Cabezas
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1286
+    nombres: Cristian Andres
+    apellidos: Huaranca Calizaya
+    ue: Patujú
+-
+    curso_id: 58
+    id: 1282
+    nombres: Andy Alexander
+    apellidos: Laime Arias
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1293
+    nombres: Jose Luis
+    apellidos: Leon Seron
+    ue: Enrique de Ossó III
+-
+    curso_id: 58
+    id: 1284
+    nombres: Adrian
+    apellidos: Llanos Carrillo
+    ue: Patujú
+-
+    curso_id: 58
+    id: 1291
+    nombres: Jhon Eduar
+    apellidos: Plata Rodas
+    ue: Patujú
+-
+    curso_id: 58
+    id: 1288
+    nombres: Exzon
+    apellidos: Puma Aldana
+    ue: Patujú
+-
+    curso_id: 58
+    id: 1297
+    nombres: Miguel
+    apellidos: Rivera Guevara
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1289
+    nombres: Josue
+    apellidos: Rojas Seron
+    ue: Patujú
+-
+    curso_id: 58
+    id: 1287
+    nombres: Deybi
+    apellidos: Salazar Barja
+    ue: Patujú
+-
+    curso_id: 58
+    id: 1294
+    nombres: Leonel
+    apellidos: Sandoval Duran
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1283
+    nombres: Luis Alejandro
+    apellidos: Wayer Espinosa
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 58
+    id: 1292
+    nombres: Jhojan Clisman
+    apellidos: Zelaya Vasquez
+    ue: Patujú
+-
+    curso_id: 59
+    id: 1314
+    nombres: Limber
+    apellidos: Calderon Tolavi
+    ue: José David Berríos
+-
+    curso_id: 59
+    id: 1324
+    nombres: Richar
+    apellidos: Cerezo Cruz
+    ue: Santa Clara
+-
+    curso_id: 59
+    id: 1313
+    nombres: Juan José
+    apellidos: Coca Rioja
+    ue: José David Berríos
+-
+    curso_id: 59
+    id: 1311
+    nombres: Juan Gabriel
+    apellidos: Cordova Corso
+    ue: José David Berríos
+-
+    curso_id: 59
+    id: 1327
+    nombres: Miguel Angel
+    apellidos: Escobar Frances
+    ue: Santa Clara
+-
+    curso_id: 59
+    id: 1315
+    nombres: Emilio
+    apellidos: Escobar Rivera
+    ue: Patujú
+-
+    curso_id: 59
+    id: 1316
+    nombres: Jose Luis
+    apellidos: Escobar Rivera
+    ue: Patujú
+-
+    curso_id: 59
+    id: 1312
+    nombres: Edwin
+    apellidos: Flores Pucho
+    ue: José David Berríos
+-
+    curso_id: 59
+    id: 1306
+    nombres: Mathias
+    apellidos: Gutierrez Escribes
+    ue: El Progreso
+-
+    curso_id: 59
+    id: 1323
+    nombres: Jhon
+    apellidos: Hurtado Tinta
+    ue: Santa Clara
+-
+    curso_id: 59
+    id: 1325
+    nombres: Herlan Felipe
+    apellidos: Montoya Cruz
+    ue: Santa Clara
+-
+    curso_id: 59
+    id: 1321
+    nombres: Efrain
+    apellidos: Morales Carvajal
+    ue: Santa Clara
+-
+    curso_id: 59
+    id: 1317
+    nombres: Cristian
+    apellidos: Ortiz Vargas
+    ue: Patujú
+-
+    curso_id: 59
+    id: 1305
+    nombres: Maria Rene
+    apellidos: Prada Villca
+    ue: Santa Clara
+-
+    curso_id: 59
+    id: 1307
+    nombres: Maikeel Gustavo
+    apellidos: Puma Condori
+    ue: El Progreso
+-
+    curso_id: 59
+    id: 1320
+    nombres: Francisco Ariel
+    apellidos: Ricaldi Martinez
+    ue: Santa Clara
+-
+    curso_id: 59
+    id: 1310
+    nombres: Leodan
+    apellidos: Rodriguez Colque
+    ue: José David Berríos
+-
+    curso_id: 59
+    id: 1322
+    nombres: Pedro Luis
+    apellidos: Rodriguez Flores
+    ue: Santa Clara
+-
+    curso_id: 59
+    id: 1318
+    nombres: Jose Luis
+    apellidos: Romero Oropeza
+    ue: Patujú
+-
+    curso_id: 59
+    id: 1309
+    nombres: Juan Manuel
+    apellidos: Rosales Claure
+    ue: El Progreso
+-
+    curso_id: 59
+    id: 1319
+    nombres: Jhon Rodrigo
+    apellidos: Zelaya Mamani
+    ue: Santa Clara
+-
+    curso_id: 65
+    id: 1518
+    nombres: Ross Mayerlin
+    apellidos: Castillo Espinoza
+    ue: El Progreso
+-
+    curso_id: 65
+    id: 1514
+    nombres: Jhelen
+    apellidos: Copa Camiño
+    ue: El Progreso
+-
+    curso_id: 65
+    id: 1497
+    nombres: Bel Damaris
+    apellidos: Gallardo Lovera
+    ue: Enrique de Ossó III
+-
+    curso_id: 65
+    id: 1504
+    nombres: Jhoysi Yessica
+    apellidos: Ibarra Janco
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 65
+    id: 1508
+    nombres: Axel
+    apellidos: Molle Garcia
+    ue: 12 de Abril
+-
+    curso_id: 65
+    id: 1509
+    nombres: Diana
+    apellidos: Ortega Rojas
+    ue: 12 de Abril
+-
+    curso_id: 65
+    id: 1503
+    nombres: Sara Bethel
+    apellidos: Porcel Mendoza
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 65
+    id: 1515
+    nombres: Nadelin
+    apellidos: Quispe Terceros
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 65
+    id: 1505
+    nombres: Vania
+    apellidos: Rodriguez Salvatierra
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 65
+    id: 1519
+    nombres: Jhon Wilder
+    apellidos: Ruiz Falon
+    ue: José David Berríos
+-
+    curso_id: 65
+    id: 1513
+    nombres: Giorgina
+    apellidos: Solares Rivero
+    ue: El Progreso
+-
+    curso_id: 65
+    id: 1507
+    nombres: Jose Andres
+    apellidos: Soliz Saonero
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 65
+    id: 1501
+    nombres: Rosalia
+    apellidos: Vallejos Torrico
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 65
+    id: 1496
+    nombres: Rider
+    apellidos: Vargas Lupaty
+    ue: Enrique de Ossó III
+-
+    curso_id: 65
+    id: 1498
+    nombres: Prissila
+    apellidos: Velasco Machado
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 65
+    id: 1506
+    nombres: Nicols
+    apellidos: Villegas Garcia
+    ue: Cnl. Ciro Mealla
+-
+    curso_id: 66
+    id: 1526
+    nombres: Mileidy Yhulian
+    apellidos: Calizaya Velasquez
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 66
+    id: 1524
+    nombres: Evelin Danitza
+    apellidos: Colque Quispe
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 66
+    id: 1527
+    nombres: Brenda Aracely
+    apellidos: Condori Laime
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 66
+    id: 1530
+    nombres: Raquel
+    apellidos: Cuellar Huarachi
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 66
+    id: 1525
+    nombres: Tatiana
+    apellidos: Escalante Vaca
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 66
+    id: 1532
+    nombres: Nelvi
+    apellidos: Guzman Peñaloza
+    ue: Guillermo Jordán
+-
+    curso_id: 66
+    id: 1534
+    nombres: Jimena
+    apellidos: Lomar Plasencia
+    ue: Santa Clara
+-
+    curso_id: 66
+    id: 1522
+    nombres: Fabiola
+    apellidos: Lopez Arias
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 66
+    id: 1535
+    nombres: Laura
+    apellidos: Lopez Montaño
+    ue: Santa Clara
+-
+    curso_id: 66
+    id: 1537
+    nombres: Séfora Itzel
+    apellidos: Mamani Cuiza
+    ue: Patujú
+-
+    curso_id: 66
+    id: 1536
+    nombres: Lizbeth
+    apellidos: Montero Reynaldes
+    ue: Patujú
+-
+    curso_id: 66
+    id: 1520
+    nombres: Stephany
+    apellidos: Ramos Ortega
+    ue: Guillermo Jordán
+-
+    curso_id: 66
+    id: 1528
+    nombres: Rosita Rosela
+    apellidos: Torrejon Jorge
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 66
+    id: 1529
+    nombres: Yandy Zaday
+    apellidos: Vargas Villca
+    ue: Juan Carlos Barrientos Pérez
+-
+    curso_id: 66
+    id: 1531
+    nombres: Denisse
+    apellidos: Vilte Perez
+    ue: Guillermo Jordán
+-
+    curso_id: 69
+    id: 593
+    nombres: Jose Armando
+    apellidos: Bonifas Gerbacio
+    ue: 12 de Abril
+-
+    curso_id: 69
+    id: 588
+    nombres: Manuel Matias
+    apellidos: Callapa Salinas
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 575
+    nombres: Jheidy
+    apellidos: Campos Nina
+    ue: El Progreso
+-
+    curso_id: 69
+    id: 589
+    nombres: Iveth Nayeli
+    apellidos: Cari Alcibia
+    ue: 12 de Abril
+-
+    curso_id: 69
+    id: 577
+    nombres: Diana Yamil
+    apellidos: Cervantes Cruz
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 579
+    nombres: Sheila Isabel
+    apellidos: Cespedes Reyes
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 596
+    nombres: Alejandra
+    apellidos: Chojllu Mojica
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 580
+    nombres: Misael Cristian
+    apellidos: Condoreno Huanca
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 597
+    nombres: Sharon Nykol
+    apellidos: Fernandez Guillen
+    ue: 12 de Abril
+-
+    curso_id: 69
+    id: 599
+    nombres: List Milet
+    apellidos: Fernandez Zarate
+    ue: El Progreso
+-
+    curso_id: 69
+    id: 576
+    nombres: Neisel Vanessa
+    apellidos: Flores Mamani
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 586
+    nombres: Santos Danilo
+    apellidos: Gallardo Vera
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 590
+    nombres: Tania Marilin
+    apellidos: Llanos Kama
+    ue: 12 de Abril
+-
+    curso_id: 69
+    id: 583
+    nombres: Jose Alfredo
+    apellidos: Lopez Maturano
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 595
+    nombres: Patricia Alejandra
+    apellidos: Maldonado Rocha
+    ue: 12 de Abril
+-
+    curso_id: 69
+    id: 584
+    nombres: Melany
+    apellidos: Mariscal Filigrana
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 2167
+    nombres: Mariana
+    apellidos: Moya Cespedes
+    ue: Patujú
+-
+    curso_id: 69
+    id: 592
+    nombres: Rosa Isabel
+    apellidos: Quispe Gutierrez
+    ue: Santa Clara
+-
+    curso_id: 69
+    id: 582
+    nombres: Melissa De La Caridad
+    apellidos: Robles Naranjo
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 578
+    nombres: Edgar
+    apellidos: Rojas Sahonero
+    ue: Enrique de Ossó III
+-
+    curso_id: 69
+    id: 598
+    nombres: Tony
+    apellidos: Rosado Justiniano
+    ue: Santa Clara
+-
+    curso_id: 69
+    id: 591
+    nombres: Iris
+    apellidos: Valda Cardozo
+    ue: Santa Clara
+-
+    curso_id: 69
+    id: 581
+    nombres: Jose Henry
+    apellidos: Velasco Cardozo
+    ue: Enrique de Ossó III

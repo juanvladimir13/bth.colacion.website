@@ -10,6 +10,20 @@ export const ESPECIALIDADES: IEspecialidad[] = [
   { id: 4, nombre: 'ELECTRÓNICA', title: 'electronica', cantidadTitulados: 51, estudiantes: 150 },
 ];
 
+export const UNIDADES_EDUCATIVAS: UnidadEducativa[] = [
+  { nombre: '12 DE ABRIL', estudiantes: 154 },
+  { nombre: 'CNL. CIRO MEALLA', estudiantes: 286 },
+  { nombre: 'DARÍO MAYSER', estudiantes: 40 },
+  { nombre: 'EL PROGRESO', estudiantes: 76 },
+  { nombre: 'ELIZARDO PÉREZ', estudiantes: 20 },
+  { nombre: 'ENRIQUE DE OSSO III', estudiantes: 281 },
+  { nombre: 'GUILLERMO JORDÁN', estudiantes: 208 },
+  { nombre: 'JOSÉ DAVID BERRIOS', estudiantes: 136 },
+  { nombre: 'JUAN CARLOS BARRIENTOS PÉREZ', estudiantes: 169 },
+  { nombre: 'PATUJÚ', estudiantes: 124 },
+  { nombre: 'SANTA CLARA', estudiantes: 68 }
+];
+
 export const DOCENTE_ESPECIALIDAD: IDocenteEspecialidad[] = [
   {
     id: 1,
@@ -158,20 +172,6 @@ export const DOCENTES: IDocentes[] = [
       "Lic. Roberto Guaranca Tinta",
     ],
   },
-];
-
-export const UNIDADES_EDUCATIVAS: UnidadEducativa[] = [
-  { nombre: '12 DE ABRIL', estudiantes: 154 },
-  { nombre: 'CNL. CIRO MEALLA', estudiantes: 286 },
-  { nombre: 'DARÍO MAYSER', estudiantes: 40 },
-  { nombre: 'EL PROGRESO', estudiantes: 76 },
-  { nombre: 'ELIZARDO PÉREZ', estudiantes: 20 },
-  { nombre: 'ENRIQUE DE OSSO III', estudiantes: 281 },
-  { nombre: 'GUILLERMO JORDÁN', estudiantes: 208 },
-  { nombre: 'JOSÉ DAVID BERRIOS', estudiantes: 136 },
-  { nombre: 'JUAN CARLOS BARRIENTOS PÉREZ', estudiantes: 169 },
-  { nombre: 'PATUJÚ', estudiantes: 124 },
-  { nombre: 'SANTA CLARA', estudiantes: 68 }
 ];
 
 export const ESTUDIANTES: IEstudiantes[] = [

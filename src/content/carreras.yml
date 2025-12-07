@@ -1,0 +1,35 @@
+- id: 1
+  nombre: "SISTEMAS INFORMÁTICOS"
+  title: "sistemas-informaticos"
+  cantidadTitulados: 114
+  estudiantes: 382
+- id: 6
+  nombre: "MECÁNICA AUTOMOTRIZ"
+  title: "mecanica"
+  cantidadTitulados: 89
+  estudiantes: 329
+- id: 5
+  nombre: "GASTRONOMÍA"
+  title: "gastronomia"
+  cantidadTitulados: 87
+  estudiantes: 332
+- id: 3
+  nombre: "CONTADURÍA GENERAL"
+  title: "contaduria"
+  cantidadTitulados: 71
+  estudiantes: 208
+- id: 4
+  nombre: "ELECTRÓNICA"
+  title: "electronica"
+  cantidadTitulados: 39
+  estudiantes: 122
+- id: 7
+  nombre: "TEXTILES Y CONFECCIONES"
+  title: "textiles"
+  cantidadTitulados: 31
+  estudiantes: 178
+- id: 2
+  nombre: "CONSTRUCCIÓN CIVIL"
+  title: "construccion"
+  cantidadTitulados: 25
+  estudiantes: 118
