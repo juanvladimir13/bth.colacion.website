@@ -1,5 +1,5 @@
 ---
-import { IEstudiante } from "@interfaces/datatypes";
+import type { IEstudiante } from "@datatypes/datatypes";
 interface Props {
   estudiante: IEstudiante;
   addBackground?: boolean;
@@ -14,7 +14,7 @@ const classEstado = online
   : "estudiante-estado offline";
 ---
 
-<div class:list={["container", { addBackground: addBackground }]}>
+<div class:list={["estudiante-container", { addBackground: addBackground }]}>
   <div class="estudiante">
     <p class="estudiante-nombre">{nombre}</p>
     <p class="estudiante-ue">{ue}</p>
@@ -24,7 +24,7 @@ const classEstado = online
 </div>
 
 <style>
-  .container {
+  .estudiante-container {
     height: 70px;
     padding-left: 10px;
     padding-right: 10px;
@@ -32,6 +32,7 @@ const classEstado = online
     grid-template-columns: 1fr 20px 20px;
     column-gap: 5px;
     align-items: center;
+    background-color: var(--silver-50);
   }
 
   .addBackground {

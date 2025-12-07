@@ -1,34 +1,19 @@
-export interface IEspecialidad {
-  id: number
-  nombre: string
-  title: string
-  cantidadTitulados: number
-}
+import type { IEspecialidad, IDocenteEspecialidad, IDocentes, UnidadEducativa, IEstudiantes } from "@datatypes/datatypes";
 
 export const ESPECIALIDADES: IEspecialidad[] = [
-  { id: 1, nombre: 'SISTEMAS INFORMÁTICOS', title: 'sistemas-informaticos', cantidadTitulados: 121 },
-  { id: 6, nombre: 'MECÁNICA AUTOMOTRIZ', title: 'mecanica', cantidadTitulados: 96 },
-  { id: 5, nombre: 'GASTRONOMÍA', title: 'gastronomia', cantidadTitulados: 99 },
-  { id: 7, nombre: 'TEXTILES Y CONFECCIONES', title: 'textiles', cantidadTitulados: 47 },
-  { id: 3, nombre: 'CONTADURÍA GENERAL', title: 'contaduria', cantidadTitulados: 49 },
-  { id: 2, nombre: 'CONSTRUCCIÓN CIVIL', title: 'construccion', cantidadTitulados: 25 },
-  { id: 4, nombre: 'ELECTRÓNICA', title: 'electronica', cantidadTitulados: 51 },
+  { id: 1, nombre: 'SISTEMAS INFORMÁTICOS', title: 'sistemas-informaticos', cantidadTitulados: 121, estudiantes: 363 },
+  { id: 6, nombre: 'MECÁNICA AUTOMOTRIZ', title: 'mecanica', cantidadTitulados: 96, estudiantes: 313 },
+  { id: 5, nombre: 'GASTRONOMÍA', title: 'gastronomia', cantidadTitulados: 99, estudiantes: 314 },
+  { id: 7, nombre: 'TEXTILES Y CONFECCIONES', title: 'textiles', cantidadTitulados: 47, estudiantes: 166 },
+  { id: 3, nombre: 'CONTADURÍA GENERAL', title: 'contaduria', cantidadTitulados: 49, estudiantes: 184 },
+  { id: 2, nombre: 'CONSTRUCCIÓN CIVIL', title: 'construccion', cantidadTitulados: 25, estudiantes: 102 },
+  { id: 4, nombre: 'ELECTRÓNICA', title: 'electronica', cantidadTitulados: 51, estudiantes: 150 },
 ];
-
-export interface IDocente {
-  id: number
-  nombre: string
-  paralelo: string
-}
-
-export interface IDocenteEspecialidad {
-  id: number
-  docentes: IDocente[]
-}
 
 export const DOCENTE_ESPECIALIDAD: IDocenteEspecialidad[] = [
   {
     id: 1,
+    especialidad: 'SISTEMAS INFORMÁTICOS',
     docentes: [
       { id: 1, nombre: "Lic. Luis Edmundo Mamani Paredez", paralelo: "A" },
       { id: 2, nombre: "Lic. Elias Belmonte Chauca", paralelo: "B" },
@@ -39,12 +24,14 @@ export const DOCENTE_ESPECIALIDAD: IDocenteEspecialidad[] = [
   },
   {
     id: 2,
+    especialidad: 'CONSTRUCCIÓN CIVIL',
     docentes: [
       { id: 6, nombre: "Lic. Richard Vasquez Pérez", paralelo: "A" }
     ],
   },
   {
     id: 3,
+    especialidad: 'CONTADURÍA GENERAL',
     docentes: [
       { id: 7, nombre: "Lic. Luis Rimberto Yelma Cisneros", paralelo: "A" },
       { id: 8, nombre: "Lic. Martha Colque Ali", paralelo: "B" }
@@ -52,6 +39,7 @@ export const DOCENTE_ESPECIALIDAD: IDocenteEspecialidad[] = [
   },
   {
     id: 4,
+    especialidad: 'ELECTRÓNICA',
     docentes: [
       { id: 9, nombre: "Lic. Favio Esteban Suárez Pizarro", paralelo: "A" },
       { id: 10, nombre: "Ing. Juan Marco Uño Cruz", paralelo: "B" }
@@ -59,6 +47,7 @@ export const DOCENTE_ESPECIALIDAD: IDocenteEspecialidad[] = [
   },
   {
     id: 5,
+    especialidad: 'GASTRONOMÍA',
     docentes: [
       { id: 11, nombre: "Lic. Dorcas Villarpando Diaz", paralelo: "A" },
       { id: 12, nombre: "Lic. Arminda Albis Calizaya", paralelo: "B" },
@@ -68,6 +57,7 @@ export const DOCENTE_ESPECIALIDAD: IDocenteEspecialidad[] = [
   },
   {
     id: 6,
+    especialidad: 'MECÁNICA AUTOMOTRIZ',
     docentes: [
       { id: 15, nombre: "Lic. Ismael Zuna Condori", paralelo: "A" },
       { id: 16, nombre: "Lic. Wilber Calderón Vallejos", paralelo: "B" },
@@ -77,6 +67,7 @@ export const DOCENTE_ESPECIALIDAD: IDocenteEspecialidad[] = [
   },
   {
     id: 7,
+    especialidad: 'TEXTILES Y CONFECCIONES',
     docentes: [
       { id: 19, nombre: "Lic. Roberto Guaranca Tinta", paralelo: "A" },
       { id: 20, nombre: "Lic. Marizol Segovia Cazón", paralelo: "B" },
@@ -84,16 +75,104 @@ export const DOCENTE_ESPECIALIDAD: IDocenteEspecialidad[] = [
   },
 ];
 
-export interface IEstudiante {
-  id: number
-  nombre: string
-  ue: string
-}
+export const DOCENTES: IDocentes[] = [
+  {
+    id: 1,
+    especialidad: 'SISTEMAS INFORMÁTICOS',
+    docentes: [
+      "Lic. Eleuteria Rocha León",
+      "Lic. Maritza Huallpa",
+      "Lic. Elias Belmonte Chauca",
+      "Lic. Silvina Mayerlin Velasquez Gutierrez",
+      "Ing. Juan Vladimir Ramirez Flores",
+      "Lic. Juan Martinez Mamani",
+      "<strong>Coordinador</strong>",
+      "Lic. Luis Edmundo Mamani Paredez",
+    ],
+  },
+  {
+    id: 2,
+    especialidad: 'CONSTRUCCIÓN CIVIL',
+    docentes: [
+      "Lic. Wilber Castro",
+      "Lic. Yolanda Flores Bejarano",
+      "<strong>Coordinador</strong>",
+      "Lic. Richard Vasquez Pérez",
+    ],
+  },
+  {
+    id: 3,
+    especialidad: 'CONTADURÍA GENERAL',
+    docentes: [
+      "Lic. Teófilo Gabriel Camiño Santos",
+      "Lic. Luis Rimberto Yelma Cisneros",
+      "Lic. Martha Colque Ali",
+      "Lic. Pablo Vargas Duran",
+      "<strong>Coordinador</strong>",
+      "Lic. Pablo Vargas Duran",
+    ],
+  },
+  {
+    id: 4,
+    especialidad: 'ELECTRÓNICA',
+    docentes: [
+      "Tec. Fanny Landivar Burgos",
+      "Ing. Juan Marco Uño Cruz",
+      "<strong>Coordinador</strong>",
+      "Lic. Favio Esteban Suárez Pizarro",
+    ],
+  },
+  {
+    id: 5,
+    especialidad: 'GASTRONOMÍA',
+    docentes: [
+      "Lic. Rosell Adela Segovia Ramos",
+      "Lic. Fidel E. Zabaleta Nina Choque",
+      "Lic. Arminda Albis Calizaya",
+      "Lic. Carla Patricia Palenque Cazón",
+      "Lic. Esther Tarifa Tarifa",
+      "<strong>Coordinador</strong>",
+      "Lic. Dorcas Villarpando Diaz",
+    ],
+  },
+  {
+    id: 6,
+    especialidad: 'MECÁNICA AUTOMOTRIZ',
+    docentes: [
+      "Lic. Ruben Mamani Azurduy",
+      "Tec. Alexander Mamani Pachuri",
+      "Lic. Wilber Calderón Vallejos",
+      "Tec. Felipe Gonzales Condori",
+      "Tec. Rider Ramirez Alfonzo",
+      "<strong>Coordinador</strong>",
+      "Lic. Ismael Zuna Condori",
+    ],
+  },
+  {
+    id: 7,
+    especialidad: 'TEXTILES Y CONFECCIONES',
+    docentes: [
+      "Lic. Florinda Rodríguez Vargas",
+      "Lic. Marizol Segovia Cazón",
+      "<strong>Coordinador</strong>",
+      "Lic. Roberto Guaranca Tinta",
+    ],
+  },
+];
 
-export interface IEstudiantes {
-  id: number
-  estudiantes: IEstudiante[]
-}
+export const UNIDADES_EDUCATIVAS: UnidadEducativa[] = [
+  { nombre: '12 DE ABRIL', estudiantes: 154 },
+  { nombre: 'CNL. CIRO MEALLA', estudiantes: 286 },
+  { nombre: 'DARÍO MAYSER', estudiantes: 40 },
+  { nombre: 'EL PROGRESO', estudiantes: 76 },
+  { nombre: 'ELIZARDO PÉREZ', estudiantes: 20 },
+  { nombre: 'ENRIQUE DE OSSO III', estudiantes: 281 },
+  { nombre: 'GUILLERMO JORDÁN', estudiantes: 208 },
+  { nombre: 'JOSÉ DAVID BERRIOS', estudiantes: 136 },
+  { nombre: 'JUAN CARLOS BARRIENTOS PÉREZ', estudiantes: 169 },
+  { nombre: 'PATUJÚ', estudiantes: 124 },
+  { nombre: 'SANTA CLARA', estudiantes: 68 }
+];
 
 export const ESTUDIANTES: IEstudiantes[] = [
   { id: 6, estudiantes: [{ "id": 1, "nombre": "Apaza Choque Mayda", "ue": "12 De Abril" }, { "id": 2, "nombre": "Arroyo Caceres Marioli", "ue": "Juan Carlos Barrientos Perez" }, { "id": 3, "nombre": "Barja Renteria Alex Sandro", "ue": "Guillermo Jordan" }, { "id": 4, "nombre": "Braga Vaca Luany", "ue": "Cnl. Ciro Mealla" }, { "id": 5, "nombre": "Carmona Luna Yilmavys Agustina", "ue": "Enrique de Osso III" }, { "id": 6, "nombre": "Chaira Quispe Vidmar", "ue": "Santa Clara" }, { "id": 7, "nombre": "Condori Castillo Luis", "ue": "Enrique de Osso III" }, { "id": 8, "nombre": "Cruz Huarachi Sulma Maribel", "ue": "Santa Clara" }, { "id": 9, "nombre": "Flores Aycahuara Sergio", "ue": "Patuju" }, { "id": 10, "nombre": "Flores Calizaya Yessica", "ue": "Guillermo Jordan" }, { "id": 11, "nombre": "Gonzales Andrade Jhork Wilmar", "ue": "Guillermo Jordan" }, { "id": 12, "nombre": "Huarachi Carey Jesus David", "ue": "Santa Clara" }, { "id": 13, "nombre": "Mamani Layme Silveria", "ue": "Juan Carlos Barrientos Perez" }, { "id": 14, "nombre": "Mamani Villegas Lea", "ue": "Santa Clara" }, { "id": 15, "nombre": "Muñoz Claros Remberto", "ue": "Patuju" }, { "id": 16, "nombre": "Ortega Mancilla Yenifer Dayana", "ue": "Guillermo Jordan" }, { "id": 17, "nombre": "Pacsi Quecaña Grober Rolando", "ue": "Enrique de Osso III" }, { "id": 18, "nombre": "Placencia Copa Ervin Yandel", "ue": "Enrique de Osso III" }, { "id": 19, "nombre": "Quispe Guzman Jhon Maicoll", "ue": "Cnl. Ciro Mealla" }, { "id": 20, "nombre": "Rivera Camacho Javier", "ue": "Cnl. Ciro Mealla" }, { "id": 21, "nombre": "Vallejos Guevara Jhonn Jhenrri", "ue": "Guillermo Jordan" }, { "id": 22, "nombre": "Villalta Chaurara Priscila", "ue": "Patuju" }, { "id": 23, "nombre": "Zambrana Aucachi David", "ue": "Santa Clara" }, { "id": 24, "nombre": "Choque Gutierrez Luis Edwin", "ue": "Patuju" }, { "id": 25, "nombre": "Montes Mosquera Elizabeth", "ue": "Jose David Berrios" }] },
@@ -165,4 +244,24 @@ export const ESTUDIANTES: IEstudiantes[] = [
       { "id": 22, "nombre": "Algarañaz Jimenez Jhorgely", "ue": "Juan Carlos Barriento Pérez" }, { "id": 23, "nombre": "Castro Aguirre Yessica Yosselin", "ue": "Juan Carlos Barriento Pérez" }, { "id": 24, "nombre": "Choque Mansilla Victoria Argentina", "ue": "Juan Carlos Barriento Pérez" }, { "id": 25, "nombre": "Colque Quispe Shirley Yuliza", "ue": "Juan Carlos Barriento Pérez" }, { "id": 26, "nombre": "Flores Vedia Liz Jhaneth", "ue": "Juan Carlos Barriento Pérez" }, { "id": 27, "nombre": "Guaman Mayta Bryan Kevin", "ue": "Juan Carlos Barriento Pérez" }, { "id": 28, "nombre": "Huanaco Camacho Jorge Luis", "ue": "Juan Carlos Barriento Pérez" }, { "id": 29, "nombre": "Llaveta Condori Edemir Beymar", "ue": "Juan Carlos Barriento Pérez" }, { "id": 30, "nombre": "Maturano Jimenez Alexander", "ue": "Juan Carlos Barriento Pérez" }, { "id": 31, "nombre": "Pinto Mamani Juanito", "ue": "Juan Carlos Barriento Pérez" }, { "id": 32, "nombre": "Yucra Mamani Mary Luz", "ue": "Juan Carlos Barriento Pérez" }, { "id": 33, "nombre": "Laura Qyuipe Deysi", "ue": "Juan Carlos Barriento Pérez" }, { "id": 34, "nombre": "Pibo Rocha Eldy", "ue": "Juan Carlos Barriento Pérez" }, { "id": 35, "nombre": "Juaniquina Cuestas Yosselin", "ue": "El Progreso" }, { "id": 36, "nombre": "Rios Quecaña Helen", "ue": "El Progreso" }, { "id": 37, "nombre": "Rodriguez Fernandez Nayeli Abigail", "ue": "El Progreso" }, { "id": 38, "nombre": "Sanchez Gutierrez Nelsy", "ue": "El Progreso" }, { "id": 39, "nombre": "Tango Mallon Araceli", "ue": "El Progreso" }, { "id": 40, "nombre": "Flores Quiñones Maria Esther", "ue": "Guillermo Jordán" }, { "id": 41, "nombre": "Zurita Fernandez Zulma", "ue": "Guillermo Jordán" }, { "id": 42, "nombre": "Choque Ibarra Heidy", "ue": "Guillermo Jordán" }, { "id": 43, "nombre": "Lopez Tintaya Nilda", "ue": "Guillermo Jordán" }, { "id": 44, "nombre": "Castillo Reyes Ana Kelly", "ue": "Santa Clara" }, { "id": 45, "nombre": "Colque Horellana Rosalia", "ue": "Santa Clara" }, { "id": 46, "nombre": "Rodriguez Medina Jhissel", "ue": "Santa Clara" }, { "id": 47, "nombre": "Sejas Cervantes Maricel", "ue": "Enrique de Osso III" }
     ]
   },
+];
+
+export const PROGRAMA_ESPECIAL: string[] = [
+  'Ingreso de los flamantes egresados por carreras y <strong>entrega de Títulos a Nivel Técnico Medio</strong>',
+  'Ingreso del <strong>Estandarte del Módulo Tecnológico Productivo San Julián</strong> por la estudiante Katerin Solís Añez',
+  '<strong>Himno Nacional</strong> coro general del Estado Plurinacional de Bolivia',
+  'Palabras a cargo del <strong>MSc. Elías Rodríguez Delgado</strong> <i>Director del Módulo Tecnológico Productivo San Julián</i>',
+  'Himno al departamento de <strong>Santa Cruz</strong>',
+  'Entrega de estandarte a cargo de la estudiante <i>Katerin Solís Añez</i>, a la <strong>mejor estudiante de la Pre Promoción</strong>, la estudiante <i>Estefany Arantxa Chiliquinga Cruz</i>',
+  'Palabras a cargo de la <i>Junta Distrital de padres de familia</i> del distrito San Julián <strong>Sr. Daniel Sánchez</strong>',
+  'Palabras a cargo del <i>Presidente del Concejo Municipal</i> <strong>Ing. Nelson Almendras Colque</strong>',
+  'Palabras de despedida a cargo de la estudiante <strong>Katerin Solís Añez</strong>',
+  'Entrega de recuerdo a las autoridades por los coordinadores de las diferentes carreras',
+  'Palabras a cargo del <strong>Lic. Willy Calderón Coca</strong>, <i>Honorable Alcalde Municipal de San Julián</i>',
+  'Palabras de circunstancia a cargo del <i>Director Distrital de San Julián</i>, <strong>Lic. José Luis Gil Chávez</strong>',
+  'Palabras a cargo de la <i>Sub-Directora de Educación Regular</i>, <strong>Lic. Claudia Mariana Arispe Román</strong>',
+  'Palabras a cargo de la <i>Viceministra de Educación Alternativa y Especial</i>, <strong>MSc. Viviana Mamani Laura</strong>',
+  '<strong>Brindis de Honor</strong> a cargo del <i>Lic. Roberto Guaranca Tinta</i>',
+  'Desconcentración del estandarte',
+  'Canción de despedida y desconcentración',
 ];

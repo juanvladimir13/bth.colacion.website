@@ -1,6 +1,6 @@
 ---
 import Especialidad from "./Especialidad.astro";
-import { IEspecialidad } from "@interfaces/datatypes";
+import type { IEspecialidad } from "@datatypes/datatypes";
 
 interface Props {
   especialidades: IEspecialidad[];
@@ -10,22 +10,13 @@ interface Props {
 const { especialidades, baseUrl } = Astro.props;
 ---
 
-<div class="especialidad-container">
-  {
-    especialidades.map((especialidad: IEspecialidad, index: number) => (
-      <Especialidad
-        especialidad={especialidad}
-        index={index + 1}
-        baseUrl={baseUrl}
-        addBackground={(index + 1) % 2 == 0}
-      />
-    ))
-  }
-</div>
-
-<style>
-  .especialidad-container {
-    padding: 0px var(--padding-sm);
-    max-width: 425px;
-  }
-</style>
+{
+  especialidades.map((especialidad: IEspecialidad, index: number) => (
+    <Especialidad
+      especialidad={especialidad}
+      index={index + 1}
+      baseUrl={baseUrl}
+      addBackground={(index + 1) % 2 == 0}
+    />
+  ))
+}

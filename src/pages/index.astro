@@ -1,9 +1,107 @@
 ---
+import { ESPECIALIDADES, UNIDADES_EDUCATIVAS } from "@datatypes/data";
+import type { IEspecialidad } from "@datatypes/datatypes";
+
 import BaseLayout from "@layouts/BaseLayout.astro";
-import Especialidad from "@components/especialidad/Especialidades.astro";
-import { ESPECIALIDADES } from "@interfaces/datatypes";
 ---
 
 <BaseLayout>
-  <Especialidad especialidades={ESPECIALIDADES} baseUrl="/especialidad" />
+  <div class="container">
+    <h2>Módulo Tecnológico Productivo</h2>
+    <h2>BTH</h2>
+    <h3>San Julián</h3>
+
+    <div id="escudo-container">
+      <img src="/img/escudo-bth.png" alt="" srcset="" width="150" />
+    </div>
+
+    <h2 class="title">ESPECIALIDADES</h2>
+    <ul>
+      {
+        ESPECIALIDADES.map((especialidad: IEspecialidad, index: number) => (
+          <li
+            class:list={[
+              "especialidad-item",
+              { backgroundListSilver: (index + 1) % 2 == 0, backgroundListApple: (index + 1) % 2 != 0},
+            ]}
+          >
+            <span>{especialidad.nombre}</span>
+            <span>{especialidad.estudiantes}</span>
+            <img src="/img/people.svg" alt="people" height="24" />
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2 class="title">UNIDADES EDUCATIVAS</h2>
+    <ul>
+      {
+        UNIDADES_EDUCATIVAS.map((ue, index) => (
+          <li
+          class:list={[
+              "especialidad-item",
+              { backgroundListSilver: (index + 1) % 2 == 0, backgroundListApple: (index + 1) % 2 != 0 },
+            ]}
+          >
+            <span>{ue.nombre}</span>
+            <span>{ue.estudiantes}</span>
+            <img src="/img/people.svg" alt="people" height="24" />
+          </li>
+        ))
+      }
+    </ul>
+  </div>
 </BaseLayout>
+
+<style>
+  h2,
+  h3 {
+    text-align: center;
+    color: var(--apple-950);
+  }
+
+  h2 {
+    font-size: var(--text-22);
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  h3 {
+    font-size: var(--text-20);
+    font-weight: 400;
+  }
+
+  #escudo-container {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  .especialidad-item {
+    height: 40px;
+    display: grid;
+    grid-template-columns: 1fr 35px 30px;
+    color: var(--apple-950);
+    column-gap: 5px;
+    border-radius: 8px;
+    border: 1px solid var(--silver-200);
+    margin-bottom: 10px;
+    padding: 0px 10px;
+    align-items: center;
+    line-height: 1.1;
+    font-size: var(--text-base);
+  }
+
+  .especialidad-item :nth-child(2) {
+    font-size: var(--text-20);
+    text-align: end;
+  }
+
+  .backgroundListApple {
+    background-color: var(--apple-50);
+  }
+
+  .backgroundListSilver {
+    background-color: var(--silver-50);
+  }
+</style>

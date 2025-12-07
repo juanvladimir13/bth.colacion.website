@@ -1,0 +1,22 @@
+---
+const {programa} = Astro.props;
+---
+<section>
+  <ol>
+    {programa.map((item:string, index:number) => (<li set:html={item}/>))}
+  </ol>
+  
+</section>
+
+<style>
+  ol {
+    padding-left: 25px;
+  }
+
+  li {
+    font-size: var(--text-18);
+    color: var(--green-950);
+    padding-bottom: 8px;
+    font-weight: 300;
+  }
+</style>

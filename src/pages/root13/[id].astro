@@ -1,15 +1,18 @@
 ---
-import BaseLayout from "@layouts/BaseLayout.astro";
-import Curso from "@components/Curso.astro";
-import EstudianteItem from "@components/estudiante/EstudianteItem.astro";
-
 import {
   ESPECIALIDADES,
   DOCENTE_ESPECIALIDAD,
-  ESTUDIANTES,
+  ESTUDIANTES
+} from "@datatypes/data";
+
+import type {
   IDocenteEspecialidad,
   IDocente
-} from "@interfaces/datatypes";
+} from "@datatypes/datatypes";
+
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Curso from "@components/Curso.astro";
+import EstudianteItem from "@components/estudiante/EstudianteItem.astro";
 
 export async function getStaticPaths() {
   return ESPECIALIDADES.map((especialidad) => {
@@ -39,23 +42,25 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
 ---
 
 <BaseLayout title={especialidad.title}>
-  {
-    teachers!.docentes.map((docente: IDocente) => (
-      <>
-        <Curso docente={docente}>
-          {getEstudiantesByDocenteId(docente.id).estudiantes.map(
-            (estudiante, index) => (
-              <EstudianteItem
-                estudiante={estudiante}
-                addBackground={(index + 1) % 2 != 0}
-              />
-            ),
-          )}
-        </Curso>
-        <br />
-      </>
-    ))
-  }
+  <div class="container-fluid">
+    {
+      teachers!.docentes.map((docente: IDocente) => (
+        <>
+          <Curso docente={docente}>
+            {getEstudiantesByDocenteId(docente.id).estudiantes.map(
+              (estudiante, index) => (
+                <EstudianteItem
+                  estudiante={estudiante}
+                  addBackground={(index + 1) % 2 != 0}
+                />
+              ),
+            )}
+          </Curso>
+          <br />
+        </>
+      ))
+    }
+  </div>
 </BaseLayout>
 
 <script type="module">
@@ -122,13 +127,13 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
     });
   };
 
-  const updateRegistered = (userId: number, value: boolean) => {
+  const updateRegistered = (userId, value) => {
     const databaseName = document.title;
     const userRef = ref(database, `${databaseName}/${userId}`);
 
     update(userRef, { registered: value })
       .then(() => {})
-      .catch((error: any) => {});
+      .catch((error) => {});
   };
 
   addEventListener("load", () => {

@@ -1,0 +1,68 @@
+---
+import {
+  ESPECIALIDADES,
+  DOCENTE_ESPECIALIDAD,
+  ESTUDIANTES,
+} from "@datatypes/data";
+
+import type {
+  IDocenteEspecialidad,
+  IDocente,
+  IEspecialidad,
+} from "@datatypes/datatypes";
+
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Curso from "@components/Curso.astro";
+import EstudianteSingleItem from "@components/estudiante/EstudianteSingleItem.astro";
+
+export async function getStaticPaths() {
+  return ESPECIALIDADES.map((especialidad) => {
+    return {
+      params: { id: especialidad.id },
+      props: { especialidad },
+    };
+  });
+}
+
+interface Props {
+  id: number;
+  especialidad: IEspecialidad;
+}
+
+const getEstudiantesByDocenteId = (docenteId: number) => {
+  return (
+    ESTUDIANTES.find((estudiante) => estudiante.id == docenteId) || {
+      estudiantes: [],
+    }
+  );
+};
+
+const { id } = Astro.params;
+const teachers = DOCENTE_ESPECIALIDAD.find(
+  (esp: IDocenteEspecialidad) => esp.id == id,
+);
+
+const { especialidad } = Astro.props;
+---
+
+<BaseLayout title={especialidad.nombre.toLowerCase()}>
+  <div class="container">
+    {
+      teachers!.docentes.map((docente: IDocente) => (
+        <>
+          <Curso docente={docente}>
+            {getEstudiantesByDocenteId(docente.id).estudiantes.map(
+              (estudiante, index) => (
+                <EstudianteSingleItem
+                  estudiante={estudiante}
+                  addBackground={(index + 1) % 2 != 0}
+                />
+              ),
+            )}
+          </Curso>
+          <br />
+        </>
+      ))
+    }
+  </div>
+</BaseLayout>

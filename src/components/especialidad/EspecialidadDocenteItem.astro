@@ -1,0 +1,28 @@
+---
+interface Props {
+  docentes: string[];
+}
+
+const { docentes } = Astro.props;
+---
+
+<ul>
+  {docentes.map((docente) => <li set:html={docente}/>)}
+</ul>
+
+<style>
+  li {
+    font-size: var(--text-18);
+    padding-left: 15px;
+    color: var(--apple-950);
+    font-weight: 300;
+    line-height: var(--text-22);
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  ul {
+    margin-bottom: 15px;
+  }
+</style>

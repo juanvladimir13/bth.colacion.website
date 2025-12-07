@@ -1,5 +1,5 @@
 ---
-import { IDocente } from "@interfaces/datatypes";
+import type { IDocente } from "@datatypes/datatypes";
 
 interface Props {
   docente: IDocente
@@ -27,6 +27,7 @@ const { nombre, paralelo } = docente;
     border-radius: 8px;
     border: 1px solid var(--silver-200);
     margin-bottom: 10px;
+    background-color: var(--silver-50);
   }
 
   .titulo,

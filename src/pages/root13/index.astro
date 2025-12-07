@@ -1,0 +1,13 @@
+---
+import { ESPECIALIDADES } from "@datatypes/data";
+
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Especialidad from "@components/especialidad/Especialidades.astro";
+---
+
+<BaseLayout>
+  <div class="container">
+    <h2 class="title">Listado para Locutor</h2>
+    <Especialidad especialidades={ESPECIALIDADES} baseUrl="/root13" />
+  </div>
+</BaseLayout>

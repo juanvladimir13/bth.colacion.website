@@ -53,7 +53,6 @@
   --gap-md: 20px;
   --gap-lg: 40px;
 
-  --margin-sm: 15px;
   --padding: 10px;
 
   --margin-sm: 15px;
@@ -90,6 +89,10 @@ html {
   font-family: Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
+body {
+  background-color: var(--silver-100);
+}
+
 .online {
   background-color: var(--apple-700);
 }
@@ -102,7 +105,15 @@ html {
   background-color: var(--silver-200);
 }
 
-@media screen and (min-width: 479px) {}
+@media screen and (min-width: 479px) {
+  .container {
+    margin: 0px auto;
+  }
+
+  .container-fluid {
+    margin: 0px auto;
+  }
+}
 
 @media screen and (min-width: 575px) {}
 
@@ -111,3 +122,34 @@ html {
 @media screen and (min-width: 993px) {}
 
 @media screen and (min-width: 1201px) {}
+
+strong {
+  font-weight: 500;
+}
+
+.title {
+  color: var(--green-950);
+  text-align: center;
+  font-size: var(--text-20);
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: var(--green-950);
+  font-weight: 500;
+  font-size: var(--text-base);
+  margin-bottom: 3px;
+}
+
+.container-fluid {
+  padding: 0px var(--padding);
+  max-width: 425px;
+  margin-bottom: 50px;
+}
+
+.container {
+  padding: 0px var(--padding-sm);
+  max-width: 425px;
+  margin-bottom: 50px;
+}

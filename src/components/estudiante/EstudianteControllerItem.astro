@@ -1,5 +1,5 @@
 ---
-import { IEstudiante } from "@interfaces/datatypes";
+import type { IEstudiante } from "@datatypes/datatypes";
 interface Props {
   estudiante: IEstudiante;
   addBackground: boolean;
@@ -11,7 +11,7 @@ const { id, nombre } = estudiante;
 const elementId = `estudiante-${id}`;
 ---
 
-<div class:list={["container", { addBackground: addBackground }]}>
+<div class:list={["estudiante-container", { addBackground: addBackground }]}>
   <span class="index">{id}</span>
   <p class="estudiante-nombre">{nombre}</p>
   <input
@@ -33,7 +33,7 @@ const elementId = `estudiante-${id}`;
 </div>
 
 <style>
-  .container {
+  .estudiante-container {
     height: 50px;
     padding-left: 10px;
     padding-right: 10px;

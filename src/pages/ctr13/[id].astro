@@ -1,14 +1,18 @@
 ---
-import BaseLayout from "@layouts/BaseLayout.astro";
-import Curso from "@components/Curso.astro";
-import EstudianteControllerItem from "@components/estudiante/EstudianteControllerItem.astro";
 import {
   ESPECIALIDADES,
   DOCENTE_ESPECIALIDAD,
-  ESTUDIANTES,
+  ESTUDIANTES
+} from "@datatypes/data";
+
+import type {
   IDocenteEspecialidad,
   IDocente,
-} from "@interfaces/datatypes";
+} from "@datatypes/datatypes";
+
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Curso from "@components/Curso.astro";
+import EstudianteControllerItem from "@components/estudiante/EstudianteControllerItem.astro";
 
 export async function getStaticPaths() {
   return ESPECIALIDADES.map((especialidad) => {
@@ -39,23 +43,25 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
 ---
 
 <BaseLayout title={especialidad.title}>
-  {
-    teachers!.docentes.map((docente: IDocente) => (
-      <>
-        <Curso docente={docente}>
-          {getEstudiantesByDocenteId(docente.id).estudiantes.map(
-            (estudiante, index) => (
-              <EstudianteControllerItem
-                estudiante={estudiante}
-                addBackground={(index + 1) % 2 != 0}
-              />
-            ),
-          )}
-        </Curso>
-        <br />
-      </>
-    ))
-  }
+  <div class="container-fluid">
+    {
+      teachers!.docentes.map((docente: IDocente) => (
+        <>
+          <Curso docente={docente}>
+            {getEstudiantesByDocenteId(docente.id).estudiantes.map(
+              (estudiante, index) => (
+                <EstudianteControllerItem
+                  estudiante={estudiante}
+                  addBackground={(index + 1) % 2 != 0}
+                />
+              ),
+            )}
+          </Curso>
+          <br />
+        </>
+      ))
+    }
+  </div>
 </BaseLayout>
 
 <script type="module">

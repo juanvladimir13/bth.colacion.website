@@ -1,14 +1,14 @@
 ---
-import { IEspecialidad } from "@interfaces/datatypes";
+import type { IEspecialidad } from "@datatypes/datatypes";
 
 interface Props {
   especialidad: IEspecialidad;
   index: number;
   baseUrl: string;
-  addBackground?: boolean;
+  addBackground: boolean;
 }
 const { especialidad, index, baseUrl, addBackground = false } = Astro.props;
-const { id, nombre, cantTitulados } = especialidad;
+const { id, nombre, cantidadTitulados } = especialidad;
 ---
 
 <a
@@ -16,7 +16,10 @@ const { id, nombre, cantTitulados } = especialidad;
   class:list={["carrera-item ", { carreraBackground: addBackground }]}
 >
   <p><span>{index}</span> {nombre}</p>
-  <span>{cantTitulados}</span>
+  <p>
+    <span>{cantidadTitulados}</span>
+    <img src="/img/birrete.svg" alt="" height="22" />
+  </p>
 </a>
 
 <style>
@@ -31,21 +34,28 @@ const { id, nombre, cantTitulados } = especialidad;
     border-radius: 8px;
     border: 1px solid var(--silver-200);
     margin-bottom: 10px;
+    background-color: var(--silver-50);
   }
 
   .carreraBackground {
-    background-color: var(--silver-50);
+    background-color: var(--apple-50);
   }
 
   .carrera-item > p {
     font-size: var(--text-base);
+    display: flex;
+    align-items: center;
+    gap: 3px;
   }
 
   .carrera-item > p > span {
     font-size: var(--text-22);
-    padding: 0px 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    line-height: 0px;
   }
 
   .carrera-item > span {
+    font-size: var(--text-20);
   }
 </style>

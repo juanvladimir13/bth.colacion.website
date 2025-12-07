@@ -1,5 +1,5 @@
 ---
-import { IEstudiante } from "@interfaces/datatypes";
+import type { IEstudiante } from "@datatypes/datatypes";
 interface Props {
   estudiante: IEstudiante;
   addBackground?: boolean;
@@ -9,19 +9,20 @@ const { estudiante, addBackground = false } = Astro.props;
 const { nombre, ue } = estudiante;
 ---
 
-<div class:list={["container", { addBackground: addBackground }]}>
+<div class:list={["estudiante-container", { addBackground: addBackground }]}>
   <p class="estudiante-nombre">{nombre}</p>
   <p class="estudiante-ue">{ue}</p>
 </div>
 
 <style>
-  .container {
+  .estudiante-container {
     height: 50px;
     padding-left: 10px;
     padding-right: 10px;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    background-color: var(--silver-50);
   }
 
   .addBackground {

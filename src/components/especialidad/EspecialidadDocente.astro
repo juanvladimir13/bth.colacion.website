@@ -1,0 +1,15 @@
+---
+import type { IDocentes } from "@datatypes/datatypes";
+import EspecialidadDocenteItem from "./EspecialidadDocenteItem.astro";
+
+interface Props {
+  docentes: IDocentes[];
+}
+
+const { docentes } = Astro.props;
+---
+
+{docentes.map(({especialidad, docentes}) => (
+  <h3 class="subtitle">{especialidad}</h3>
+  <EspecialidadDocenteItem docentes={docentes} />
+))}
