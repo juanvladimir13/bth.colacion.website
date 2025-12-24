@@ -24,7 +24,7 @@ export interface IDocentes {
   docentes: string[]
 }
 
-interface UnidadEducativa {
+export interface IUnidadEducativa {
   nombre: string
   estudiantes: number
 }

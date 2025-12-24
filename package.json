@@ -18,10 +18,11 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@astrojs/upgrade": "^0.6.0",
+    "astro": "5.16.4"
+  },
+  "devDependencies": {
     "@rollup/plugin-yaml": "^4.1.2",
-    "astro": "5.16.4",
-    "firebase": "^11.0.2"
+    "@astrojs/upgrade": "^0.6.2"
   },
   "engines": {
     "node": ">=18.20.8",

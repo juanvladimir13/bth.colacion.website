@@ -1,7 +1,7 @@
 ---
 import ESPECIALIDADES from "@content/carreras.yml";
 import UNIDADES_EDUCATIVAS from "@content/ues.yml";
-import type { IEspecialidad } from "@datatypes/datatypes";
+import type { IEspecialidad, IUnidadEducativa } from "@datatypes/datatypes";
 
 import BaseLayout from "@layouts/BaseLayout.astro";
 ---
@@ -37,7 +37,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     <h2 class="title">UNIDADES EDUCATIVAS</h2>
     <ul>
       {
-        UNIDADES_EDUCATIVAS.map((ue, index) => (
+        UNIDADES_EDUCATIVAS.map((ue: IUnidadEducativa, index: number) => (
           <li
           class:list={[
               "especialidad-item",

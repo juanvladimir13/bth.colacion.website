@@ -3,16 +3,16 @@
   title: "sistemas-informaticos"
   cantidadTitulados: 114
   estudiantes: 382
-- id: 6
-  nombre: "MECÁNICA AUTOMOTRIZ"
-  title: "mecanica"
-  cantidadTitulados: 89
-  estudiantes: 329
 - id: 5
   nombre: "GASTRONOMÍA"
   title: "gastronomia"
   cantidadTitulados: 87
   estudiantes: 332
+- id: 6
+  nombre: "MECÁNICA AUTOMOTRIZ"
+  title: "mecanica"
+  cantidadTitulados: 89
+  estudiantes: 329
 - id: 3
   nombre: "CONTADURÍA GENERAL"
   title: "contaduria"

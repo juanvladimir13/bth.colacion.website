@@ -913,6 +913,12 @@
     ue: Patujú
 -
     curso_id: 26
+    id: 534
+    nombres: Melany
+    apellidos: Lovera Alonzo
+    ue: Guillermo Jordán
+-
+    curso_id: 26
     id: 526
     nombres: Gabriel
     apellidos: Loza Arcibia
@@ -935,6 +941,12 @@
     nombres: Yosselin Lisbeth
     apellidos: Olmos Montaño
     ue: Patujú
+-
+    curso_id: 26
+    id: 538
+    nombres: Relinda
+    apellidos: Piuca Quispe
+    ue: Guillermo Jordán
 -
     curso_id: 26
     id: 550
@@ -976,12 +988,6 @@
     id: 571
     nombres: Esteban Franco
     apellidos: Choque Dyck
-    ue: Juan Carlos Barrientos Pérez
--
-    curso_id: 27
-    id: 573
-    nombres: Josue Alexander
-    apellidos: Choque Ovando
     ue: Juan Carlos Barrientos Pérez
 -
     curso_id: 27
@@ -1438,12 +1444,6 @@
     id: 938
     nombres: Jhamile
     apellidos: Lopez Filigrana
-    ue: Enrique de Ossó III
--
-    curso_id: 43
-    id: 936
-    nombres: Luis Daniel
-    apellidos: Martinez Santos
     ue: Enrique de Ossó III
 -
     curso_id: 43
@@ -2612,7 +2612,7 @@
 -
     curso_id: 69
     id: 575
-    nombres: Jheidy
+    nombres: Heidy
     apellidos: Campos Nina
     ue: El Progreso
 -

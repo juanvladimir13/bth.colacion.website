@@ -30,13 +30,15 @@ interface Props {
 const getEstudiantesByDocenteId = (docenteId: number) => {
   return {
     estudiantes: ESTUDIANTES.filter(
-      (estudiante) => estudiante.curso_id === docenteId
+      (estudiante) => estudiante.curso_id === docenteId,
     ),
   };
 };
 
 const { id } = Astro.params;
-const teachers = DOCENTE_ESPECIALIDAD.find((esp: IDocenteEspecialidad) => esp.id == id);
+const teachers = DOCENTE_ESPECIALIDAD.find(
+  (esp: IDocenteEspecialidad) => esp.id == id,
+);
 
 const { especialidad } = Astro.props;
 ---
@@ -65,7 +67,7 @@ const { especialidad } = Astro.props;
   </div>
 </BaseLayout>
 <style>
-    h2 {
+  h2 {
     margin: 0px;
   }
 
