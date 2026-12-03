@@ -1,6 +1,6 @@
 // @ts-check
 import { defineConfig, envField } from 'astro/config';
-import yaml from '@rollup/plugin-yaml';\
+import yaml from '@rollup/plugin-yaml';
 import path from 'node:path';
 
 // https://astro.build/config

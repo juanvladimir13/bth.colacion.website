@@ -16,7 +16,9 @@ const classEstado = online
 
 <div class:list={["estudiante-container", { addBackground: addBackground }]}>
   <div class="estudiante">
-    <p class="estudiante-nombre" id=`estudiante-nombre-${id}`>{apellidos} {nombres}</p>
+    <p class="estudiante-nombre" id=`estudiante-nombre-${id}`>
+      {apellidos} {nombres}
+    </p>
     <p class="estudiante-ue">{ue}</p>
   </div>
   <span class={classEstado} data-registered={id}></span>
