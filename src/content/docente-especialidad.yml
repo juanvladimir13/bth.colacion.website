@@ -1,90 +1,96 @@
 - id: 1
-  especialidad: "SISTEMAS INFORMÁTICOS"
+  especialidad: Sistemas Informáticos
   docentes:
     - id: 11
-      nombre: "Lic. Luis Edmundo Mamani Paredez"
-      paralelo: "A"
+      nombre: Lic. Luis Edmundo Mamani Paredez
+      paralelo: A
     - id: 12
-      nombre: "Lic. Elias Belmonte Chauca"
-      paralelo: "B"
+      nombre: Lic. Elias Belmonte Chauca
+      paralelo: B
     - id: 13
-      nombre: "Lic. Silvina Mayerlin Velasquez Gutierrez"
-      paralelo: "C"
+      nombre: Lic. Silvina Mayerlin Velasquez Gutierrez
+      paralelo: C
     - id: 14
-      nombre: "Ing. Juan Vladimir Ramirez Flores"
-      paralelo: "D"
+      nombre: Ing. Juan Vladimir Ramirez Flores
+      paralelo: D
     - id: 15
-      nombre: "Lic. Juan Martinez Mamani"
-      paralelo: "E"
-
+      nombre: Lic. Juan Martinez Mamani
+      paralelo: E
 - id: 2
-  especialidad: "CONSTRUCCIÓN CIVIL"
+  especialidad: Construcción Civil
   docentes:
     - id: 19
-      nombre: "Lic. Richard Vasquez Pérez"
-      paralelo: "A"
-
+      nombre: Lic. Richard Vasquez Pérez
+      paralelo: A
+    - id: 68
+      nombre: Tec. Alberth Mamani Gutierrez
+      paralelo: B
 - id: 3
-  especialidad: "CONTADURÍA GENERAL"
+  especialidad: Contaduría General
   docentes:
     - id: 26
-      nombre: "Lic. Luis Rimberto Yelma Cisneros"
-      paralelo: "A"
+      nombre: Lic. Daniela Gladys Santiestevan Álvarez
+      paralelo: A
     - id: 27
-      nombre: "Lic. Martha Colque Ali"
-      paralelo: "B"
+      nombre: Lic. Martha Colque Ali
+      paralelo: B
     - id: 69
-      nombre: "Lic. Teófilo Gabriel Camiño Santos"
-      paralelo: "C"
-
+      nombre: Lic. Teófilo Gabriel Camiño Santos
+      paralelo: C
 - id: 4
-  especialidad: "ELECTRÓNICA"
+  especialidad: Electrónica
   docentes:
     - id: 32
-      nombre: "Lic. Favio Esteban Suárez Pizarro"
-      paralelo: "A"
+      nombre: Lic. Favio Esteban Suárez Pizarro
+      paralelo: A
     - id: 33
-      nombre: "Ing. Juan Marco Uño Cruz"
-      paralelo: "B"
-
+      nombre: Ing. Guido Ariel Mollo Victorio
+      paralelo: B
 - id: 5
-  especialidad: "GASTRONOMÍA"
+  especialidad: Gastronomía
   docentes:
     - id: 43
-      nombre: "Lic. Dorcas Villarpando Diaz"
-      paralelo: "A"
+      nombre: Lic. Dorcas Villarpando Diaz
+      paralelo: A
     - id: 44
-      nombre: "Lic. Arminda Albis Calizaya"
-      paralelo: "B"
+      nombre: Lic. Arminda Albis Calizaya
+      paralelo: B
     - id: 45
-      nombre: "Lic. Carla Patricia Palenque Cazón"
-      paralelo: "C"
+      nombre: Lic. Carla Patricia Palenque Cazón
+      paralelo: C
     - id: 46
-      nombre: "Lic. Esther Tarifa Tarifa"
-      paralelo: "D"
-
+      nombre: Lic. Esther Tarifa Tarifa
+      paralelo: D
+    - id: 71
+      nombre: Tec. Hernan Alvarez
+      paralelo: E
 - id: 6
-  especialidad: "MECÁNICA AUTOMOTRIZ"
+  especialidad: Mecánica Automotriz
   docentes:
     - id: 56
-      nombre: "Lic. Ismael Zuna Condori"
-      paralelo: "A"
+      nombre: Lic. Ismael Zuna Condori
+      paralelo: A
     - id: 57
-      nombre: "Lic. Wilber Calderón Vallejos"
-      paralelo: "B"
+      nombre: Tec. Manuel Ugarte Ricaldez
+      paralelo: B
     - id: 58
-      nombre: "Tec. Alexander Ramos Diaz"
-      paralelo: "C"
+      nombre: Tec. Juan Carlos Mercado Rodriguez
+      paralelo: C
     - id: 59
-      nombre: "Tec. Rider Ramirez Alfonzo"
-      paralelo: "D"
-
+      nombre: Tec. Rider Ramirez Alfonzo
+      paralelo: D
+    - id: 73
+      nombre: Ing. Luis Fernando Rivera Cruz
+      paralelo: E
 - id: 7
-  especialidad: "TEXTILES Y CONFECCIONES"
+  especialidad: Textiles Y Confecciones
   docentes:
     - id: 65
-      nombre: "Lic. Vidal Quecaña Garcia"
-      paralelo: "A"
+      nombre: Lic. Vidal Quecaña Garcia
+      paralelo: A
     - id: 66
-      nombre: "Lic. Evarista Diaz Vargas"
-      paralelo: "B"
+      nombre: Lic. Evarista Diaz Vargas
+      paralelo: B
+    - id: 75
+      nombre: Lic. Yolanda Callahuara Clemente
+      paralelo: C
