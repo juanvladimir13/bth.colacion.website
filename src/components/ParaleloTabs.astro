@@ -1,0 +1,194 @@
+---
+import type { IDocente } from "@datatypes/datatypes";
+
+interface Props {
+  docentes: IDocente[];
+}
+
+const { docentes } = Astro.props;
+---
+
+<nav class="paralelo-tabs-bar" aria-label="Paralelos">
+  <div class="paralelo-tabs" role="tablist">
+    {
+      docentes.map((docente, index) => (
+        <button
+          type="button"
+          role="tab"
+          id={`tab-paralelo-${docente.id}`}
+          class="paralelo-tab"
+          aria-controls={`panel-paralelo-${docente.id}`}
+          aria-selected={index === 0 ? "true" : "false"}
+          tabindex={index === 0 ? 0 : -1}
+          data-paralelo-tab={String(docente.id)}
+          data-paralelo-key={docente.paralelo.toLowerCase()}
+        >
+          <span class="tab-label">Paralelo</span>
+          <span class="tab-paralelo">{docente.paralelo}</span>
+        </button>
+      ))
+    }
+  </div>
+</nav>
+
+<script>
+  const tabs = Array.from(
+    document.querySelectorAll<HTMLButtonElement>("[data-paralelo-tab]"),
+  );
+  const panels = Array.from(
+    document.querySelectorAll<HTMLElement>("[data-paralelo-panel]"),
+  );
+
+  if (tabs.length > 0 && panels.length > 0) {
+    const activateTab = (
+      targetTab: HTMLButtonElement,
+      options: { updateHash?: boolean; scrollTop?: boolean; focusTab?: boolean } = {},
+    ) => {
+      const { updateHash = false, scrollTop = false, focusTab = false } = options;
+      const targetId = targetTab.dataset.paraleloTab;
+      const targetKey = targetTab.dataset.paraleloKey;
+
+      tabs.forEach((tab) => {
+        const isActive = tab === targetTab;
+        tab.setAttribute("aria-selected", isActive ? "true" : "false");
+        tab.tabIndex = isActive ? 0 : -1;
+      });
+
+      panels.forEach((panel) => {
+        panel.hidden = panel.dataset.paraleloPanel !== targetId;
+      });
+
+      if (updateHash && targetKey) {
+        history.replaceState(null, "", `#paralelo-${targetKey}`);
+      }
+
+      if (focusTab) {
+        targetTab.focus();
+      }
+
+      if (scrollTop) {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    };
+
+    const activateFromHash = () => {
+      const hash = window.location.hash.replace(/^#paralelo-/i, "").toLowerCase();
+      if (!hash) return;
+      const match = tabs.find((tab) => tab.dataset.paraleloKey === hash);
+      if (match) {
+        activateTab(match);
+      }
+    };
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => {
+        activateTab(tab, { updateHash: true, scrollTop: true });
+      });
+
+      tab.addEventListener("keydown", (event: KeyboardEvent) => {
+        let nextIndex: number | null = null;
+        if (event.key === "ArrowRight") {
+          nextIndex = (index + 1) % tabs.length;
+        } else if (event.key === "ArrowLeft") {
+          nextIndex = (index - 1 + tabs.length) % tabs.length;
+        } else if (event.key === "Home") {
+          nextIndex = 0;
+        } else if (event.key === "End") {
+          nextIndex = tabs.length - 1;
+        }
+
+        if (nextIndex !== null) {
+          event.preventDefault();
+          activateTab(tabs[nextIndex], {
+            updateHash: true,
+            scrollTop: true,
+            focusTab: true,
+          });
+        }
+      });
+    });
+
+    window.addEventListener("hashchange", activateFromHash);
+    activateFromHash();
+  }
+</script>
+
+<style>
+  .paralelo-tabs-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    background-color: var(--white);
+    border-top: 1px solid var(--silver-200);
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.08);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .paralelo-tabs {
+    max-width: 425px;
+    margin: 0 auto;
+    display: flex;
+  }
+
+  .paralelo-tab {
+    flex: 1;
+    min-width: 0;
+    height: 56px;
+    border: none;
+    border-top: 3px solid transparent;
+    background-color: transparent;
+    color: var(--silver-600);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    cursor: pointer;
+    font-family: inherit;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      background-color 0.15s ease,
+      color 0.15s ease,
+      border-color 0.15s ease;
+  }
+
+  .paralelo-tab:hover {
+    background-color: var(--silver-50);
+  }
+
+  .paralelo-tab:focus-visible {
+    outline: 2px solid var(--apple-600);
+    outline-offset: -2px;
+  }
+
+  .paralelo-tab[aria-selected="true"] {
+    background-color: var(--apple-50);
+    border-top-color: var(--apple-600);
+    color: var(--apple-900);
+  }
+
+  .tab-label {
+    font-size: var(--text-10);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    font-weight: 400;
+  }
+
+  .paralelo-tab[aria-selected="true"] .tab-label {
+    color: var(--apple-700);
+    font-weight: 500;
+  }
+
+  .tab-paralelo {
+    font-size: var(--text-20);
+    line-height: 1.1;
+    font-weight: 500;
+  }
+
+  .paralelo-tab[aria-selected="true"] .tab-paralelo {
+    font-weight: 700;
+  }
+</style>

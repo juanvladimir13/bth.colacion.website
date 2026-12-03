@@ -12,6 +12,7 @@ import type {
 import BaseLayout from "@layouts/BaseLayout.astro";
 import Curso from "@components/Curso.astro";
 import EstudianteSingleItem from "@components/estudiante/EstudianteSingleItem.astro";
+import ParaleloTabs from "@components/ParaleloTabs.astro";
 
 export async function getStaticPaths() {
   return ESPECIALIDADES.map((especialidad) => {
@@ -44,12 +45,18 @@ const { especialidad } = Astro.props;
 ---
 
 <BaseLayout title={especialidad.nombre.toLowerCase()}>
-  <div class="container">
+  <div class="container desfile-container">
     <h2 class="title">{especialidad.nombre}</h2>
     <p class="subtitle">Orden de ingreso</p>
     {
-      teachers!.docentes.map((docente: IDocente) => (
-        <>
+      teachers!.docentes.map((docente: IDocente, docenteIndex: number) => (
+        <section
+          role="tabpanel"
+          id={`panel-paralelo-${docente.id}`}
+          aria-labelledby={`tab-paralelo-${docente.id}`}
+          data-paralelo-panel={String(docente.id)}
+          hidden={docenteIndex !== 0}
+        >
           <Curso docente={docente}>
             {getEstudiantesByDocenteId(docente.id).estudiantes.map(
               (estudiante, index) => (
@@ -60,13 +67,17 @@ const { especialidad } = Astro.props;
               ),
             )}
           </Curso>
-          <br />
-        </>
+        </section>
       ))
     }
   </div>
+  <ParaleloTabs docentes={teachers!.docentes} />
 </BaseLayout>
 <style>
+  .desfile-container {
+    padding-bottom: 80px;
+  }
+
   h2 {
     margin: 0px;
   }
