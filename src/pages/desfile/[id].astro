@@ -15,16 +15,15 @@ import EstudianteSingleItem from "@components/estudiante/EstudianteSingleItem.as
 import ParaleloTabs from "@components/ParaleloTabs.astro";
 
 export async function getStaticPaths() {
-  return ESPECIALIDADES.map((especialidad) => {
+  return ESPECIALIDADES.map((especialidad: IEspecialidad) => {
     return {
-      params: { id: especialidad.id },
+      params: { id: String(especialidad.id) },
       props: { especialidad },
     };
   });
 }
 
 interface Props {
-  id: number;
   especialidad: IEspecialidad;
 }
 
@@ -38,7 +37,7 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
 
 const { id } = Astro.params;
 const teachers = DOCENTE_ESPECIALIDAD.find(
-  (esp: IDocenteEspecialidad) => esp.id == id,
+  (esp: IDocenteEspecialidad) => String(esp.id) === id,
 );
 
 const { especialidad } = Astro.props;

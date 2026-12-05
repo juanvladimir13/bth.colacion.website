@@ -18,11 +18,16 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "astro": "5.16.4"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@rollup/plugin-yaml": "^4.1.2",
-    "@astrojs/upgrade": "^0.6.2"
+    "@astrojs/upgrade": "^0.8.1",
+    "@astrojs/compiler": "^4.0.0"
+  },
+  "overrides": {
+    "@astrojs/compiler-binding": "0.5.2",
+    "@astrojs/compiler-binding-linux-x64-gnu": "0.5.2"
   },
   "engines": {
     "node": ">=18.20.8",
@@ -35,9 +40,9 @@
     }
   },
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
+    "dev": "bunx --bun astro dev",
+    "build": "bunx --bun astro build",
+    "preview": "bunx --bun astro preview",
     "host": "astro preview --host",
     "astro": "astro"
   }
