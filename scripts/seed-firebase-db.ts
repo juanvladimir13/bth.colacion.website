@@ -2,12 +2,7 @@ import { spawnSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
-const RTDB_EMULATOR_ORIGIN = 'http://127.0.0.1:9000';
-const PROJECT_ID = 'actograduacion-bthsanjulian';
-const RTDB_NAMESPACE = `${PROJECT_ID}-default-rtdb`;
 const DEFAULT_FILE = 'firebase/mock-estudiantes.json';
-
-type SeedTarget = 'emulator' | 'remote';
 
 interface StudentRecord {
   assistance: string;
@@ -18,8 +13,8 @@ type StudentsBySpecialty = Record<string, Record<string, StudentRecord>>;
 
 interface CliOptions {
   file: string;
-  target: SeedTarget;
   force: boolean;
+  project?: string;
   instance?: string;
   help: boolean;
 }
@@ -27,23 +22,25 @@ interface CliOptions {
 function printHelp(): void {
   console.info(`Uso: bun run seed:db [-- opciones]
 
+Carga los datos de estudiantes directamente en Firebase Realtime Database
+usando tu sesión autenticada de Firebase CLI (preserva la rama /users).
+
 Opciones:
-  --file <ruta>              Archivo JSON a cargar (default: ${DEFAULT_FILE})
-  --target <emulator|remote> Destino de carga (default: emulator)
-  --force                    Omite confirmación interactiva en modo remote
-  --instance <instancia>     Instancia RTDB opcional en modo remote
-  -h, --help                 Muestra esta ayuda
+  --file <ruta>           Archivo JSON a cargar (default: ${DEFAULT_FILE})
+  --project <projectId>   Proyecto Firebase (default: .firebaserc)
+  --instance <instancia>  Instancia de Realtime Database (opcional)
+  -f, --force             Omite la confirmación interactiva de Firebase CLI
+  -h, --help              Muestra esta ayuda
 
 Ejemplos:
   bun run seed:db
-  bun run seed:db -- --file firebase/estudiantes.json
-  bun run seed:db -- --target remote --file firebase/estudiantes.json`);
+  bun run seed:db -- --force
+  bun run seed:db -- --file firebase/mock-estudiantes.json --instance mi-instancia`);
 }
 
 function parseArgs(argv: string[]): CliOptions {
   const options: CliOptions = {
     file: DEFAULT_FILE,
-    target: 'emulator',
     force: false,
     help: false,
   };
@@ -81,12 +78,8 @@ function parseArgs(argv: string[]): CliOptions {
       continue;
     }
 
-    if (flag === '--target') {
-      const value = nextValue();
-      if (value !== 'emulator' && value !== 'remote') {
-        throw new Error(`Destino inválido "${value}". Usa "emulator" o "remote".`);
-      }
-      options.target = value;
+    if (flag === '--project') {
+      options.project = nextValue();
       continue;
     }
 
@@ -152,49 +145,18 @@ async function loadAndValidateJson(filePath: string): Promise<StudentsBySpecialt
   return parsed as StudentsBySpecialty;
 }
 
-async function ensureEmulatorRunning(): Promise<void> {
-  try {
-    await fetch(`${RTDB_EMULATOR_ORIGIN}/.json?ns=${RTDB_NAMESPACE}`);
-  } catch {
-    throw new Error(
-      `No se pudo conectar al Realtime Database Emulator en ${RTDB_EMULATOR_ORIGIN}. Inicia primero: firebase emulators:start`,
-    );
-  }
-}
-
-async function seedEmulator(data: StudentsBySpecialty): Promise<void> {
-  await ensureEmulatorRunning();
-
-  for (const [specialty, students] of Object.entries(data)) {
-    const encodedPath = encodeURIComponent(specialty);
-    const res = await fetch(
-      `${RTDB_EMULATOR_ORIGIN}/${encodedPath}.json?ns=${RTDB_NAMESPACE}`,
-      {
-        method: 'PUT',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: 'Bearer owner',
-        },
-        body: JSON.stringify(students),
-      },
-    );
-
-    if (!res.ok) {
-      throw new Error(
-        `Error al cargar "${specialty}" en el emulador RTDB: ${res.status} ${res.statusText}`,
-      );
-    }
-  }
-}
-
-function seedRemote(filePath: string, options: CliOptions): void {
+function uploadToRealtimeDatabase(filePath: string, options: CliOptions): void {
   const resolvedPath = path.resolve(process.cwd(), filePath);
   const args = ['database:update', '/', resolvedPath];
-  if (options.force) {
-    args.push('--force');
+
+  if (options.project) {
+    args.push('--project', options.project);
   }
   if (options.instance) {
     args.push('--instance', options.instance);
+  }
+  if (options.force) {
+    args.push('--force');
   }
 
   const result = spawnSync('firebase', args, { stdio: 'inherit' });
@@ -221,14 +183,11 @@ async function main(): Promise<void> {
   const total = summary.reduce((acc, item) => acc + item.estudiantes, 0);
 
   console.info(
-    `[Seed DB] Archivo validado: ${options.file} (${summary.length} especialidades, ${total} estudiantes). Destino: ${options.target}.`,
+    `[Seed DB] Archivo validado: ${options.file} (${summary.length} especialidades, ${total} estudiantes).`,
   );
+  console.info('[Seed DB] Cargando directamente en Firebase Realtime Database...');
 
-  if (options.target === 'emulator') {
-    await seedEmulator(data);
-  } else {
-    seedRemote(options.file, options);
-  }
+  uploadToRealtimeDatabase(options.file, options);
 
   console.info('[Seed DB] Carga completada correctamente (la rama /users no fue modificada):');
   console.table(summary);
