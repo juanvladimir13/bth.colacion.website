@@ -4,29 +4,36 @@ Guía de contexto y convenciones para agentes de programación que trabajen en e
 
 ## Descripción del proyecto
 
-Sitio web estático construido con **Astro 5** para el acto de colación y entrega de títulos a nivel Técnico Medio del **Módulo Tecnológico Productivo BTH San Julián** (`bth-colacion`).
+Sitio web estático y **PWA** instalable construido con **Astro 7** para el acto de colación y entrega de títulos a nivel Técnico Medio del **Módulo Tecnológico Productivo BTH San Julián** (`bth-colacion`).
 
 - Idioma del contenido y la interfaz: español (`lang="es"`, `es_BO`).
 - Diseño orientado a dispositivos móviles (*mobile-first*, contenedores centrados con `max-width: 425px`).
+- Soporte *offline* completo mediante Service Worker y manifiesto web (`@vite-pwa/astro`).
+- Infraestructura **Firebase** configurada para Hosting, Realtime Database y Authentication.
 - Los datos del evento (especialidades, unidades educativas, docentes y estudiantes) se gestionan en archivos YAML dentro de `src/content/`.
 
 ## Stack técnico
 
-- **Framework**: Astro `5.16.4` (generación estática).
-- **Runtime y gestor de paquetes**: Bun `>=1.2.0` (`bun.lock`; también compatible con Node `>=18.20.8`). Usar `bun` por defecto.
+- **Framework**: Astro `^7.4.14` (generación estática, `@astrojs/compiler` `^4.0.0`).
+- **PWA**: `@vite-pwa/astro` `^2.0.5` (v2 basado en `@unplugin-pwa/vite`, con *named export* `AstroPWAIntegration` y estrategia `generateSW` de Workbox).
+- **Firebase**: SDK modular `firebase` `^13.5.0` (Authentication y Realtime Database) + Firebase CLI (`firebase.json`, `.firebaserc`, `database.rules.json`).
+- **Runtime y gestor de paquetes**: Bun `>=1.2.0` (`bun.lock`) como gestor de paquetes y ejecutor de scripts por defecto, junto a **Node `>=22.14.0`** requerido en ejecución por `@vite-pwa/astro` v2 (`@unplugin-pwa/core` importa `findPackageJSON` de `node:module`). Los scripts `dev`, `build` y `preview` ejecutan `astro` directamente (sobre Node) sin `bunx --bun`.
 - **Lenguaje**: TypeScript en modo estricto (`extends: "astro/tsconfigs/strict"`).
-- **Datos**: YAML importado directamente mediante `@rollup/plugin-yaml` (tipado de módulo en `src/types/yml.d.ts`).
+- **Datos**: YAML importado directamente mediante `@rollup/plugin-yaml` `^4.1.2` (tipado de módulo en `src/types/yml.d.ts`).
 - **Estilos**: CSS nativo con variables en `src/styles/global.css` y estilos con alcance local (*scoped*) en cada componente `.astro`. No usa Tailwind ni otros frameworks CSS.
 
 ## Comandos
 
 ```bash
-bun install         # Instalar dependencias
-bun run dev         # Servidor de desarrollo (astro dev)
-bun run build       # Compilar sitio estático en dist/ (astro build)
-bun run preview     # Previsualizar compilación local (astro preview)
-bun run host        # Previsualizar expuesto en la red local (astro preview --host)
-bun run astro check # Verificación de Astro/TypeScript si aplica
+bun install                      # Instalar dependencias
+bun run dev                      # Servidor de desarrollo (astro dev)
+bun run build                    # Compilar sitio estático y PWA en dist/ (astro build)
+bun run preview                  # Previsualizar compilación local con PWA (astro preview)
+bun run host                     # Previsualizar expuesto en la red local (astro preview --host)
+bun run astro check              # Verificación de Astro/TypeScript si aplica
+firebase emulators:start         # Emuladores locales (Auth, Realtime Database, Hosting y UI)
+firebase deploy --only database  # Desplegar reglas de Realtime Database (database.rules.json)
+firebase deploy --only hosting   # Desplegar dist/ en Firebase Hosting
 ```
 
 ## Estructura y alias de importación
@@ -35,11 +42,12 @@ Alias configurados en `tsconfig.json`:
 
 | Alias | Ruta real | Propósito |
 | --- | --- | --- |
-| `@layouts/*` | `src/layouts/*` | Layout base (`BaseLayout.astro`: `<head>`, Open Graph, Google Fonts `Roboto`, `<Header />` y `global.css`) |
+| `@layouts/*` | `src/layouts/*` | Layout base (`BaseLayout.astro`: `<head>`, Open Graph, Google Fonts `Roboto`, metaetiquetas PWA, `virtual:pwa-info`, registro de `src/pwa.ts`, `<Header />` y `global.css`) |
 | `@pages/*` | `src/pages/*` | Rutas del sitio |
 | `@components/*` | `src/components/*` | Componentes reutilizables `.astro` |
 | `@content/*` | `src/content/*` | Archivos YAML con datos del evento |
-| `@datatypes/*` | `src/types/*` | Interfaces TypeScript (`datatypes.d.ts`) y declaraciones (`yml.d.ts`) |
+| `@datatypes/*` | `src/types/*` | Interfaces TypeScript (`datatypes.d.ts`) y declaraciones de módulos (`yml.d.ts`, `pwa.d.ts`) |
+| `@lib/*` | `src/lib/*` | Servicios y utilidades cliente (ej. capa modular `src/lib/firebase/`) |
 
 ### Rutas principales (`src/pages/`)
 
@@ -47,17 +55,42 @@ Alias configurados en `tsconfig.json`:
 - `/plantel` (`plantel.astro`): plantel administrativo (definido en la página) y plantel docente por especialidad (`docentes.yml`).
 - `/programa-especial` (`programa-especial.astro`): orden del acto (constante `PROGRAMA_ESPECIAL` en la propia página).
 - `/desfile` (`desfile/index.astro`): listado de especialidades con enlace al orden de ingreso (`/desfile/[id]`).
-- `/desfile/[id]` (`desfile/[id].astro`): rutas estáticas generadas con `getStaticPaths()` a partir de `carreras.yml`; muestra docentes/paralelos (`docente-especialidad.yml`) y sus estudiantes (`estudiantes.yml`).
+- `/desfile/[id]` (`desfile/[id].astro`): rutas estáticas generadas con `getStaticPaths()` a partir de `carreras.yml`; muestra docentes/paralelos (`docente-especialidad.yml`) y sus estudiantes (`estudiantes.yml`), con barra inferior fija de pestañas por paralelo (`ParaleloTabs.astro`) sincronizada por hash (`#paralelo-<clave>`).
 
 ### Componentes (`src/components/`)
 
-- Generales: `Header.astro`, `Programa.astro`, `Curso.astro`, `Docente.astro`.
+- Generales: `Header.astro`, `Programa.astro`, `Curso.astro`, `Docente.astro`, `ParaleloTabs.astro`.
 - `especialidad/`: `Especialidades.astro`, `Especialidad.astro`, `EspecialidadDocente.astro`, `EspecialidadDocenteItem.astro`.
 - `estudiante/`: `EstudianteSingleItem.astro` (usado en `/desfile/[id]`), además de `EstudianteItem.astro` y `EstudianteControllerItem.astro` (variantes para control de asistencia/estado).
 
 ### Activos estáticos (`public/`)
 
-- `public/favicon.ico` e imágenes/iconos en `public/img/` (`escudo-bth.png`, `people.svg`, `birrete.svg`, etc.).
+- `public/favicon.ico` e íconos PWA en la raíz de `public/`: `pwa-192x192.png`, `pwa-512x512.png`, `maskable-icon-512x512.png` y `apple-touch-icon-180x180.png`.
+- Imágenes e iconos en `public/img/` (`escudo-bth.png`, `people.svg`, `birrete.svg`, etc.).
+
+## Configuración PWA
+
+Configurada en `astro.config.mjs` mediante `AstroPWAIntegration` (`@vite-pwa/astro` v2):
+
+- Usar siempre el *named export* `AstroPWAIntegration` y la opción `generateSW` (no `workbox`, que está deprecada en v2).
+- `registerType: 'autoUpdate'` e `injectRegister: false`: el registro del Service Worker se realiza explícitamente en `src/pwa.ts` (`virtual:pwa-register`), importado desde `src/layouts/BaseLayout.astro`.
+- El enlace `<link rel="manifest">` se inyecta en `BaseLayout.astro` vía `pwaInfo` (`virtual:pwa-info`). Los tipos de ambos módulos virtuales están declarados en `src/types/pwa.d.ts` (`@unplugin-pwa/core/info` y `@unplugin-pwa/core/vanillajs`).
+- `generateSW` precachea páginas HTML/CSS/JS y `includeAssets` (activos usados del sitio), aplica `experimental.directoryAndTrailingSlashHandler: true`, excluye `/__/*` con `navigateFallbackDenylist: [/^\/__\//]` para no interferir con Firebase Hosting/Auth, y cachea Google Fonts mediante `runtimeCaching`.
+- `devOptions.enabled` está en `false`: para probar la PWA en local, compilar con `bun run build` y servir con `bun run preview`.
+
+## Firebase (Hosting, Realtime Database y Authentication)
+
+- Proyecto Firebase por defecto en `.firebaserc`: `actograduacion-bthsanjulian`.
+- `firebase.json`:
+  - `hosting`: sirve `dist/` con cabeceras `Cache-Control: no-cache` para `/sw.js` y `Content-Type: application/manifest+json; charset=utf-8` + revalidación para `/manifest.webmanifest`.
+  - `database`: apunta a `database.rules.json` (reglas iniciales: lectura pública `".read": true`, escritura restringida a usuarios autenticados `".write": "auth != null"`).
+  - `emulators`: `auth` (`9099`), `database` (`9000`), `hosting` (`5000`) y `ui` (`4000`) con `singleProjectMode: true`.
+- Capa cliente modular en `src/lib/firebase/` (importar desde `@lib/firebase` solo en scripts de navegador):
+  - `config.ts`: lee `astro:env/client`, expone `firebaseConfig`, `useFirebaseEmulators`, `isFirebaseConfigured()` y `assertFirebaseConfig()`.
+  - `app.ts`: inicialización *singleton* perezosa (`getFirebaseApp`, `getFirebaseAuth`, `getRealtimeDb`) con conexión automática a emuladores locales cuando `FIREBASE_USE_EMULATORS=true`.
+  - `auth.ts`: `signInWithEmail`, `signInWithGoogle`, `signOutUser`, `onAuthChange` y `getCurrentUser`.
+  - `database.ts`: `getDbRef`, `readData`, `writeData`, `updateData`, `pushData`, `removeData` y `subscribeToPath`.
+  - `index.ts`: *barrel export*.
 
 ## Modelo de datos YAML (`src/content/`)
 
@@ -66,7 +99,7 @@ Alias configurados en `tsconfig.json`:
 - `docentes.yml` (`IDocentes[]`): listado de docentes por especialidad para `/plantel`. `EspecialidadDocenteItem.astro` usa `set:html`, por lo que admite etiquetas HTML simples como `<strong>Coordinador</strong>`.
 - `docente-especialidad.yml` (`IDocenteEspecialidad[]`): asocia cada especialidad (`id`) con sus `docentes` (`id`, `nombre`, `paralelo`).
 - `estudiantes.yml` (`IEstudiante[]`): lista plana con `apellidos`, `nombres`, `especialidad`, `ue` y `curso_id`.
-- `estudiantes-old.yml`: respaldo histórico que no se importa actualmente; no modificar ni eliminar salvo petición explícita.
+- Existen scripts auxiliares de Python (`capitalize_yml.py`) fuera del flujo de compilación de Astro para normalización puntual de datos YAML.
 
 ### Integridad referencial obligatoria
 
@@ -76,26 +109,32 @@ Alias configurados en `tsconfig.json`:
 
 ## Variables de entorno
 
-`astro.config.mjs` declara el esquema en `env.schema`:
+`astro.config.mjs` declara el esquema en `env.schema` (plantilla segura en `.env.example`):
 
-- `API_URL` (`string`, `client`, `public`)
-- `PORT` (`number`, `client`, `public`, opcional)
-- `API_SECRET` (`string`, `server`, `secret`)
+- **Generales**:
+  - `API_URL` (`string`, `client`, `public`)
+  - `PORT` (`number`, `client`, `public`, opcional)
+  - `API_SECRET` (`string`, `server`, `secret`)
+- **Firebase** (`client`, `public`, opcionales para no bloquear compilaciones sin credenciales):
+  - `FIREBASE_API_KEY`, `FIREBASE_AUTH_DOMAIN`, `FIREBASE_DATABASE_URL`, `FIREBASE_STORAGE_BUCKET`, `FIREBASE_MESSAGING_SENDER_ID`, `FIREBASE_APP_ID` (`string`)
+  - `FIREBASE_PROJECT_ID` (`string`, default `"actograduacion-bthsanjulian"`)
+  - `FIREBASE_USE_EMULATORS` (`boolean`, default `false`)
 
 No leer ni exponer secretos de `.env` o `.env.production` en respuestas, documentación o commits.
 
 ## Convenciones de desarrollo
 
 - **Formato** (`.editorconfig`): UTF-8, saltos de línea `LF`, indentación de **2 espacios**, sin espacios al final de línea y con salto de línea final.
-- **Imports**: usar los alias definidos en `tsconfig.json` (`@components/*`, `@layouts/*`, `@content/*`, `@datatypes/*`) en lugar de rutas relativas profundas.
+- **Imports**: usar los alias definidos en `tsconfig.json` (`@components/*`, `@layouts/*`, `@content/*`, `@datatypes/*`, `@lib/*`) en lugar de rutas relativas profundas.
 - **Tipos**: mantener actualizadas las interfaces en `src/types/datatypes.d.ts` cuando cambie la estructura de algún YAML.
 - **Estilos**: reutilizar las variables CSS definidas en `:root` dentro de `src/styles/global.css` (`--apple-*`, `--silver-*`, `--text-*`, `--padding-*`, `--margin-*`). Evitar variables no definidas (nota: algunas reglas existentes referencian `--green-950`, pero la paleta definida es `--apple-*`).
-- **Archivos generados e ignorados**: no editar manualmente `dist/` ni `.astro/`. La carpeta `docs/` está en `.gitignore` y no forma parte del sitio compilado.
+- **Archivos generados e ignorados**: no editar manualmente `dist/`, `.astro/` ni `.firebase/`. La carpeta `docs/` está en `.gitignore` y no forma parte del sitio compilado.
 - **Alcance**: hacer cambios mínimos y enfocados en la solicitud sin refactorizar componentes o datos no relacionados.
 
 ## Verificación antes de terminar
 
-Antes de dar una tarea por completada tras modificar código, rutas o archivos YAML:
+Antes de dar una tarea por completada tras modificar código, rutas, configuración o archivos YAML:
 
-1. Ejecutar `bun run build` para verificar que Astro compila correctamente todas las rutas estáticas (incluyendo cada `/desfile/[id]`) y que los archivos YAML son válidos.
+1. Ejecutar `bun run build` para verificar que Astro compila todas las rutas estáticas (incluyendo cada `/desfile/[id]`), que los archivos YAML son válidos y que se generan los artefactos PWA (`dist/sw.js` y `dist/manifest.webmanifest`).
 2. Si se modificaron datos en `src/content/`, confirmar que no haya errores de sintaxis YAML ni referencias huérfanas entre `carreras.yml`, `docente-especialidad.yml` y `estudiantes.yml`.
+3. Si se modificaron configuraciones de Firebase (`firebase.json`, `database.rules.json` o `src/lib/firebase/`), verificar que los JSON sean válidos y que los módulos TypeScript compilen sin errores de tipos.
