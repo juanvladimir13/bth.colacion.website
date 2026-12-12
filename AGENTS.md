@@ -18,7 +18,7 @@ Sitio web estático y **PWA** instalable construido con **Astro 7** para el acto
 - **PWA**: `@vite-pwa/astro` `^2.0.5` (v2 basado en `@unplugin-pwa/vite`, con *named export* `AstroPWAIntegration` y estrategia `generateSW` de Workbox).
 - **Firebase**: SDK modular `firebase` `^13.5.0` (Authentication y Realtime Database) + Firebase CLI (`firebase.json`, `.firebaserc`, `database.rules.json`).
 - **Runtime y gestor de paquetes**: Bun `>=1.2.0` (`bun.lock`) como gestor de paquetes y ejecutor de scripts por defecto, junto a **Node `>=22.14.0`** requerido en ejecución por `@vite-pwa/astro` v2 (`@unplugin-pwa/core` importa `findPackageJSON` de `node:module`). Los scripts `dev`, `build` y `preview` ejecutan `astro` directamente (sobre Node) sin `bunx --bun`.
-- **Lenguaje**: TypeScript en modo estricto (`extends: "astro/tsconfigs/strict"`).
+- **Lenguaje**: TypeScript en modo estricto (`extends: "astro/tsconfigs/strict"`). `typescript` está fijado a `^6` porque `astro check` no soporta TypeScript 7. El `tsconfig.json` no usa `baseUrl` (los `paths` son relativos con `./src/...`).
 - **Datos**: YAML importado directamente mediante `@rollup/plugin-yaml` `^4.1.2` (tipado de módulo en `src/types/yml.d.ts`).
 - **Estilos**: CSS nativo con variables en `src/styles/global.css` y estilos con alcance local (*scoped*) en cada componente `.astro`. No usa Tailwind ni otros frameworks CSS.
 
@@ -30,7 +30,7 @@ bun run dev                      # Servidor de desarrollo (astro dev)
 bun run build                    # Compilar sitio estático y PWA en dist/ (astro build)
 bun run preview                  # Previsualizar compilación local con PWA (astro preview)
 bun run host                     # Previsualizar expuesto en la red local (astro preview --host)
-bun run astro check              # Verificación de Astro/TypeScript si aplica
+bun run check                    # Verificación de tipos Astro/TypeScript (astro check, debe dar 0 errores)
 firebase emulators:start         # Emuladores locales (Auth, Realtime Database, Hosting y UI)
 firebase deploy --only database  # Desplegar reglas de Realtime Database (database.rules.json)
 firebase deploy --only hosting   # Desplegar dist/ en Firebase Hosting
@@ -42,7 +42,7 @@ Alias configurados en `tsconfig.json`:
 
 | Alias | Ruta real | Propósito |
 | --- | --- | --- |
-| `@layouts/*` | `src/layouts/*` | Layout base (`BaseLayout.astro`: `<head>`, Open Graph, Google Fonts `Roboto`, metaetiquetas PWA, `virtual:pwa-info`, registro de `src/pwa.ts`, `<Header />` y `global.css`) |
+| `@layouts/*` | `src/layouts/*` | Layout base (`BaseLayout.astro`: `<head>`, Open Graph y `canonical` dinámicos con dominio `https://actograduacion-bthsanjulian.web.app`, Google Fonts `Roboto`, metaetiquetas PWA, `virtual:pwa-info`, registro de `src/pwa.ts`, `<Header />` y `global.css`) |
 | `@pages/*` | `src/pages/*` | Rutas del sitio |
 | `@components/*` | `src/components/*` | Componentes reutilizables `.astro` |
 | `@content/*` | `src/content/*` | Archivos YAML con datos del evento |
@@ -120,14 +120,14 @@ Configurada en `astro.config.mjs` mediante `AstroPWAIntegration` (`@vite-pwa/ast
   - `FIREBASE_PROJECT_ID` (`string`, default `"actograduacion-bthsanjulian"`)
   - `FIREBASE_USE_EMULATORS` (`boolean`, default `false`)
 
-No leer ni exponer secretos de `.env` o `.env.production` en respuestas, documentación o commits.
+No leer ni exponer secretos de `.env`, `.env.production` o `.env.development` en respuestas, documentación o commits. `.gitignore` ignora `.env` y `.env.*` (excepto `.env.example`): no versionar archivos de entorno.
 
 ## Convenciones de desarrollo
 
 - **Formato** (`.editorconfig`): UTF-8, saltos de línea `LF`, indentación de **2 espacios**, sin espacios al final de línea y con salto de línea final.
 - **Imports**: usar los alias definidos en `tsconfig.json` (`@components/*`, `@layouts/*`, `@content/*`, `@datatypes/*`, `@lib/*`) en lugar de rutas relativas profundas.
 - **Tipos**: mantener actualizadas las interfaces en `src/types/datatypes.d.ts` cuando cambie la estructura de algún YAML.
-- **Estilos**: reutilizar las variables CSS definidas en `:root` dentro de `src/styles/global.css` (`--apple-*`, `--silver-*`, `--text-*`, `--padding-*`, `--margin-*`). Evitar variables no definidas (nota: algunas reglas existentes referencian `--green-950`, pero la paleta definida es `--apple-*`).
+- **Estilos**: reutilizar las variables CSS definidas en `:root` dentro de `src/styles/global.css` (`--apple-*`, `--silver-*`, `--text-*`, `--padding-*`, `--margin-*`). Evitar variables no definidas (la paleta definida es `--apple-*` y `--silver-*`; no existe `--green-*`).
 - **Archivos generados e ignorados**: no editar manualmente `dist/`, `.astro/` ni `.firebase/`. La carpeta `docs/` está en `.gitignore` y no forma parte del sitio compilado.
 - **Alcance**: hacer cambios mínimos y enfocados en la solicitud sin refactorizar componentes o datos no relacionados.
 
@@ -137,4 +137,5 @@ Antes de dar una tarea por completada tras modificar código, rutas, configuraci
 
 1. Ejecutar `bun run build` para verificar que Astro compila todas las rutas estáticas (incluyendo cada `/desfile/[id]`), que los archivos YAML son válidos y que se generan los artefactos PWA (`dist/sw.js` y `dist/manifest.webmanifest`).
 2. Si se modificaron datos en `src/content/`, confirmar que no haya errores de sintaxis YAML ni referencias huérfanas entre `carreras.yml`, `docente-especialidad.yml` y `estudiantes.yml`.
-3. Si se modificaron configuraciones de Firebase (`firebase.json`, `database.rules.json` o `src/lib/firebase/`), verificar que los JSON sean válidos y que los módulos TypeScript compilen sin errores de tipos.
+3. Ejecutar `bun run check` y confirmar 0 errores de tipos (los YAML se importan como `any`: tipar con `@datatypes/datatypes` los parámetros de `map`/`filter`).
+4. Si se modificaron configuraciones de Firebase (`firebase.json`, `database.rules.json` o `src/lib/firebase/`), verificar que los JSON sean válidos y que los módulos TypeScript compilen sin errores de tipos.
