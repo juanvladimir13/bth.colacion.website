@@ -50,6 +50,14 @@ import BaseLayout from "@layouts/BaseLayout.astro";
         ¿No tienes cuenta? contacta a 71686105 para crear una cuenta
       </p>
     </section>
+
+    <section id="no-role-section" class="card" hidden>
+      <h3 class="card-title">Cuenta sin rol asignado</h3>
+      <p id="no-role-message" class="feedback feedback-error" role="alert"></p>
+      <button id="admin-logout-btn" type="button" class="btn btn-secondary">
+        Cerrar sesión
+      </button>
+    </section>
   </div>
 
   <script>
@@ -156,6 +164,17 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     background-color: var(--apple-700);
   }
 
+  .btn-secondary {
+    background-color: var(--silver-200);
+    color: var(--silver-950);
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .btn-secondary:hover:not(:disabled) {
+    background-color: var(--silver-300);
+  }
+
   .feedback {
     font-size: var(--text-14);
     padding: 8px 10px;
@@ -174,14 +193,5 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     text-align: center;
     font-size: var(--text-14);
     color: var(--silver-700);
-  }
-
-  .auth-switch a {
-    color: var(--apple-700);
-    font-weight: 500;
-  }
-
-  .auth-switch a:hover {
-    color: var(--apple-900);
   }
 </style>

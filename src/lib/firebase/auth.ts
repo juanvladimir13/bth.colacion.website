@@ -1,61 +1,17 @@
-import { getApp, getApps, initializeApp, type FirebaseApp } from 'firebase/app';
 import {
-  connectAuthEmulator,
-  createUserWithEmailAndPassword,
-  deleteUser,
-  GoogleAuthProvider,
-  inMemoryPersistence,
-  initializeAuth,
   onAuthStateChanged,
   signInWithEmailAndPassword,
-  signInWithPopup,
   signOut,
-  type Auth,
   type Unsubscribe,
   type User,
   type UserCredential,
 } from 'firebase/auth';
 import { getFirebaseAuth } from './app';
-import { assertFirebaseConfig, firebaseConfig, useFirebaseEmulators } from './config';
-import { readData, writeData } from './database';
+import { readData } from './database';
 import type { IUserProfile, UserRole } from './types';
-
-const SECONDARY_APP_NAME = 'secondary-auth';
-let secondaryAuthInstance: Auth | null = null;
-let secondaryEmulatorConnected = false;
-
-function getSecondaryAuth(): Auth {
-  if (!secondaryAuthInstance) {
-    const existing = getApps().find((app) => app.name === SECONDARY_APP_NAME);
-    let secondaryApp: FirebaseApp;
-    if (existing) {
-      secondaryApp = getApp(SECONDARY_APP_NAME);
-    } else {
-      assertFirebaseConfig();
-      secondaryApp = initializeApp(firebaseConfig, SECONDARY_APP_NAME);
-    }
-    secondaryAuthInstance = initializeAuth(secondaryApp, {
-      persistence: inMemoryPersistence,
-    });
-  }
-
-  if (useFirebaseEmulators && !secondaryEmulatorConnected && typeof window !== 'undefined') {
-    connectAuthEmulator(secondaryAuthInstance, 'http://127.0.0.1:9099', {
-      disableWarnings: true,
-    });
-    secondaryEmulatorConnected = true;
-  }
-
-  return secondaryAuthInstance;
-}
 
 export function signInWithEmail(email: string, password: string): Promise<UserCredential> {
   return signInWithEmailAndPassword(getFirebaseAuth(), email, password);
-}
-
-export function signInWithGoogle(): Promise<UserCredential> {
-  const provider = new GoogleAuthProvider();
-  return signInWithPopup(getFirebaseAuth(), provider);
 }
 
 export function signOutUser(): Promise<void> {
@@ -77,42 +33,6 @@ export function getUserProfile(uid: string): Promise<IUserProfile | null> {
 export async function getUserRole(uid: string): Promise<UserRole | null> {
   const profile = await getUserProfile(uid);
   return profile?.rol ?? null;
-}
-
-export interface RegisteredUserResult extends IUserProfile {
-  uid: string;
-}
-
-export async function registerUserWithRole(
-  email: string,
-  password: string,
-  rol: UserRole,
-  options: { keepCurrentSession?: boolean } = {},
-): Promise<RegisteredUserResult> {
-  const normalizedEmail = email.trim().toLowerCase();
-  const keepCurrentSession = options.keepCurrentSession ?? getCurrentUser() !== null;
-  const targetAuth = keepCurrentSession ? getSecondaryAuth() : getFirebaseAuth();
-
-  const credential = await createUserWithEmailAndPassword(targetAuth, normalizedEmail, password);
-  const uid = credential.user.uid;
-  await credential.user.getIdToken(true);
-  const profile: IUserProfile = {
-    correo: normalizedEmail,
-    rol,
-  };
-
-  try {
-    await writeData<IUserProfile>(`users/${uid}`, profile);
-  } catch (error) {
-    await deleteUser(credential.user).catch(() => {});
-    throw error;
-  } finally {
-    if (keepCurrentSession) {
-      await signOut(targetAuth).catch(() => {});
-    }
-  }
-
-  return { uid, ...profile };
 }
 
 export type UnauthorizedReason = 'unauthenticated' | 'forbidden';
@@ -201,10 +121,10 @@ export function getAuthErrorMessage(error: unknown): string {
       return 'Error de conexión. Verifica tu acceso a internet.';
     case 'PERMISSION_DENIED':
     case 'permission-denied':
-      return 'Permiso denegado en Realtime Database al guardar el rol. Verifica las reglas desplegadas (firebase deploy --only database).';
+      return 'Permiso denegado en Realtime Database.';
     default:
       if (error instanceof Error && /permission_denied|permission denied/i.test(error.message)) {
-        return 'Permiso denegado en Realtime Database al guardar el rol. Verifica las reglas desplegadas (firebase deploy --only database).';
+        return 'Permiso denegado en Realtime Database.';
       }
       if (error instanceof Error && error.message.includes('[Firebase]')) {
         return error.message;

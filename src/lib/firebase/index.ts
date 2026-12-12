@@ -13,12 +13,9 @@ export {
   getUserProfile,
   getUserRole,
   onAuthChange,
-  registerUserWithRole,
   requireRoles,
   signInWithEmail,
-  signInWithGoogle,
   signOutUser,
-  type RegisteredUserResult,
   type RequireRolesOptions,
   type UnauthorizedReason,
 } from './auth';

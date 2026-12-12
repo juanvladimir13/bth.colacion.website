@@ -4,6 +4,7 @@ import {
   getUserRole,
   onAuthChange,
   signInWithEmail,
+  signOutUser,
   type UserRole,
 } from "@lib/firebase";
 
@@ -23,6 +24,9 @@ function clearFeedback(element: HTMLElement | null): void {
 function initAdmin(): void {
   const loadingEl = document.getElementById("admin-loading");
   const loginSection = document.getElementById("login-section");
+  const noRoleSection = document.getElementById("no-role-section");
+  const noRoleMessage = document.getElementById("no-role-message");
+  const adminLogoutBtn = document.getElementById("admin-logout-btn") as HTMLButtonElement | null;
 
   const loginForm = document.getElementById("login-form") as HTMLFormElement | null;
   const loginEmailInput = document.getElementById("login-email") as HTMLInputElement | null;
@@ -56,6 +60,7 @@ function initAdmin(): void {
     } catch (error) {
       console.error("[Admin] Error al iniciar sesión:", error);
       showFeedback(loginFeedback, getAuthErrorMessage(error));
+    } finally {
       if (loginSubmit) {
         loginSubmit.disabled = false;
         loginSubmit.textContent = "Iniciar sesión";
@@ -63,28 +68,47 @@ function initAdmin(): void {
     }
   });
 
+  adminLogoutBtn?.addEventListener("click", async () => {
+    adminLogoutBtn.disabled = true;
+    try {
+      await signOutUser();
+    } catch (error) {
+      console.error("[Admin] Error al cerrar sesión:", error);
+    } finally {
+      adminLogoutBtn.disabled = false;
+    }
+  });
+
   try {
     onAuthChange(async (user) => {
       if (!user) {
         if (loadingEl) loadingEl.hidden = true;
+        if (noRoleSection) noRoleSection.hidden = true;
         if (loginSection) loginSection.hidden = false;
         return;
       }
 
       if (loginSection) loginSection.hidden = true;
 
-      if (nextTarget) {
-        let rol: UserRole | null = null;
-        try {
-          rol = await getUserRole(user.uid);
-        } catch (error) {
-          console.error("[Admin] Error al consultar rol:", error);
-        }
+      let rol: UserRole | null = null;
+      try {
+        rol = await getUserRole(user.uid);
+      } catch (error) {
+        console.error("[Admin] Error al consultar rol:", error);
+      }
 
-        if (canAccessPath(rol, nextTarget)) {
-          window.location.replace(nextTarget);
-          return;
+      if (!rol) {
+        if (loadingEl) loadingEl.hidden = true;
+        if (noRoleMessage) {
+          noRoleMessage.textContent = `La cuenta ${user.email ?? user.uid} (UID: ${user.uid}) no tiene un rol asignado en Realtime Database.`;
         }
+        if (noRoleSection) noRoleSection.hidden = false;
+        return;
+      }
+
+      if (nextTarget && canAccessPath(rol, nextTarget)) {
+        window.location.replace(nextTarget);
+        return;
       }
 
       window.location.replace("/");
