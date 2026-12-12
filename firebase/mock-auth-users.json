@@ -1,0 +1,27 @@
+[
+  {
+    "correo": "admin@bthsanjulian.edu.bo",
+    "contrasena": "AdminBth2026!",
+    "rol": "admin"
+  },
+  {
+    "correo": "control1@bthsanjulian.edu.bo",
+    "contrasena": "ControlBth2026!",
+    "rol": "control"
+  },
+  {
+    "correo": "control2@bthsanjulian.edu.bo",
+    "contrasena": "ControlBth2026!",
+    "rol": "control"
+  },
+  {
+    "correo": "locutor1@bthsanjulian.edu.bo",
+    "contrasena": "LocutorBth2026!",
+    "rol": "locutor"
+  },
+  {
+    "correo": "locutor2@bthsanjulian.edu.bo",
+    "contrasena": "LocutorBth2026!",
+    "rol": "locutor"
+  }
+]

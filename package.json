@@ -50,6 +50,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
+    "seed:auth": "bun run scripts/seed-firebase-auth.ts",
     "host": "astro preview --host",
     "astro": "astro"
   }
