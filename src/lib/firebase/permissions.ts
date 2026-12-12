@@ -7,6 +7,8 @@ export const ROUTE_PERMISSIONS: Record<AdminRouteKey, readonly UserRole[]> = {
   locutor: ['admin', 'locutor'],
 };
 
+const DUMMY_ORIGIN = 'https://actograduacion-bthsanjulian.web.app';
+
 export function canAccessRoute(rol: UserRole | null, route: AdminRouteKey): boolean {
   if (!rol) return false;
   return ROUTE_PERMISSIONS[route].includes(rol);
@@ -23,13 +25,22 @@ export function resolveAdminRouteKey(pathname: string): AdminRouteKey | null {
 }
 
 export function isSafeInternalAdminPath(target: string): boolean {
-  return target.startsWith('/admin/') && !target.startsWith('//') && !target.includes('://');
+  if (!target.startsWith('/admin/') || target.startsWith('//') || target.includes('\\')) {
+    return false;
+  }
+
+  try {
+    const parsed = new URL(target, DUMMY_ORIGIN);
+    return parsed.origin === DUMMY_ORIGIN && resolveAdminRouteKey(parsed.pathname) !== null;
+  } catch {
+    return false;
+  }
 }
 
 export function canAccessPath(rol: UserRole | null, target: string): boolean {
   if (!isSafeInternalAdminPath(target)) return false;
-  const pathname = target.split(/[?#]/, 1)[0];
-  const key = resolveAdminRouteKey(pathname);
+  const parsed = new URL(target, DUMMY_ORIGIN);
+  const key = resolveAdminRouteKey(parsed.pathname);
   if (!key) return false;
   return canAccessRoute(rol, key);
 }
