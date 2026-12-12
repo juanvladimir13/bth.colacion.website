@@ -40,9 +40,9 @@
     }
   },
   "scripts": {
-    "dev": "bunx --bun astro dev",
-    "build": "bunx --bun astro build",
-    "preview": "bunx --bun astro preview",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
     "host": "astro preview --host",
     "astro": "astro"
   }
