@@ -72,6 +72,7 @@ export default defineConfig({
       generateSW: {
         globPatterns: ['**/*.{js,css,html}'],
         navigateFallback: '/',
+        navigateFallbackDenylist: [/^\/__\//],
         cleanupOutdatedCaches: true,
         runtimeCaching: [
           {
@@ -125,6 +126,24 @@ export default defineConfig({
       API_URL: envField.string({ context: "client", access: "public" }),
       PORT: envField.number({ context: "client", access: "public", optional: true }),
       API_SECRET: envField.string({ context: "server", access: "secret" }),
+      FIREBASE_API_KEY: envField.string({ context: "client", access: "public", optional: true }),
+      FIREBASE_AUTH_DOMAIN: envField.string({ context: "client", access: "public", optional: true }),
+      FIREBASE_DATABASE_URL: envField.string({ context: "client", access: "public", optional: true }),
+      FIREBASE_PROJECT_ID: envField.string({
+        context: "client",
+        access: "public",
+        optional: true,
+        default: "actograduacion-bthsanjulian",
+      }),
+      FIREBASE_STORAGE_BUCKET: envField.string({ context: "client", access: "public", optional: true }),
+      FIREBASE_MESSAGING_SENDER_ID: envField.string({ context: "client", access: "public", optional: true }),
+      FIREBASE_APP_ID: envField.string({ context: "client", access: "public", optional: true }),
+      FIREBASE_USE_EMULATORS: envField.boolean({
+        context: "client",
+        access: "public",
+        optional: true,
+        default: false,
+      }),
     }
   }
 });
