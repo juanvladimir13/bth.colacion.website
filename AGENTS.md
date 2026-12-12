@@ -111,10 +111,6 @@ Configurada en `astro.config.mjs` mediante `AstroPWAIntegration` (`@vite-pwa/ast
 
 `astro.config.mjs` declara el esquema en `env.schema` (plantilla segura en `.env.example`):
 
-- **Generales**:
-  - `API_URL` (`string`, `client`, `public`)
-  - `PORT` (`number`, `client`, `public`, opcional)
-  - `API_SECRET` (`string`, `server`, `secret`)
 - **Firebase** (`client`, `public`, opcionales para no bloquear compilaciones sin credenciales):
   - `FIREBASE_API_KEY`, `FIREBASE_AUTH_DOMAIN`, `FIREBASE_DATABASE_URL`, `FIREBASE_STORAGE_BUCKET`, `FIREBASE_MESSAGING_SENDER_ID`, `FIREBASE_APP_ID` (`string`)
   - `FIREBASE_PROJECT_ID` (`string`, default `"actograduacion-bthsanjulian"`)
