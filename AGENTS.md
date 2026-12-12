@@ -31,6 +31,8 @@ bun run build                    # Compilar sitio estático y PWA en dist/ (astr
 bun run preview                  # Previsualizar compilación local con PWA (astro preview)
 bun run host                     # Previsualizar expuesto en la red local (astro preview --host)
 bun run check                    # Verificación de tipos Astro/TypeScript (astro check, debe dar 0 errores)
+bun run seed:auth                # Cargar usuarios de prueba en Firebase Auth y /users (RTDB)
+bun run seed:db                  # Cargar mock-estudiantes.json en Firebase Realtime Database
 firebase emulators:start         # Emuladores locales (Auth, Realtime Database, Hosting y UI)
 firebase deploy --only database  # Desplegar reglas de Realtime Database (database.rules.json)
 firebase deploy --only hosting   # Desplegar dist/ en Firebase Hosting
@@ -42,13 +44,13 @@ Alias configurados en `tsconfig.json`:
 
 | Alias | Ruta real | Propósito |
 | --- | --- | --- |
-| `@layouts/*` | `src/layouts/*` | Layout base (`BaseLayout.astro`: `<head>`, Open Graph y `canonical` dinámicos con dominio `https://actograduacion-bthsanjulian.web.app`, Google Fonts `Roboto`, metaetiquetas PWA, `virtual:pwa-info`, registro de `src/pwa.ts`, `<Header />` y `global.css`) |
+| `@layouts/*` | `src/layouts/*` | Layout base (`BaseLayout.astro`: `<head>`, Open Graph y Twitter Cards con `public/og-image.png`, `canonical` dinámico con `Astro.site`, `noindex` para rutas internas, Google Fonts `Roboto`, metaetiquetas PWA, `virtual:pwa-info`, registro de `src/pwa.ts`, `<Header />` y `global.css`) |
 | `@pages/*` | `src/pages/*` | Rutas del sitio |
 | `@components/*` | `src/components/*` | Componentes reutilizables `.astro` |
 | `@content/*` | `src/content/*` | Archivos YAML con datos del evento |
 | `@datatypes/*` | `src/types/*` | Interfaces TypeScript (`datatypes.d.ts`) y declaraciones de módulos (`yml.d.ts`, `pwa.d.ts`) |
 | `@lib/*` | `src/lib/*` | Servicios y utilidades cliente (ej. capa modular `src/lib/firebase/`) |
-| `@scripts/*` | `src/scripts/*` | Scripts de navegador extraídos de las páginas (ej. `control.js`, `locutor.js`) |
+| `@scripts/*` | `src/scripts/*` | Scripts de navegador extraídos de las páginas (`admin.ts`, `header-auth.ts`, `control.js`, `locutor.js`) |
 
 ### Rutas principales (`src/pages/`)
 
@@ -56,6 +58,10 @@ Alias configurados en `tsconfig.json`:
 - `/programa` (`programa.astro`): orden del acto (constante `PROGRAMA_ESPECIAL` en la propia página), seguido del plantel administrativo y el plantel docente por especialidad (`docentes.yml`, ancla `#plantel`).
 - `/desfile` (`desfile/index.astro`): listado de especialidades con enlace al orden de ingreso (`/desfile/[id]`).
 - `/desfile/[id]` (`desfile/[id].astro`): rutas estáticas generadas con `getStaticPaths()` a partir de `carreras.yml`; muestra docentes/paralelos (`docente-especialidad.yml`) y sus estudiantes (`estudiantes.yml`), con barra inferior fija de pestañas por paralelo (`ParaleloTabs.astro`) sincronizada por hash (`#paralelo-<clave>`).
+- `/admin` (`admin/index.astro`): inicio de sesión con correo/contraseña (`admin.ts`), marcado con `noindex={true}`; si ya existe sesión con rol válido redirige a `?next=` o `/`.
+- `/admin/control` y `/admin/control/[id]`: control de puntualidad (`P`/`A`) en Realtime Database usando `data-db-key`, protegido con `requireRoles(ROUTE_PERMISSIONS.control)` (`admin`, `control`, `locutor`).
+- `/admin/locutor` y `/admin/locutor/[id]`: lectura en tiempo real del estado de ingreso y marcado de entrega de título (`registered`), protegido con `requireRoles(ROUTE_PERMISSIONS.locutor)` (`admin`, `locutor`).
+- `/404` (`404.astro`): página de error 404 en español (`noindex={true}`).
 
 ### Componentes (`src/components/`)
 
@@ -65,8 +71,8 @@ Alias configurados en `tsconfig.json`:
 
 ### Activos estáticos (`public/`)
 
-- `public/favicon.ico` e íconos PWA en la raíz de `public/`: `pwa-192x192.png`, `pwa-512x512.png`, `maskable-icon-512x512.png` y `apple-touch-icon-180x180.png`.
-- Imágenes e iconos en `public/img/` (`escudo-bth.png`, `people.svg`, `birrete.svg`, etc.).
+- `public/favicon.ico`, `public/og-image.png` (`1200×630` para Open Graph/Twitter) e íconos PWA en la raíz de `public/`: `pwa-192x192.png`, `pwa-512x512.png`, `maskable-icon-512x512.png` y `apple-touch-icon-180x180.png`.
+- Imágenes e iconos en `public/img/`: `escudo-bth.png`, `people.svg`, `birrete.svg`.
 
 ## Configuración PWA
 
@@ -83,14 +89,19 @@ Configurada en `astro.config.mjs` mediante `AstroPWAIntegration` (`@vite-pwa/ast
 - Proyecto Firebase por defecto en `.firebaserc`: `actograduacion-bthsanjulian`.
 - `firebase.json`:
   - `hosting`: sirve `dist/` con cabeceras `Cache-Control: no-cache` para `/sw.js` y `Content-Type: application/manifest+json; charset=utf-8` + revalidación para `/manifest.webmanifest`.
-  - `database`: apunta a `database.rules.json` (reglas iniciales: lectura pública `".read": true`, escritura restringida a usuarios autenticados `".write": "auth != null"`).
+  - `database`: apunta a `database.rules.json` (reglas RBAC: `/users/$uid` lectura del propio usuario o `admin` y escritura solo `admin`; en `$especialidad/$estudianteId`, lectura pública, `assistance` escritura para `admin`/`control`/`locutor` y `registered` escritura para `admin`/`locutor`).
   - `emulators`: `auth` (`9099`), `database` (`9000`), `hosting` (`5000`) y `ui` (`4000`) con `singleProjectMode: true`.
 - Capa cliente modular en `src/lib/firebase/` (importar desde `@lib/firebase` solo en scripts de navegador):
   - `config.ts`: lee `astro:env/client`, expone `firebaseConfig`, `useFirebaseEmulators`, `isFirebaseConfigured()` y `assertFirebaseConfig()`.
   - `app.ts`: inicialización *singleton* perezosa (`getFirebaseApp`, `getFirebaseAuth`, `getRealtimeDb`) con conexión automática a emuladores locales cuando `FIREBASE_USE_EMULATORS=true`.
-  - `auth.ts`: `signInWithEmail`, `signInWithGoogle`, `signOutUser`, `onAuthChange` y `getCurrentUser`.
+  - `auth.ts`: `signInWithEmail`, `signOutUser`, `onAuthChange`, `getCurrentUser`, `getUserProfile`, `getUserRole`, `requireRoles` y `getAuthErrorMessage`.
+  - `permissions.ts`: matriz `ROUTE_PERMISSIONS`, `canAccessRoute`, `canAccessPath`, `isSafeInternalAdminPath` y `resolveAdminRouteKey`.
+  - `types.ts`: tipos `UserRole`, `IMockAuthUser` e `IUserProfile`.
   - `database.ts`: `getDbRef`, `readData`, `writeData`, `updateData`, `pushData`, `removeData` y `subscribeToPath`.
   - `index.ts`: *barrel export*.
+- Scripts de carga directa (`scripts/` + `firebase/`):
+  - `scripts/seed-firebase-auth.ts` (`bun run seed:auth`): carga usuarios de `firebase/mock-auth-users.json` en Firebase Auth (`FIREBASE_API_KEY`) y `/users/{uid}` vía Firebase CLI.
+  - `scripts/seed-firebase-db.ts` (`bun run seed:db`): carga `firebase/mock-estudiantes.json` en Firebase Realtime Database vía Firebase CLI preservando `/users`.
 
 ## Modelo de datos YAML (`src/content/`)
 
@@ -99,7 +110,7 @@ Configurada en `astro.config.mjs` mediante `AstroPWAIntegration` (`@vite-pwa/ast
 - `docentes.yml` (`IDocentes[]`): listado de docentes por especialidad mostrado en `/programa#plantel`. `EspecialidadDocenteItem.astro` usa `set:html`, por lo que admite etiquetas HTML simples como `<strong>Coordinador</strong>`.
 - `docente-especialidad.yml` (`IDocenteEspecialidad[]`): asocia cada especialidad (`id`) con sus `docentes` (`id`, `nombre`, `paralelo`).
 - `estudiantes.yml` (`IEstudiante[]`): lista plana con `id` (numérico correlativo desde `1`), `apellidos`, `nombres`, `especialidad`, `ue` y `curso_id`.
-- Existen scripts auxiliares de Python (`capitalize_yml.py`) fuera del flujo de compilación de Astro para normalización puntual de datos YAML.
+- Existen scripts auxiliares de Python (`src/content/capitalize_yml.py`) fuera del flujo de compilación de Astro para normalización puntual de datos YAML.
 
 ### Integridad referencial obligatoria
 
