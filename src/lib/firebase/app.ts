@@ -29,6 +29,7 @@ export function getFirebaseAuth(): Auth {
 
 export function getRealtimeDb(): Database {
   if (!databaseInstance) {
+    getFirebaseAuth();
     databaseInstance = getDatabase(getFirebaseApp());
   }
   if (useFirebaseEmulators && !dbEmulatorConnected && typeof window !== 'undefined') {

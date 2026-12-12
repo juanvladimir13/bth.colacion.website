@@ -95,6 +95,7 @@ export async function registerUserWithRole(
 
   const credential = await createUserWithEmailAndPassword(targetAuth, normalizedEmail, password);
   const uid = credential.user.uid;
+  await credential.user.getIdToken(true);
   const profile: IUserProfile = {
     correo: normalizedEmail,
     rol,
@@ -199,7 +200,13 @@ export function getAuthErrorMessage(error: unknown): string {
       return 'El inicio de sesión con correo y contraseña no está habilitado en Firebase.';
     case 'auth/network-request-failed':
       return 'Error de conexión. Verifica tu acceso a internet.';
+    case 'PERMISSION_DENIED':
+    case 'permission-denied':
+      return 'Permiso denegado en Realtime Database al guardar el rol. Verifica las reglas desplegadas (firebase deploy --only database).';
     default:
+      if (error instanceof Error && /permission_denied|permission denied/i.test(error.message)) {
+        return 'Permiso denegado en Realtime Database al guardar el rol. Verifica las reglas desplegadas (firebase deploy --only database).';
+      }
       if (error instanceof Error && error.message.includes('[Firebase]')) {
         return error.message;
       }
