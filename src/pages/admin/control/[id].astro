@@ -43,15 +43,16 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
 };
 ---
 
-<BaseLayout title={especialidad.title} noindex={true}>
+<BaseLayout title={`Control - ${especialidad.nombre} | BTH San Julián`} noindex={true}>
   <div id="control-loading" class="container guard-loading">
     <p>Verificando permisos...</p>
   </div>
 
-  <div id="control-content" hidden>
+  <div id="control-content" data-db-key={especialidad.title} hidden>
     <div class="container control-container">
       <h2 class="title">{especialidad.nombre}</h2>
       <p class="subtitle">Orden de ingreso</p>
+      <p id="control-feedback" class="sync-feedback" role="alert" hidden></p>
       {
         teachers!.docentes.map((docente: IDocente, docenteIndex: number) => (
           <section
@@ -103,5 +104,15 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
     font-size: var(--text-18);
     font-weight: 300;
     margin-bottom: 15px;
+  }
+
+  .sync-feedback {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: var(--text-14);
+    margin-bottom: 12px;
   }
 </style>

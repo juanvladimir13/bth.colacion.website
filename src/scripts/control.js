@@ -1,4 +1,5 @@
 import {
+  getAuthErrorMessage,
   requireRoles,
   ROUTE_PERMISSIONS,
   subscribeToPath,
@@ -6,52 +7,73 @@ import {
 } from "@lib/firebase";
 
 let initialized = false;
+let dbKey = "";
+const syncedAssistance = new Map();
+
+const showFeedback = (message) => {
+  const el = document.getElementById("control-feedback");
+  if (!el) return;
+  el.textContent = message;
+  el.hidden = false;
+};
+
+const clearFeedback = () => {
+  const el = document.getElementById("control-feedback");
+  if (!el) return;
+  el.textContent = "";
+  el.hidden = true;
+};
+
+const applyAssistanceToRadios = (userId, value) => {
+  const assistancePuntual = document.querySelector(`[data-puntual="${userId}"]`);
+  const assistanceAtrasado = document.querySelector(`[data-atrasado="${userId}"]`);
+  if (!assistancePuntual || !assistanceAtrasado) return;
+
+  assistancePuntual.checked = value === "P";
+  assistanceAtrasado.checked = value === "A";
+};
 
 const updateEstudiante = (userId, value) => {
-  const databaseName = document.title;
-  updateData(`${databaseName}/${userId}`, { assistance: value }).catch(
-    (error) => {
+  if (!dbKey) return;
+  clearFeedback();
+
+  const previousValue = syncedAssistance.get(userId) ?? "";
+  updateData(`${dbKey}/${userId}`, { assistance: value })
+    .then(() => {
+      syncedAssistance.set(userId, value);
+    })
+    .catch((error) => {
       console.error("[Control] Error al actualizar asistencia:", error);
-    },
-  );
+      applyAssistanceToRadios(userId, previousValue);
+      showFeedback(getAuthErrorMessage(error));
+    });
 };
 
 const updateAssistance = (data) => {
-  if (!data) return;
+  const snapshot = data ?? {};
+  const radios = document.querySelectorAll("[data-puntual]");
 
-  for (const key in data) {
-    const estudiante = data[key];
-    if (!estudiante) continue;
-
-    const assistancePuntual = document.querySelector(
-      `[data-puntual="${key}"]`,
-    );
-    const assistanceAtrasado = document.querySelector(
-      `[data-atrasado="${key}"]`,
-    );
-
-    if (assistanceAtrasado && assistancePuntual) {
-      if (estudiante.assistance === "") {
-        assistancePuntual.checked = false;
-        assistanceAtrasado.checked = false;
-      } else if (estudiante.assistance === "P" && !assistancePuntual.checked) {
-        assistancePuntual.checked = true;
-      } else if (estudiante.assistance === "A" && !assistanceAtrasado.checked) {
-        assistanceAtrasado.checked = true;
-      }
-    }
-  }
+  radios.forEach((puntualEl) => {
+    const key = puntualEl.getAttribute("data-puntual");
+    if (!key) return;
+    const estudiante = snapshot[key];
+    const assistance = typeof estudiante?.assistance === "string" ? estudiante.assistance : "";
+    syncedAssistance.set(key, assistance);
+    applyAssistanceToRadios(key, assistance);
+  });
 };
 
 const onListener = () => {
-  const databaseName = document.title;
+  if (!dbKey) return;
   subscribeToPath(
-    databaseName,
+    dbKey,
     (data) => {
+      clearFeedback();
       updateAssistance(data);
     },
     (error) => {
       console.error("[Control] Error al escuchar Realtime Database:", error);
+      showFeedback(getAuthErrorMessage(error));
     },
   );
 };
@@ -78,6 +100,7 @@ const initControl = () => {
 const startControlGuard = () => {
   const loadingEl = document.getElementById("control-loading");
   const contentEl = document.getElementById("control-content");
+  dbKey = contentEl?.dataset.dbKey ?? "";
 
   requireRoles(ROUTE_PERMISSIONS.control, {
     redirectTo: "/admin",

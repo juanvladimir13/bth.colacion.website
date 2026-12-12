@@ -1,4 +1,5 @@
 import {
+  getAuthErrorMessage,
   requireRoles,
   ROUTE_PERMISSIONS,
   subscribeToPath,
@@ -6,72 +7,101 @@ import {
 } from "@lib/firebase";
 
 let initialized = false;
+let dbKey = "";
+const syncedRegistered = new Map();
 
-const updateAssistance = (data) => {
-  if (!data) return;
+const showFeedback = (message) => {
+  const el = document.getElementById("locutor-feedback");
+  if (!el) return;
+  el.textContent = message;
+  el.hidden = false;
+};
 
-  for (const key in data) {
-    const estudiante = data[key];
-    if (!estudiante) continue;
+const clearFeedback = () => {
+  const el = document.getElementById("locutor-feedback");
+  if (!el) return;
+  el.textContent = "";
+  el.hidden = true;
+};
 
-    const checkedElement = document.getElementById(`data-checkbox-${key}`);
-    if (checkedElement && checkedElement.checked !== Boolean(estudiante.registered)) {
-      checkedElement.checked = Boolean(estudiante.registered);
-    }
+const applyRegisteredState = (userId, isRegistered) => {
+  const checkedElement = document.getElementById(`data-checkbox-${userId}`);
+  if (checkedElement) {
+    checkedElement.checked = Boolean(isRegistered);
+  }
 
-    const nombre = document.getElementById(`estudiante-nombre-${key}`);
-    if (nombre) {
-      nombre.classList.toggle("estudiante-through", Boolean(estudiante.registered));
-    }
-
-    const onlineElement = document.querySelector(
-      `[data-registered="${key}"]`,
-    );
-
-    if (onlineElement) {
-      let className = "offline";
-      if (estudiante.assistance === "P") {
-        className = "online";
-      } else if (estudiante.assistance === "A") {
-        className = "late";
-      }
-
-      if (!onlineElement.classList.contains(className)) {
-        onlineElement.classList.remove("online", "offline", "late");
-        onlineElement.classList.add(className);
-      }
-    }
+  const nombre = document.getElementById(`estudiante-nombre-${userId}`);
+  if (nombre) {
+    nombre.classList.toggle("estudiante-through", Boolean(isRegistered));
   }
 };
 
+const updateAssistance = (data) => {
+  const snapshot = data ?? {};
+  const statusBadges = document.querySelectorAll("[data-registered]");
+
+  statusBadges.forEach((onlineElement) => {
+    const key = onlineElement.getAttribute("data-registered");
+    if (!key) return;
+
+    const estudiante = snapshot[key];
+    const isRegistered = Boolean(estudiante?.registered);
+    syncedRegistered.set(key, isRegistered);
+    applyRegisteredState(key, isRegistered);
+
+    let className = "offline";
+    if (estudiante?.assistance === "P") {
+      className = "online";
+    } else if (estudiante?.assistance === "A") {
+      className = "late";
+    }
+
+    if (!onlineElement.classList.contains(className)) {
+      onlineElement.classList.remove("online", "offline", "late");
+      onlineElement.classList.add(className);
+    }
+  });
+};
+
 const onListener = () => {
-  const databaseName = document.title;
+  if (!dbKey) return;
   subscribeToPath(
-    databaseName,
+    dbKey,
     (data) => {
+      clearFeedback();
       updateAssistance(data);
     },
     (error) => {
       console.error("[Locutor] Error al escuchar Realtime Database:", error);
+      showFeedback(getAuthErrorMessage(error));
     },
   );
 };
 
 const updateRegistered = (userId, value) => {
-  const databaseName = document.title;
+  if (!dbKey) return false;
+  clearFeedback();
+
   const assistanceEl = document.querySelector(`[data-registered="${userId}"]`);
+  const isPresent =
+    assistanceEl &&
+    (assistanceEl.classList.contains("online") || assistanceEl.classList.contains("late"));
 
-  if (assistanceEl && assistanceEl.classList.contains("online")) {
-    updateData(`${databaseName}/${userId}`, { registered: value }).catch(
-      (error) => {
+  // Permite desmarcar siempre para no dejar registros bloqueados; marcar exige presencia (P o A).
+  if (!value || isPresent) {
+    const previousValue = syncedRegistered.get(userId) ?? false;
+    applyRegisteredState(userId, value);
+
+    updateData(`${dbKey}/${userId}`, { registered: Boolean(value) })
+      .then(() => {
+        syncedRegistered.set(userId, Boolean(value));
+      })
+      .catch((error) => {
         console.error("[Locutor] Error al actualizar registro:", error);
-      },
-    );
+        applyRegisteredState(userId, previousValue);
+        showFeedback(getAuthErrorMessage(error));
+      });
 
-    const nombre = document.getElementById(`estudiante-nombre-${userId}`);
-    if (nombre) {
-      nombre.classList.toggle("estudiante-through", Boolean(value));
-    }
     return Boolean(value);
   }
 
@@ -102,6 +132,7 @@ const initLocutor = () => {
 const startLocutorGuard = () => {
   const loadingEl = document.getElementById("locutor-loading");
   const contentEl = document.getElementById("locutor-content");
+  dbKey = contentEl?.dataset.dbKey ?? "";
 
   requireRoles(ROUTE_PERMISSIONS.locutor, {
     redirectTo: "/admin",
