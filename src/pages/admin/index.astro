@@ -76,65 +76,20 @@ import BaseLayout from "@layouts/BaseLayout.astro";
           >
             Panel de locutor
           </a>
+          <a
+            id="link-registro"
+            href="/admin/registro"
+            class="quick-link"
+            hidden
+          >
+            Registrar usuario
+          </a>
         </div>
 
         <button id="logout-button" type="button" class="btn btn-secondary">
           Cerrar sesión
         </button>
       </div>
-
-      <section id="register-section" class="card" hidden>
-        <h3 class="card-title">Registrar nuevo usuario</h3>
-        <form id="register-form" class="form" novalidate>
-          <div class="field">
-            <label for="register-email">Correo electrónico</label>
-            <input
-              id="register-email"
-              name="email"
-              type="email"
-              required
-              autocomplete="off"
-              placeholder="nuevo@bthsanjulian.edu.bo"
-            />
-          </div>
-
-          <div class="field">
-            <label for="register-password">Contraseña</label>
-            <input
-              id="register-password"
-              name="password"
-              type="password"
-              required
-              minlength="6"
-              autocomplete="new-password"
-              placeholder="Mínimo 6 caracteres"
-            />
-          </div>
-
-          <div class="field">
-            <label for="register-role">Rol</label>
-            <select id="register-role" name="rol" required>
-              <option value="control">Control de ingreso (control)</option>
-              <option value="locutor">Locutor (locutor)</option>
-              <option value="admin">Administrador (admin)</option>
-            </select>
-          </div>
-
-          <p id="register-feedback" class="feedback" role="alert" hidden></p>
-
-          <button id="register-submit" type="submit" class="btn btn-primary">
-            Registrar usuario
-          </button>
-        </form>
-      </section>
-
-      <section id="users-section" class="card" hidden>
-        <h3 class="card-title">Usuarios registrados</h3>
-        <p id="users-empty" class="empty-text" hidden>
-          No hay usuarios registrados en la base de datos.
-        </p>
-        <ul id="users-list" class="users-list"></ul>
-      </section>
     </section>
   </div>
 
@@ -206,8 +161,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     font-weight: 500;
   }
 
-  .field input,
-  .field select {
+  .field input {
     height: 40px;
     padding: 0px 10px;
     border-radius: 6px;
@@ -218,8 +172,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     font-size: var(--text-base);
   }
 
-  .field input:focus,
-  .field select:focus {
+  .field input:focus {
     outline: 2px solid var(--apple-500);
     outline-offset: 1px;
     background-color: var(--white);
@@ -272,12 +225,6 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     background-color: #fee2e2;
     color: #991b1b;
     border: 1px solid #fecaca;
-  }
-
-  .feedback-success {
-    background-color: var(--apple-100);
-    color: var(--apple-900);
-    border: 1px solid var(--apple-300);
   }
 
   .session-header {
@@ -334,49 +281,5 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 
   .quick-link:hover {
     background-color: var(--apple-100);
-  }
-
-  .empty-text {
-    color: var(--silver-600);
-    font-size: var(--text-14);
-  }
-
-  .users-list {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .users-list :global(.user-item) {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 10px;
-    border-radius: 6px;
-    border: 1px solid var(--silver-200);
-    background-color: var(--silver-50);
-  }
-
-  .users-list :global(.user-item:nth-child(odd)) {
-    background-color: var(--apple-50);
-  }
-
-  .users-list :global(.user-email) {
-    color: var(--apple-950);
-    font-size: var(--text-14);
-    word-break: break-word;
-  }
-
-  .users-list :global(.user-role) {
-    background-color: var(--white);
-    border: 1px solid var(--apple-300);
-    color: var(--apple-900);
-    border-radius: 999px;
-    padding: 2px 8px;
-    font-size: var(--text-12);
-    font-weight: 500;
-    text-transform: uppercase;
-    white-space: nowrap;
   }
 </style>
