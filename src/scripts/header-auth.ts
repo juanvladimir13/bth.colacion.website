@@ -8,6 +8,7 @@ import {
 } from "@lib/firebase";
 
 function initHeaderAuth(): void {
+  const adminItem = document.getElementById("header-admin-item");
   const controlItem = document.getElementById("header-control-item");
   const locutorItem = document.getElementById("header-locutor-item");
   const logoutItem = document.getElementById("header-logout-item");
@@ -15,14 +16,15 @@ function initHeaderAuth(): void {
     "header-logout-btn",
   ) as HTMLButtonElement | null;
 
-  const hideAllProtectedItems = () => {
+  const showGuestState = () => {
+    if (adminItem) adminItem.hidden = false;
     if (controlItem) controlItem.hidden = true;
     if (locutorItem) locutorItem.hidden = true;
     if (logoutItem) logoutItem.hidden = true;
   };
 
   if (!logoutItem || !logoutButton || !isFirebaseConfigured()) {
-    hideAllProtectedItems();
+    showGuestState();
     return;
   }
 
@@ -30,7 +32,7 @@ function initHeaderAuth(): void {
     logoutButton.disabled = true;
     try {
       await signOutUser();
-      hideAllProtectedItems();
+      showGuestState();
       if (window.location.pathname.startsWith("/admin")) {
         window.location.replace("/");
       }
@@ -44,10 +46,11 @@ function initHeaderAuth(): void {
   try {
     onAuthChange(async (user) => {
       if (!user) {
-        hideAllProtectedItems();
+        showGuestState();
         return;
       }
 
+      if (adminItem) adminItem.hidden = true;
       logoutItem.hidden = false;
 
       let rol: UserRole | null = null;
@@ -66,7 +69,7 @@ function initHeaderAuth(): void {
     });
   } catch (error) {
     console.error("[Header] Error al observar la sesión:", error);
-    hideAllProtectedItems();
+    showGuestState();
   }
 }
 

@@ -50,46 +50,6 @@ import BaseLayout from "@layouts/BaseLayout.astro";
         ¿No tienes cuenta? <a href="/admin/registro">Registrar usuario</a>
       </p>
     </section>
-
-    <section id="session-section" class="stack" hidden>
-      <div class="card session-card">
-        <div class="session-header">
-          <div>
-            <p class="session-label">Sesión activa</p>
-            <p id="session-email" class="session-email"></p>
-          </div>
-          <span id="session-role-badge" class="role-badge"></span>
-        </div>
-
-        <p id="session-no-role" class="feedback feedback-error" hidden></p>
-        <p id="session-denied" class="feedback feedback-error" role="alert" hidden>
-          No tienes permisos para acceder a esa sección con tu rol actual.
-        </p>
-
-        <div id="quick-links" class="quick-links">
-          <a
-            id="link-control"
-            href="/admin/control"
-            class="quick-link"
-            hidden
-          >
-            Control de ingreso
-          </a>
-          <a
-            id="link-locutor"
-            href="/admin/locutor"
-            class="quick-link"
-            hidden
-          >
-            Panel de locutor
-          </a>
-        </div>
-
-        <button id="logout-button" type="button" class="btn btn-secondary">
-          Cerrar sesión
-        </button>
-      </div>
-    </section>
   </div>
 
   <script>
@@ -114,12 +74,6 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     font-size: var(--text-18);
     font-weight: 300;
     margin-bottom: 5px;
-  }
-
-  .stack {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
   }
 
   .card {
@@ -202,17 +156,6 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     background-color: var(--apple-700);
   }
 
-  .btn-secondary {
-    background-color: var(--silver-200);
-    color: var(--silver-950);
-    width: 100%;
-    margin-top: 12px;
-  }
-
-  .btn-secondary:hover:not(:disabled) {
-    background-color: var(--silver-300);
-  }
-
   .feedback {
     font-size: var(--text-14);
     padding: 8px 10px;
@@ -224,62 +167,6 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     background-color: #fee2e2;
     color: #991b1b;
     border: 1px solid #fecaca;
-  }
-
-  .session-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 12px;
-  }
-
-  .session-label {
-    font-size: var(--text-12);
-    color: var(--silver-600);
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-  }
-
-  .session-email {
-    color: var(--apple-950);
-    font-size: var(--text-base);
-    font-weight: 500;
-    word-break: break-word;
-  }
-
-  .role-badge {
-    background-color: var(--apple-100);
-    color: var(--apple-900);
-    border: 1px solid var(--apple-300);
-    border-radius: 999px;
-    padding: 4px 10px;
-    font-size: var(--text-12);
-    font-weight: 500;
-    text-transform: uppercase;
-    white-space: nowrap;
-  }
-
-  .quick-links {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .quick-link {
-    display: block;
-    text-align: center;
-    padding: 10px;
-    border-radius: 6px;
-    background-color: var(--apple-50);
-    border: 1px solid var(--apple-200);
-    color: var(--apple-900);
-    font-size: var(--text-base);
-    font-weight: 500;
-  }
-
-  .quick-link:hover {
-    background-color: var(--apple-100);
   }
 
   .auth-switch {

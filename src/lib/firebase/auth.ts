@@ -145,8 +145,7 @@ export function requireRoles(
           `${redirectTo}${separator}next=${encodeURIComponent(currentTarget)}`,
         );
       } else {
-        const separator = redirectTo.includes('?') ? '&' : '?';
-        window.location.replace(`${redirectTo}${separator}denied=1`);
+        window.location.replace('/');
       }
     }
   };
