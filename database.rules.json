@@ -4,7 +4,7 @@
       ".read": "auth != null && root.child('users').child(auth.uid).child('rol').val() === 'admin'",
       "$uid": {
         ".read": "auth != null && auth.uid === $uid",
-        ".write": "auth != null && root.child('users').child(auth.uid).child('rol').val() === 'admin'",
+        ".write": "auth != null && ((auth.uid === $uid && !data.exists()) || root.child('users').child(auth.uid).child('rol').val() === 'admin')",
         ".validate": "newData.hasChildren(['correo', 'rol']) && newData.child('correo').isString() && (newData.child('rol').val() === 'admin' || newData.child('rol').val() === 'control' || newData.child('rol').val() === 'locutor')"
       }
     },
