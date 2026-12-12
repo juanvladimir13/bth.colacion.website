@@ -8,13 +8,16 @@ export {
 export { getFirebaseApp, getFirebaseAuth, getRealtimeDb } from './app';
 
 export {
+  getAuthErrorMessage,
   getCurrentUser,
   getUserProfile,
   getUserRole,
   onAuthChange,
+  registerUserWithRole,
   signInWithEmail,
   signInWithGoogle,
   signOutUser,
+  type RegisteredUserResult,
 } from './auth';
 
 export type { IMockAuthUser, IUserProfile, UserRole } from './types';
