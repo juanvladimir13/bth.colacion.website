@@ -1,0 +1,2124 @@
+{
+  "construccion": {
+    "118": {
+      "assistance": "",
+      "registered": false
+    },
+    "119": {
+      "assistance": "",
+      "registered": false
+    },
+    "120": {
+      "assistance": "",
+      "registered": false
+    },
+    "121": {
+      "assistance": "",
+      "registered": false
+    },
+    "122": {
+      "assistance": "",
+      "registered": false
+    },
+    "123": {
+      "assistance": "",
+      "registered": false
+    },
+    "124": {
+      "assistance": "",
+      "registered": false
+    },
+    "125": {
+      "assistance": "",
+      "registered": false
+    },
+    "126": {
+      "assistance": "",
+      "registered": false
+    },
+    "127": {
+      "assistance": "",
+      "registered": false
+    },
+    "128": {
+      "assistance": "",
+      "registered": false
+    },
+    "129": {
+      "assistance": "",
+      "registered": false
+    },
+    "130": {
+      "assistance": "",
+      "registered": false
+    },
+    "131": {
+      "assistance": "",
+      "registered": false
+    },
+    "132": {
+      "assistance": "",
+      "registered": false
+    },
+    "133": {
+      "assistance": "",
+      "registered": false
+    },
+    "134": {
+      "assistance": "",
+      "registered": false
+    },
+    "135": {
+      "assistance": "",
+      "registered": false
+    },
+    "136": {
+      "assistance": "",
+      "registered": false
+    },
+    "137": {
+      "assistance": "",
+      "registered": false
+    },
+    "138": {
+      "assistance": "",
+      "registered": false
+    },
+    "139": {
+      "assistance": "",
+      "registered": false
+    },
+    "140": {
+      "assistance": "",
+      "registered": false
+    },
+    "141": {
+      "assistance": "",
+      "registered": false
+    },
+    "142": {
+      "assistance": "",
+      "registered": false
+    },
+    "143": {
+      "assistance": "",
+      "registered": false
+    },
+    "144": {
+      "assistance": "",
+      "registered": false
+    },
+    "145": {
+      "assistance": "",
+      "registered": false
+    },
+    "146": {
+      "assistance": "",
+      "registered": false
+    },
+    "147": {
+      "assistance": "",
+      "registered": false
+    },
+    "148": {
+      "assistance": "",
+      "registered": false
+    },
+    "149": {
+      "assistance": "",
+      "registered": false
+    },
+    "150": {
+      "assistance": "",
+      "registered": false
+    }
+  },
+  "contaduria": {
+    "151": {
+      "assistance": "",
+      "registered": false
+    },
+    "152": {
+      "assistance": "",
+      "registered": false
+    },
+    "153": {
+      "assistance": "",
+      "registered": false
+    },
+    "154": {
+      "assistance": "",
+      "registered": false
+    },
+    "155": {
+      "assistance": "",
+      "registered": false
+    },
+    "156": {
+      "assistance": "",
+      "registered": false
+    },
+    "157": {
+      "assistance": "",
+      "registered": false
+    },
+    "158": {
+      "assistance": "",
+      "registered": false
+    },
+    "159": {
+      "assistance": "",
+      "registered": false
+    },
+    "160": {
+      "assistance": "",
+      "registered": false
+    },
+    "161": {
+      "assistance": "",
+      "registered": false
+    },
+    "162": {
+      "assistance": "",
+      "registered": false
+    },
+    "163": {
+      "assistance": "",
+      "registered": false
+    },
+    "164": {
+      "assistance": "",
+      "registered": false
+    },
+    "165": {
+      "assistance": "",
+      "registered": false
+    },
+    "166": {
+      "assistance": "",
+      "registered": false
+    },
+    "167": {
+      "assistance": "",
+      "registered": false
+    },
+    "168": {
+      "assistance": "",
+      "registered": false
+    },
+    "169": {
+      "assistance": "",
+      "registered": false
+    },
+    "170": {
+      "assistance": "",
+      "registered": false
+    },
+    "171": {
+      "assistance": "",
+      "registered": false
+    },
+    "172": {
+      "assistance": "",
+      "registered": false
+    },
+    "173": {
+      "assistance": "",
+      "registered": false
+    },
+    "174": {
+      "assistance": "",
+      "registered": false
+    },
+    "175": {
+      "assistance": "",
+      "registered": false
+    },
+    "176": {
+      "assistance": "",
+      "registered": false
+    },
+    "177": {
+      "assistance": "",
+      "registered": false
+    },
+    "178": {
+      "assistance": "",
+      "registered": false
+    },
+    "179": {
+      "assistance": "",
+      "registered": false
+    },
+    "180": {
+      "assistance": "",
+      "registered": false
+    },
+    "181": {
+      "assistance": "",
+      "registered": false
+    },
+    "182": {
+      "assistance": "",
+      "registered": false
+    },
+    "183": {
+      "assistance": "",
+      "registered": false
+    },
+    "184": {
+      "assistance": "",
+      "registered": false
+    },
+    "185": {
+      "assistance": "",
+      "registered": false
+    },
+    "186": {
+      "assistance": "",
+      "registered": false
+    },
+    "187": {
+      "assistance": "",
+      "registered": false
+    },
+    "188": {
+      "assistance": "",
+      "registered": false
+    },
+    "189": {
+      "assistance": "",
+      "registered": false
+    },
+    "190": {
+      "assistance": "",
+      "registered": false
+    },
+    "191": {
+      "assistance": "",
+      "registered": false
+    },
+    "192": {
+      "assistance": "",
+      "registered": false
+    },
+    "193": {
+      "assistance": "",
+      "registered": false
+    },
+    "194": {
+      "assistance": "",
+      "registered": false
+    },
+    "195": {
+      "assistance": "",
+      "registered": false
+    },
+    "196": {
+      "assistance": "",
+      "registered": false
+    },
+    "197": {
+      "assistance": "",
+      "registered": false
+    },
+    "198": {
+      "assistance": "",
+      "registered": false
+    },
+    "199": {
+      "assistance": "",
+      "registered": false
+    },
+    "200": {
+      "assistance": "",
+      "registered": false
+    },
+    "201": {
+      "assistance": "",
+      "registered": false
+    },
+    "202": {
+      "assistance": "",
+      "registered": false
+    },
+    "203": {
+      "assistance": "",
+      "registered": false
+    },
+    "204": {
+      "assistance": "",
+      "registered": false
+    }
+  },
+  "electronica": {
+    "205": {
+      "assistance": "",
+      "registered": false
+    },
+    "206": {
+      "assistance": "",
+      "registered": false
+    },
+    "207": {
+      "assistance": "",
+      "registered": false
+    },
+    "208": {
+      "assistance": "",
+      "registered": false
+    },
+    "209": {
+      "assistance": "",
+      "registered": false
+    },
+    "210": {
+      "assistance": "",
+      "registered": false
+    },
+    "211": {
+      "assistance": "",
+      "registered": false
+    },
+    "212": {
+      "assistance": "",
+      "registered": false
+    },
+    "213": {
+      "assistance": "",
+      "registered": false
+    },
+    "214": {
+      "assistance": "",
+      "registered": false
+    },
+    "215": {
+      "assistance": "",
+      "registered": false
+    },
+    "216": {
+      "assistance": "",
+      "registered": false
+    },
+    "217": {
+      "assistance": "",
+      "registered": false
+    },
+    "218": {
+      "assistance": "",
+      "registered": false
+    },
+    "219": {
+      "assistance": "",
+      "registered": false
+    },
+    "220": {
+      "assistance": "",
+      "registered": false
+    },
+    "221": {
+      "assistance": "",
+      "registered": false
+    },
+    "222": {
+      "assistance": "",
+      "registered": false
+    },
+    "223": {
+      "assistance": "",
+      "registered": false
+    },
+    "224": {
+      "assistance": "",
+      "registered": false
+    },
+    "225": {
+      "assistance": "",
+      "registered": false
+    },
+    "226": {
+      "assistance": "",
+      "registered": false
+    },
+    "227": {
+      "assistance": "",
+      "registered": false
+    },
+    "228": {
+      "assistance": "",
+      "registered": false
+    },
+    "229": {
+      "assistance": "",
+      "registered": false
+    },
+    "230": {
+      "assistance": "",
+      "registered": false
+    },
+    "231": {
+      "assistance": "",
+      "registered": false
+    },
+    "232": {
+      "assistance": "",
+      "registered": false
+    },
+    "233": {
+      "assistance": "",
+      "registered": false
+    },
+    "234": {
+      "assistance": "",
+      "registered": false
+    },
+    "235": {
+      "assistance": "",
+      "registered": false
+    },
+    "236": {
+      "assistance": "",
+      "registered": false
+    },
+    "237": {
+      "assistance": "",
+      "registered": false
+    },
+    "238": {
+      "assistance": "",
+      "registered": false
+    },
+    "239": {
+      "assistance": "",
+      "registered": false
+    },
+    "240": {
+      "assistance": "",
+      "registered": false
+    },
+    "241": {
+      "assistance": "",
+      "registered": false
+    },
+    "242": {
+      "assistance": "",
+      "registered": false
+    }
+  },
+  "gastronomia": {
+    "243": {
+      "assistance": "",
+      "registered": false
+    },
+    "244": {
+      "assistance": "",
+      "registered": false
+    },
+    "245": {
+      "assistance": "",
+      "registered": false
+    },
+    "246": {
+      "assistance": "",
+      "registered": false
+    },
+    "247": {
+      "assistance": "",
+      "registered": false
+    },
+    "248": {
+      "assistance": "",
+      "registered": false
+    },
+    "249": {
+      "assistance": "",
+      "registered": false
+    },
+    "250": {
+      "assistance": "",
+      "registered": false
+    },
+    "251": {
+      "assistance": "",
+      "registered": false
+    },
+    "252": {
+      "assistance": "",
+      "registered": false
+    },
+    "253": {
+      "assistance": "",
+      "registered": false
+    },
+    "254": {
+      "assistance": "",
+      "registered": false
+    },
+    "255": {
+      "assistance": "",
+      "registered": false
+    },
+    "256": {
+      "assistance": "",
+      "registered": false
+    },
+    "257": {
+      "assistance": "",
+      "registered": false
+    },
+    "258": {
+      "assistance": "",
+      "registered": false
+    },
+    "259": {
+      "assistance": "",
+      "registered": false
+    },
+    "260": {
+      "assistance": "",
+      "registered": false
+    },
+    "261": {
+      "assistance": "",
+      "registered": false
+    },
+    "262": {
+      "assistance": "",
+      "registered": false
+    },
+    "263": {
+      "assistance": "",
+      "registered": false
+    },
+    "264": {
+      "assistance": "",
+      "registered": false
+    },
+    "265": {
+      "assistance": "",
+      "registered": false
+    },
+    "266": {
+      "assistance": "",
+      "registered": false
+    },
+    "267": {
+      "assistance": "",
+      "registered": false
+    },
+    "268": {
+      "assistance": "",
+      "registered": false
+    },
+    "269": {
+      "assistance": "",
+      "registered": false
+    },
+    "270": {
+      "assistance": "",
+      "registered": false
+    },
+    "271": {
+      "assistance": "",
+      "registered": false
+    },
+    "272": {
+      "assistance": "",
+      "registered": false
+    },
+    "273": {
+      "assistance": "",
+      "registered": false
+    },
+    "274": {
+      "assistance": "",
+      "registered": false
+    },
+    "275": {
+      "assistance": "",
+      "registered": false
+    },
+    "276": {
+      "assistance": "",
+      "registered": false
+    },
+    "277": {
+      "assistance": "",
+      "registered": false
+    },
+    "278": {
+      "assistance": "",
+      "registered": false
+    },
+    "279": {
+      "assistance": "",
+      "registered": false
+    },
+    "280": {
+      "assistance": "",
+      "registered": false
+    },
+    "281": {
+      "assistance": "",
+      "registered": false
+    },
+    "282": {
+      "assistance": "",
+      "registered": false
+    },
+    "283": {
+      "assistance": "",
+      "registered": false
+    },
+    "284": {
+      "assistance": "",
+      "registered": false
+    },
+    "285": {
+      "assistance": "",
+      "registered": false
+    },
+    "286": {
+      "assistance": "",
+      "registered": false
+    },
+    "287": {
+      "assistance": "",
+      "registered": false
+    },
+    "288": {
+      "assistance": "",
+      "registered": false
+    },
+    "289": {
+      "assistance": "",
+      "registered": false
+    },
+    "290": {
+      "assistance": "",
+      "registered": false
+    },
+    "291": {
+      "assistance": "",
+      "registered": false
+    },
+    "292": {
+      "assistance": "",
+      "registered": false
+    },
+    "293": {
+      "assistance": "",
+      "registered": false
+    },
+    "294": {
+      "assistance": "",
+      "registered": false
+    },
+    "295": {
+      "assistance": "",
+      "registered": false
+    },
+    "296": {
+      "assistance": "",
+      "registered": false
+    },
+    "297": {
+      "assistance": "",
+      "registered": false
+    },
+    "298": {
+      "assistance": "",
+      "registered": false
+    },
+    "299": {
+      "assistance": "",
+      "registered": false
+    },
+    "300": {
+      "assistance": "",
+      "registered": false
+    },
+    "301": {
+      "assistance": "",
+      "registered": false
+    },
+    "302": {
+      "assistance": "",
+      "registered": false
+    },
+    "303": {
+      "assistance": "",
+      "registered": false
+    },
+    "304": {
+      "assistance": "",
+      "registered": false
+    },
+    "305": {
+      "assistance": "",
+      "registered": false
+    },
+    "306": {
+      "assistance": "",
+      "registered": false
+    },
+    "307": {
+      "assistance": "",
+      "registered": false
+    },
+    "308": {
+      "assistance": "",
+      "registered": false
+    },
+    "309": {
+      "assistance": "",
+      "registered": false
+    },
+    "310": {
+      "assistance": "",
+      "registered": false
+    },
+    "311": {
+      "assistance": "",
+      "registered": false
+    },
+    "312": {
+      "assistance": "",
+      "registered": false
+    },
+    "313": {
+      "assistance": "",
+      "registered": false
+    },
+    "314": {
+      "assistance": "",
+      "registered": false
+    },
+    "315": {
+      "assistance": "",
+      "registered": false
+    },
+    "316": {
+      "assistance": "",
+      "registered": false
+    },
+    "317": {
+      "assistance": "",
+      "registered": false
+    },
+    "318": {
+      "assistance": "",
+      "registered": false
+    },
+    "319": {
+      "assistance": "",
+      "registered": false
+    },
+    "320": {
+      "assistance": "",
+      "registered": false
+    },
+    "321": {
+      "assistance": "",
+      "registered": false
+    },
+    "322": {
+      "assistance": "",
+      "registered": false
+    },
+    "323": {
+      "assistance": "",
+      "registered": false
+    },
+    "324": {
+      "assistance": "",
+      "registered": false
+    },
+    "325": {
+      "assistance": "",
+      "registered": false
+    },
+    "326": {
+      "assistance": "",
+      "registered": false
+    },
+    "327": {
+      "assistance": "",
+      "registered": false
+    },
+    "328": {
+      "assistance": "",
+      "registered": false
+    },
+    "329": {
+      "assistance": "",
+      "registered": false
+    },
+    "330": {
+      "assistance": "",
+      "registered": false
+    },
+    "331": {
+      "assistance": "",
+      "registered": false
+    },
+    "332": {
+      "assistance": "",
+      "registered": false
+    },
+    "333": {
+      "assistance": "",
+      "registered": false
+    },
+    "334": {
+      "assistance": "",
+      "registered": false
+    },
+    "335": {
+      "assistance": "",
+      "registered": false
+    },
+    "336": {
+      "assistance": "",
+      "registered": false
+    },
+    "337": {
+      "assistance": "",
+      "registered": false
+    },
+    "338": {
+      "assistance": "",
+      "registered": false
+    },
+    "339": {
+      "assistance": "",
+      "registered": false
+    },
+    "340": {
+      "assistance": "",
+      "registered": false
+    },
+    "341": {
+      "assistance": "",
+      "registered": false
+    },
+    "342": {
+      "assistance": "",
+      "registered": false
+    },
+    "343": {
+      "assistance": "",
+      "registered": false
+    },
+    "344": {
+      "assistance": "",
+      "registered": false
+    },
+    "345": {
+      "assistance": "",
+      "registered": false
+    },
+    "346": {
+      "assistance": "",
+      "registered": false
+    },
+    "347": {
+      "assistance": "",
+      "registered": false
+    },
+    "348": {
+      "assistance": "",
+      "registered": false
+    },
+    "349": {
+      "assistance": "",
+      "registered": false
+    },
+    "350": {
+      "assistance": "",
+      "registered": false
+    },
+    "351": {
+      "assistance": "",
+      "registered": false
+    },
+    "352": {
+      "assistance": "",
+      "registered": false
+    },
+    "353": {
+      "assistance": "",
+      "registered": false
+    },
+    "354": {
+      "assistance": "",
+      "registered": false
+    },
+    "355": {
+      "assistance": "",
+      "registered": false
+    },
+    "356": {
+      "assistance": "",
+      "registered": false
+    }
+  },
+  "mecanica": {
+    "357": {
+      "assistance": "",
+      "registered": false
+    },
+    "358": {
+      "assistance": "",
+      "registered": false
+    },
+    "359": {
+      "assistance": "",
+      "registered": false
+    },
+    "360": {
+      "assistance": "",
+      "registered": false
+    },
+    "361": {
+      "assistance": "",
+      "registered": false
+    },
+    "362": {
+      "assistance": "",
+      "registered": false
+    },
+    "363": {
+      "assistance": "",
+      "registered": false
+    },
+    "364": {
+      "assistance": "",
+      "registered": false
+    },
+    "365": {
+      "assistance": "",
+      "registered": false
+    },
+    "366": {
+      "assistance": "",
+      "registered": false
+    },
+    "367": {
+      "assistance": "",
+      "registered": false
+    },
+    "368": {
+      "assistance": "",
+      "registered": false
+    },
+    "369": {
+      "assistance": "",
+      "registered": false
+    },
+    "370": {
+      "assistance": "",
+      "registered": false
+    },
+    "371": {
+      "assistance": "",
+      "registered": false
+    },
+    "372": {
+      "assistance": "",
+      "registered": false
+    },
+    "373": {
+      "assistance": "",
+      "registered": false
+    },
+    "374": {
+      "assistance": "",
+      "registered": false
+    },
+    "375": {
+      "assistance": "",
+      "registered": false
+    },
+    "376": {
+      "assistance": "",
+      "registered": false
+    },
+    "377": {
+      "assistance": "",
+      "registered": false
+    },
+    "378": {
+      "assistance": "",
+      "registered": false
+    },
+    "379": {
+      "assistance": "",
+      "registered": false
+    },
+    "380": {
+      "assistance": "",
+      "registered": false
+    },
+    "381": {
+      "assistance": "",
+      "registered": false
+    },
+    "382": {
+      "assistance": "",
+      "registered": false
+    },
+    "383": {
+      "assistance": "",
+      "registered": false
+    },
+    "384": {
+      "assistance": "",
+      "registered": false
+    },
+    "385": {
+      "assistance": "",
+      "registered": false
+    },
+    "386": {
+      "assistance": "",
+      "registered": false
+    },
+    "387": {
+      "assistance": "",
+      "registered": false
+    },
+    "388": {
+      "assistance": "",
+      "registered": false
+    },
+    "389": {
+      "assistance": "",
+      "registered": false
+    },
+    "390": {
+      "assistance": "",
+      "registered": false
+    },
+    "391": {
+      "assistance": "",
+      "registered": false
+    },
+    "392": {
+      "assistance": "",
+      "registered": false
+    },
+    "393": {
+      "assistance": "",
+      "registered": false
+    },
+    "394": {
+      "assistance": "",
+      "registered": false
+    },
+    "395": {
+      "assistance": "",
+      "registered": false
+    },
+    "396": {
+      "assistance": "",
+      "registered": false
+    },
+    "397": {
+      "assistance": "",
+      "registered": false
+    },
+    "398": {
+      "assistance": "",
+      "registered": false
+    },
+    "399": {
+      "assistance": "",
+      "registered": false
+    },
+    "400": {
+      "assistance": "",
+      "registered": false
+    },
+    "401": {
+      "assistance": "",
+      "registered": false
+    },
+    "402": {
+      "assistance": "",
+      "registered": false
+    },
+    "403": {
+      "assistance": "",
+      "registered": false
+    },
+    "404": {
+      "assistance": "",
+      "registered": false
+    },
+    "405": {
+      "assistance": "",
+      "registered": false
+    },
+    "406": {
+      "assistance": "",
+      "registered": false
+    },
+    "407": {
+      "assistance": "",
+      "registered": false
+    },
+    "408": {
+      "assistance": "",
+      "registered": false
+    },
+    "409": {
+      "assistance": "",
+      "registered": false
+    },
+    "410": {
+      "assistance": "",
+      "registered": false
+    },
+    "411": {
+      "assistance": "",
+      "registered": false
+    },
+    "412": {
+      "assistance": "",
+      "registered": false
+    },
+    "413": {
+      "assistance": "",
+      "registered": false
+    },
+    "414": {
+      "assistance": "",
+      "registered": false
+    },
+    "415": {
+      "assistance": "",
+      "registered": false
+    },
+    "416": {
+      "assistance": "",
+      "registered": false
+    },
+    "417": {
+      "assistance": "",
+      "registered": false
+    },
+    "418": {
+      "assistance": "",
+      "registered": false
+    },
+    "419": {
+      "assistance": "",
+      "registered": false
+    },
+    "420": {
+      "assistance": "",
+      "registered": false
+    },
+    "421": {
+      "assistance": "",
+      "registered": false
+    },
+    "422": {
+      "assistance": "",
+      "registered": false
+    },
+    "423": {
+      "assistance": "",
+      "registered": false
+    },
+    "424": {
+      "assistance": "",
+      "registered": false
+    },
+    "425": {
+      "assistance": "",
+      "registered": false
+    },
+    "426": {
+      "assistance": "",
+      "registered": false
+    },
+    "427": {
+      "assistance": "",
+      "registered": false
+    },
+    "428": {
+      "assistance": "",
+      "registered": false
+    },
+    "429": {
+      "assistance": "",
+      "registered": false
+    },
+    "430": {
+      "assistance": "",
+      "registered": false
+    },
+    "431": {
+      "assistance": "",
+      "registered": false
+    },
+    "432": {
+      "assistance": "",
+      "registered": false
+    },
+    "433": {
+      "assistance": "",
+      "registered": false
+    },
+    "434": {
+      "assistance": "",
+      "registered": false
+    },
+    "435": {
+      "assistance": "",
+      "registered": false
+    },
+    "436": {
+      "assistance": "",
+      "registered": false
+    },
+    "437": {
+      "assistance": "",
+      "registered": false
+    },
+    "438": {
+      "assistance": "",
+      "registered": false
+    },
+    "439": {
+      "assistance": "",
+      "registered": false
+    },
+    "440": {
+      "assistance": "",
+      "registered": false
+    },
+    "441": {
+      "assistance": "",
+      "registered": false
+    },
+    "442": {
+      "assistance": "",
+      "registered": false
+    },
+    "443": {
+      "assistance": "",
+      "registered": false
+    },
+    "444": {
+      "assistance": "",
+      "registered": false
+    },
+    "445": {
+      "assistance": "",
+      "registered": false
+    },
+    "446": {
+      "assistance": "",
+      "registered": false
+    },
+    "447": {
+      "assistance": "",
+      "registered": false
+    },
+    "448": {
+      "assistance": "",
+      "registered": false
+    },
+    "449": {
+      "assistance": "",
+      "registered": false
+    },
+    "450": {
+      "assistance": "",
+      "registered": false
+    },
+    "451": {
+      "assistance": "",
+      "registered": false
+    },
+    "452": {
+      "assistance": "",
+      "registered": false
+    },
+    "453": {
+      "assistance": "",
+      "registered": false
+    },
+    "454": {
+      "assistance": "",
+      "registered": false
+    },
+    "455": {
+      "assistance": "",
+      "registered": false
+    },
+    "456": {
+      "assistance": "",
+      "registered": false
+    },
+    "457": {
+      "assistance": "",
+      "registered": false
+    },
+    "458": {
+      "assistance": "",
+      "registered": false
+    },
+    "459": {
+      "assistance": "",
+      "registered": false
+    }
+  },
+  "sistemas-informaticos": {
+    "1": {
+      "assistance": "",
+      "registered": false
+    },
+    "2": {
+      "assistance": "",
+      "registered": false
+    },
+    "3": {
+      "assistance": "",
+      "registered": false
+    },
+    "4": {
+      "assistance": "",
+      "registered": false
+    },
+    "5": {
+      "assistance": "",
+      "registered": false
+    },
+    "6": {
+      "assistance": "",
+      "registered": false
+    },
+    "7": {
+      "assistance": "",
+      "registered": false
+    },
+    "8": {
+      "assistance": "",
+      "registered": false
+    },
+    "9": {
+      "assistance": "",
+      "registered": false
+    },
+    "10": {
+      "assistance": "",
+      "registered": false
+    },
+    "11": {
+      "assistance": "",
+      "registered": false
+    },
+    "12": {
+      "assistance": "",
+      "registered": false
+    },
+    "13": {
+      "assistance": "",
+      "registered": false
+    },
+    "14": {
+      "assistance": "",
+      "registered": false
+    },
+    "15": {
+      "assistance": "",
+      "registered": false
+    },
+    "16": {
+      "assistance": "",
+      "registered": false
+    },
+    "17": {
+      "assistance": "",
+      "registered": false
+    },
+    "18": {
+      "assistance": "",
+      "registered": false
+    },
+    "19": {
+      "assistance": "",
+      "registered": false
+    },
+    "20": {
+      "assistance": "",
+      "registered": false
+    },
+    "21": {
+      "assistance": "",
+      "registered": false
+    },
+    "22": {
+      "assistance": "",
+      "registered": false
+    },
+    "23": {
+      "assistance": "",
+      "registered": false
+    },
+    "24": {
+      "assistance": "",
+      "registered": false
+    },
+    "25": {
+      "assistance": "",
+      "registered": false
+    },
+    "26": {
+      "assistance": "",
+      "registered": false
+    },
+    "27": {
+      "assistance": "",
+      "registered": false
+    },
+    "28": {
+      "assistance": "",
+      "registered": false
+    },
+    "29": {
+      "assistance": "",
+      "registered": false
+    },
+    "30": {
+      "assistance": "",
+      "registered": false
+    },
+    "31": {
+      "assistance": "",
+      "registered": false
+    },
+    "32": {
+      "assistance": "",
+      "registered": false
+    },
+    "33": {
+      "assistance": "",
+      "registered": false
+    },
+    "34": {
+      "assistance": "",
+      "registered": false
+    },
+    "35": {
+      "assistance": "",
+      "registered": false
+    },
+    "36": {
+      "assistance": "",
+      "registered": false
+    },
+    "37": {
+      "assistance": "",
+      "registered": false
+    },
+    "38": {
+      "assistance": "",
+      "registered": false
+    },
+    "39": {
+      "assistance": "",
+      "registered": false
+    },
+    "40": {
+      "assistance": "",
+      "registered": false
+    },
+    "41": {
+      "assistance": "",
+      "registered": false
+    },
+    "42": {
+      "assistance": "",
+      "registered": false
+    },
+    "43": {
+      "assistance": "",
+      "registered": false
+    },
+    "44": {
+      "assistance": "",
+      "registered": false
+    },
+    "45": {
+      "assistance": "",
+      "registered": false
+    },
+    "46": {
+      "assistance": "",
+      "registered": false
+    },
+    "47": {
+      "assistance": "",
+      "registered": false
+    },
+    "48": {
+      "assistance": "",
+      "registered": false
+    },
+    "49": {
+      "assistance": "",
+      "registered": false
+    },
+    "50": {
+      "assistance": "",
+      "registered": false
+    },
+    "51": {
+      "assistance": "",
+      "registered": false
+    },
+    "52": {
+      "assistance": "",
+      "registered": false
+    },
+    "53": {
+      "assistance": "",
+      "registered": false
+    },
+    "54": {
+      "assistance": "",
+      "registered": false
+    },
+    "55": {
+      "assistance": "",
+      "registered": false
+    },
+    "56": {
+      "assistance": "",
+      "registered": false
+    },
+    "57": {
+      "assistance": "",
+      "registered": false
+    },
+    "58": {
+      "assistance": "",
+      "registered": false
+    },
+    "59": {
+      "assistance": "",
+      "registered": false
+    },
+    "60": {
+      "assistance": "",
+      "registered": false
+    },
+    "61": {
+      "assistance": "",
+      "registered": false
+    },
+    "62": {
+      "assistance": "",
+      "registered": false
+    },
+    "63": {
+      "assistance": "",
+      "registered": false
+    },
+    "64": {
+      "assistance": "",
+      "registered": false
+    },
+    "65": {
+      "assistance": "",
+      "registered": false
+    },
+    "66": {
+      "assistance": "",
+      "registered": false
+    },
+    "67": {
+      "assistance": "",
+      "registered": false
+    },
+    "68": {
+      "assistance": "",
+      "registered": false
+    },
+    "69": {
+      "assistance": "",
+      "registered": false
+    },
+    "70": {
+      "assistance": "",
+      "registered": false
+    },
+    "71": {
+      "assistance": "",
+      "registered": false
+    },
+    "72": {
+      "assistance": "",
+      "registered": false
+    },
+    "73": {
+      "assistance": "",
+      "registered": false
+    },
+    "74": {
+      "assistance": "",
+      "registered": false
+    },
+    "75": {
+      "assistance": "",
+      "registered": false
+    },
+    "76": {
+      "assistance": "",
+      "registered": false
+    },
+    "77": {
+      "assistance": "",
+      "registered": false
+    },
+    "78": {
+      "assistance": "",
+      "registered": false
+    },
+    "79": {
+      "assistance": "",
+      "registered": false
+    },
+    "80": {
+      "assistance": "",
+      "registered": false
+    },
+    "81": {
+      "assistance": "",
+      "registered": false
+    },
+    "82": {
+      "assistance": "",
+      "registered": false
+    },
+    "83": {
+      "assistance": "",
+      "registered": false
+    },
+    "84": {
+      "assistance": "",
+      "registered": false
+    },
+    "85": {
+      "assistance": "",
+      "registered": false
+    },
+    "86": {
+      "assistance": "",
+      "registered": false
+    },
+    "87": {
+      "assistance": "",
+      "registered": false
+    },
+    "88": {
+      "assistance": "",
+      "registered": false
+    },
+    "89": {
+      "assistance": "",
+      "registered": false
+    },
+    "90": {
+      "assistance": "",
+      "registered": false
+    },
+    "91": {
+      "assistance": "",
+      "registered": false
+    },
+    "92": {
+      "assistance": "",
+      "registered": false
+    },
+    "93": {
+      "assistance": "",
+      "registered": false
+    },
+    "94": {
+      "assistance": "",
+      "registered": false
+    },
+    "95": {
+      "assistance": "",
+      "registered": false
+    },
+    "96": {
+      "assistance": "",
+      "registered": false
+    },
+    "97": {
+      "assistance": "",
+      "registered": false
+    },
+    "98": {
+      "assistance": "",
+      "registered": false
+    },
+    "99": {
+      "assistance": "",
+      "registered": false
+    },
+    "100": {
+      "assistance": "",
+      "registered": false
+    },
+    "101": {
+      "assistance": "",
+      "registered": false
+    },
+    "102": {
+      "assistance": "",
+      "registered": false
+    },
+    "103": {
+      "assistance": "",
+      "registered": false
+    },
+    "104": {
+      "assistance": "",
+      "registered": false
+    },
+    "105": {
+      "assistance": "",
+      "registered": false
+    },
+    "106": {
+      "assistance": "",
+      "registered": false
+    },
+    "107": {
+      "assistance": "",
+      "registered": false
+    },
+    "108": {
+      "assistance": "",
+      "registered": false
+    },
+    "109": {
+      "assistance": "",
+      "registered": false
+    },
+    "110": {
+      "assistance": "",
+      "registered": false
+    },
+    "111": {
+      "assistance": "",
+      "registered": false
+    },
+    "112": {
+      "assistance": "",
+      "registered": false
+    },
+    "113": {
+      "assistance": "",
+      "registered": false
+    },
+    "114": {
+      "assistance": "",
+      "registered": false
+    },
+    "115": {
+      "assistance": "",
+      "registered": false
+    },
+    "116": {
+      "assistance": "",
+      "registered": false
+    },
+    "117": {
+      "assistance": "",
+      "registered": false
+    }
+  },
+  "textiles": {
+    "460": {
+      "assistance": "",
+      "registered": false
+    },
+    "461": {
+      "assistance": "",
+      "registered": false
+    },
+    "462": {
+      "assistance": "",
+      "registered": false
+    },
+    "463": {
+      "assistance": "",
+      "registered": false
+    },
+    "464": {
+      "assistance": "",
+      "registered": false
+    },
+    "465": {
+      "assistance": "",
+      "registered": false
+    },
+    "466": {
+      "assistance": "",
+      "registered": false
+    },
+    "467": {
+      "assistance": "",
+      "registered": false
+    },
+    "468": {
+      "assistance": "",
+      "registered": false
+    },
+    "469": {
+      "assistance": "",
+      "registered": false
+    },
+    "470": {
+      "assistance": "",
+      "registered": false
+    },
+    "471": {
+      "assistance": "",
+      "registered": false
+    },
+    "472": {
+      "assistance": "",
+      "registered": false
+    },
+    "473": {
+      "assistance": "",
+      "registered": false
+    },
+    "474": {
+      "assistance": "",
+      "registered": false
+    },
+    "475": {
+      "assistance": "",
+      "registered": false
+    },
+    "476": {
+      "assistance": "",
+      "registered": false
+    },
+    "477": {
+      "assistance": "",
+      "registered": false
+    },
+    "478": {
+      "assistance": "",
+      "registered": false
+    },
+    "479": {
+      "assistance": "",
+      "registered": false
+    },
+    "480": {
+      "assistance": "",
+      "registered": false
+    },
+    "481": {
+      "assistance": "",
+      "registered": false
+    },
+    "482": {
+      "assistance": "",
+      "registered": false
+    },
+    "483": {
+      "assistance": "",
+      "registered": false
+    },
+    "484": {
+      "assistance": "",
+      "registered": false
+    },
+    "485": {
+      "assistance": "",
+      "registered": false
+    },
+    "486": {
+      "assistance": "",
+      "registered": false
+    },
+    "487": {
+      "assistance": "",
+      "registered": false
+    },
+    "488": {
+      "assistance": "",
+      "registered": false
+    },
+    "489": {
+      "assistance": "",
+      "registered": false
+    },
+    "490": {
+      "assistance": "",
+      "registered": false
+    },
+    "491": {
+      "assistance": "",
+      "registered": false
+    },
+    "492": {
+      "assistance": "",
+      "registered": false
+    },
+    "493": {
+      "assistance": "",
+      "registered": false
+    },
+    "494": {
+      "assistance": "",
+      "registered": false
+    },
+    "495": {
+      "assistance": "",
+      "registered": false
+    },
+    "496": {
+      "assistance": "",
+      "registered": false
+    },
+    "497": {
+      "assistance": "",
+      "registered": false
+    },
+    "498": {
+      "assistance": "",
+      "registered": false
+    },
+    "499": {
+      "assistance": "",
+      "registered": false
+    },
+    "500": {
+      "assistance": "",
+      "registered": false
+    },
+    "501": {
+      "assistance": "",
+      "registered": false
+    },
+    "502": {
+      "assistance": "",
+      "registered": false
+    },
+    "503": {
+      "assistance": "",
+      "registered": false
+    },
+    "504": {
+      "assistance": "",
+      "registered": false
+    },
+    "505": {
+      "assistance": "",
+      "registered": false
+    },
+    "506": {
+      "assistance": "",
+      "registered": false
+    },
+    "507": {
+      "assistance": "",
+      "registered": false
+    },
+    "508": {
+      "assistance": "",
+      "registered": false
+    },
+    "509": {
+      "assistance": "",
+      "registered": false
+    },
+    "510": {
+      "assistance": "",
+      "registered": false
+    },
+    "511": {
+      "assistance": "",
+      "registered": false
+    },
+    "512": {
+      "assistance": "",
+      "registered": false
+    },
+    "513": {
+      "assistance": "",
+      "registered": false
+    },
+    "514": {
+      "assistance": "",
+      "registered": false
+    },
+    "515": {
+      "assistance": "",
+      "registered": false
+    },
+    "516": {
+      "assistance": "",
+      "registered": false
+    },
+    "517": {
+      "assistance": "",
+      "registered": false
+    },
+    "518": {
+      "assistance": "",
+      "registered": false
+    },
+    "519": {
+      "assistance": "",
+      "registered": false
+    },
+    "520": {
+      "assistance": "",
+      "registered": false
+    },
+    "521": {
+      "assistance": "",
+      "registered": false
+    },
+    "522": {
+      "assistance": "",
+      "registered": false
+    },
+    "523": {
+      "assistance": "",
+      "registered": false
+    },
+    "524": {
+      "assistance": "",
+      "registered": false
+    },
+    "525": {
+      "assistance": "",
+      "registered": false
+    },
+    "526": {
+      "assistance": "",
+      "registered": false
+    },
+    "527": {
+      "assistance": "",
+      "registered": false
+    }
+  }
+}
