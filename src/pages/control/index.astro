@@ -1,0 +1,13 @@
+---
+import ESPECIALIDADES from "@content/carreras.yml";
+
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Especialidades from "@components/especialidad/Especialidades.astro";
+---
+
+<BaseLayout>
+  <div class="container">
+    <h2 class="title">Listado para control de ingreso</h2>
+    <Especialidades especialidades={ESPECIALIDADES} baseUrl="/control" />
+  </div>
+</BaseLayout>
