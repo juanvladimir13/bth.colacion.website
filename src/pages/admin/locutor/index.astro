@@ -5,13 +5,36 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 import Especialidad from "@components/especialidad/Especialidades.astro";
 ---
 
-<BaseLayout>
-  <div class="container">
+<BaseLayout title="Panel de locutor | BTH San Julián">
+  <div id="locutor-index-loading" class="container guard-loading">
+    <p>Verificando permisos...</p>
+  </div>
+
+  <div id="locutor-index-content" class="container" hidden>
     <h2 class="title">Listado para Locutor</h2>
     <Especialidad especialidades={ESPECIALIDADES} baseUrl="/admin/locutor" />
   </div>
+
   <script>
-    import { requireRoles } from "@lib/firebase";
-    requireRoles(["admin", "locutor"], { redirectTo: "/admin" });
+    import { requireRoles, ROUTE_PERMISSIONS } from "@lib/firebase";
+
+    const loadingEl = document.getElementById("locutor-index-loading");
+    const contentEl = document.getElementById("locutor-index-content");
+
+    requireRoles(ROUTE_PERMISSIONS.locutor, {
+      redirectTo: "/admin",
+      onAuthorized: () => {
+        if (loadingEl) loadingEl.hidden = true;
+        if (contentEl) contentEl.hidden = false;
+      },
+    });
   </script>
 </BaseLayout>
+
+<style>
+  .guard-loading {
+    text-align: center;
+    color: var(--silver-700);
+    padding-top: 20px;
+  }
+</style>

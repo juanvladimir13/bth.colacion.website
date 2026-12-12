@@ -44,39 +44,51 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
 ---
 
 <BaseLayout title={especialidad.title}>
-  <div class="container control-container">
-    <h2 class="title">{especialidad.nombre}</h2>
-    <p class="subtitle">Orden de ingreso</p>
-    {
-      teachers!.docentes.map((docente: IDocente, docenteIndex: number) => (
-        <section
-          role="tabpanel"
-          id={`panel-paralelo-${docente.id}`}
-          aria-labelledby={`tab-paralelo-${docente.id}`}
-          data-paralelo-panel={String(docente.id)}
-          hidden={docenteIndex !== 0}
-        >
-          <Curso docente={docente}>
-            {getEstudiantesByDocenteId(docente.id).estudiantes.map(
-              (estudiante: IEstudiante, index: number) => (
-                <EstudianteControllerItem
-                  estudiante={estudiante}
-                  addBackground={(index + 1) % 2 != 0}
-                />
-              ),
-            )}
-          </Curso>
-        </section>
-      ))
-    }
+  <div id="control-loading" class="container guard-loading">
+    <p>Verificando permisos...</p>
   </div>
-  <ParaleloTabs docentes={teachers!.docentes} />
+
+  <div id="control-content" hidden>
+    <div class="container control-container">
+      <h2 class="title">{especialidad.nombre}</h2>
+      <p class="subtitle">Orden de ingreso</p>
+      {
+        teachers!.docentes.map((docente: IDocente, docenteIndex: number) => (
+          <section
+            role="tabpanel"
+            id={`panel-paralelo-${docente.id}`}
+            aria-labelledby={`tab-paralelo-${docente.id}`}
+            data-paralelo-panel={String(docente.id)}
+            hidden={docenteIndex !== 0}
+          >
+            <Curso docente={docente}>
+              {getEstudiantesByDocenteId(docente.id).estudiantes.map(
+                (estudiante: IEstudiante, index: number) => (
+                  <EstudianteControllerItem
+                    estudiante={estudiante}
+                    addBackground={(index + 1) % 2 != 0}
+                  />
+                ),
+              )}
+            </Curso>
+          </section>
+        ))
+      }
+    </div>
+    <ParaleloTabs docentes={teachers!.docentes} />
+  </div>
   <script>
     import "@scripts/control.js";
   </script>
 </BaseLayout>
 
 <style>
+  .guard-loading {
+    text-align: center;
+    color: var(--silver-700);
+    padding-top: 20px;
+  }
+
   .control-container {
     padding-bottom: 80px;
   }

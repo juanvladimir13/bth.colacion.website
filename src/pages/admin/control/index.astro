@@ -5,13 +5,36 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 import Especialidades from "@components/especialidad/Especialidades.astro";
 ---
 
-<BaseLayout>
-  <div class="container">
+<BaseLayout title="Control de ingreso | BTH San Julián">
+  <div id="control-index-loading" class="container guard-loading">
+    <p>Verificando permisos...</p>
+  </div>
+
+  <div id="control-index-content" class="container" hidden>
     <h2 class="title">Listado para control de ingreso</h2>
     <Especialidades especialidades={ESPECIALIDADES} baseUrl="/admin/control" />
   </div>
+
   <script>
-    import { requireRoles } from "@lib/firebase";
-    requireRoles(["admin", "control"], { redirectTo: "/admin" });
+    import { requireRoles, ROUTE_PERMISSIONS } from "@lib/firebase";
+
+    const loadingEl = document.getElementById("control-index-loading");
+    const contentEl = document.getElementById("control-index-content");
+
+    requireRoles(ROUTE_PERMISSIONS.control, {
+      redirectTo: "/admin",
+      onAuthorized: () => {
+        if (loadingEl) loadingEl.hidden = true;
+        if (contentEl) contentEl.hidden = false;
+      },
+    });
   </script>
 </BaseLayout>
+
+<style>
+  .guard-loading {
+    text-align: center;
+    color: var(--silver-700);
+    padding-top: 20px;
+  }
+</style>

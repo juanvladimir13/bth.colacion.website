@@ -2,6 +2,7 @@ import {
   getAuthErrorMessage,
   registerUserWithRole,
   requireRoles,
+  ROUTE_PERMISSIONS,
   subscribeToPath,
   type IUserProfile,
   type UserRole,
@@ -150,7 +151,7 @@ function initRegistro(): void {
     });
   };
 
-  requireRoles(["admin"], {
+  requireRoles(ROUTE_PERMISSIONS.registro, {
     redirectTo: "/admin",
     onAuthorized: () => {
       if (loadingEl) loadingEl.hidden = true;

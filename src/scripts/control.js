@@ -1,4 +1,9 @@
-import { requireRoles, subscribeToPath, updateData } from "@lib/firebase";
+import {
+  requireRoles,
+  ROUTE_PERMISSIONS,
+  subscribeToPath,
+  updateData,
+} from "@lib/firebase";
 
 let initialized = false;
 
@@ -71,9 +76,14 @@ const initControl = () => {
 };
 
 const startControlGuard = () => {
-  requireRoles(["admin", "control"], {
+  const loadingEl = document.getElementById("control-loading");
+  const contentEl = document.getElementById("control-content");
+
+  requireRoles(ROUTE_PERMISSIONS.control, {
     redirectTo: "/admin",
     onAuthorized: () => {
+      if (loadingEl) loadingEl.hidden = true;
+      if (contentEl) contentEl.hidden = false;
       initControl();
     },
   });

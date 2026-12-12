@@ -1,4 +1,9 @@
-import { requireRoles, subscribeToPath, updateData } from "@lib/firebase";
+import {
+  requireRoles,
+  ROUTE_PERMISSIONS,
+  subscribeToPath,
+  updateData,
+} from "@lib/firebase";
 
 let initialized = false;
 
@@ -95,9 +100,14 @@ const initLocutor = () => {
 };
 
 const startLocutorGuard = () => {
-  requireRoles(["admin", "locutor"], {
+  const loadingEl = document.getElementById("locutor-loading");
+  const contentEl = document.getElementById("locutor-content");
+
+  requireRoles(ROUTE_PERMISSIONS.locutor, {
     redirectTo: "/admin",
     onAuthorized: () => {
+      if (loadingEl) loadingEl.hidden = true;
+      if (contentEl) contentEl.hidden = false;
       initLocutor();
     },
   });
