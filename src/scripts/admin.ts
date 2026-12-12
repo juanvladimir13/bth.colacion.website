@@ -1,4 +1,6 @@
 import {
+  canAccessPath,
+  canAccessRoute,
   getAuthErrorMessage,
   getUserProfile,
   onAuthChange,
@@ -34,10 +36,15 @@ function initAdmin(): void {
   const sessionEmail = document.getElementById("session-email");
   const sessionRoleBadge = document.getElementById("session-role-badge");
   const sessionNoRole = document.getElementById("session-no-role");
+  const sessionDenied = document.getElementById("session-denied");
   const linkControl = document.getElementById("link-control");
   const linkLocutor = document.getElementById("link-locutor");
   const linkRegistro = document.getElementById("link-registro");
   const logoutButton = document.getElementById("logout-button") as HTMLButtonElement | null;
+
+  const params = new URLSearchParams(window.location.search);
+  const nextTarget = params.get("next");
+  const isDenied = params.get("denied") === "1";
 
   loginForm?.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -78,6 +85,9 @@ function initAdmin(): void {
 
     try {
       await signOutUser();
+      if (window.location.search) {
+        history.replaceState(null, "", "/admin");
+      }
     } catch (error) {
       console.error("[Admin] Error al cerrar sesión:", error);
     } finally {
@@ -94,13 +104,10 @@ function initAdmin(): void {
 
       if (!user) {
         if (sessionSection) sessionSection.hidden = true;
+        if (sessionDenied) sessionDenied.hidden = true;
         if (loginSection) loginSection.hidden = false;
         return;
       }
-
-      if (loginSection) loginSection.hidden = true;
-      if (sessionSection) sessionSection.hidden = false;
-      if (sessionEmail) sessionEmail.textContent = user.email ?? user.uid;
 
       let rol: UserRole | null = null;
       try {
@@ -109,6 +116,22 @@ function initAdmin(): void {
       } catch (error) {
         console.error("[Admin] Error al consultar perfil en Realtime Database:", error);
       }
+
+      if (nextTarget) {
+        if (canAccessPath(rol, nextTarget)) {
+          window.location.replace(nextTarget);
+          return;
+        }
+        if (sessionDenied) {
+          sessionDenied.hidden = false;
+        }
+      } else if (sessionDenied) {
+        sessionDenied.hidden = !isDenied;
+      }
+
+      if (loginSection) loginSection.hidden = true;
+      if (sessionSection) sessionSection.hidden = false;
+      if (sessionEmail) sessionEmail.textContent = user.email ?? user.uid;
 
       if (sessionRoleBadge) {
         sessionRoleBadge.textContent = rol ?? "sin rol";
@@ -124,13 +147,13 @@ function initAdmin(): void {
       }
 
       if (linkControl) {
-        linkControl.hidden = rol !== "admin" && rol !== "control";
+        linkControl.hidden = !canAccessRoute(rol, "control");
       }
       if (linkLocutor) {
-        linkLocutor.hidden = rol !== "admin" && rol !== "locutor";
+        linkLocutor.hidden = !canAccessRoute(rol, "locutor");
       }
       if (linkRegistro) {
-        linkRegistro.hidden = rol !== "admin";
+        linkRegistro.hidden = !canAccessRoute(rol, "registro");
       }
     });
   } catch (error) {
