@@ -3,6 +3,9 @@ import Header from "@components/Header.astro";
 import { pwaInfo } from "virtual:pwa-info";
 import "../styles/global.css";
 const { title = "BTH San Julián" } = Astro.props;
+const SITE_URL = "https://actograduacion-bthsanjulian.web.app";
+const DESCRIPTION = "Acto de entrega de títulos | BTH San Julián";
+const canonicalUrl = new URL(Astro.url.pathname, SITE_URL).href;
 ---
 
 <!doctype html>
@@ -25,35 +28,22 @@ const { title = "BTH San Julián" } = Astro.props;
       rel="stylesheet"
     />
     <meta name="robots" content="index, follow" />
-    <meta property="og:locale" content="es_BO" />
-    <meta property="og:type" content="website" />
     <meta name="author" content="Juan Vladimir" />
-    <meta
-      name="description"
-      content="Acto de entrega de titulos | BTH San Julián"
-    />
+    <meta name="description" content={DESCRIPTION} />
+    <link rel="canonical" href={canonicalUrl} />
     <meta property="og:locale" content="es_BO" />
-    <meta property="og:url" content="https://bthsanjulian.website:8013" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="Módulo Tecnológico Productivo"
-    />
-    <meta
-      property="og:description"
-      content="Acto de entrega de títulos | BTH San Julián"
-    />
-    <meta
-      property="og:url"
-      content="https://bthsanjulian.web.app:8013"
-    />
-    <meta property="og:title" content="BTH | San Julian" />
+    <meta property="og:site_name" content="Módulo Tecnológico Productivo BTH San Julián" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={DESCRIPTION} />
+    <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:height" content="768" />
     <meta property="og:image:width" content="611" />
     <meta
       property="og:image"
-      content="https://res.cloudinary.com/juanvladimir13/image/upload/v1747596461/bth/escudo-bth-2025.png"/>
+      content="https://res.cloudinary.com/juanvladimir13/image/upload/v1747596461/bth/escudo-bth-2025.png"
+    />
     <title>{title}</title>
   </head>
   <body>
