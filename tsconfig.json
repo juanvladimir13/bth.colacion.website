@@ -9,7 +9,8 @@
       "@components/*": ["./src/components/*"],
       "@content/*": ["./src/content/*"],
       "@datatypes/*": ["./src/types/*"],
-      "@lib/*": ["./src/lib/*"]
+      "@lib/*": ["./src/lib/*"],
+      "@scripts/*": ["./src/scripts/*"]
     }
   }
 }

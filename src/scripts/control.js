@@ -1,4 +1,3 @@
-/*
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.1/firebase-app.js";
 import {
   getDatabase,
@@ -16,7 +15,7 @@ const firebaseConfig = {
   messagingSenderId: "236594009526",
   appId: "1:236594009526:web:471ae96b4d8164cef55d17",
   measurementId: "G-JX1ZPQE3NX",
-};*/
+};
 
 const app = initializeApp(firebaseConfig);
 const database = getDatabase(app);

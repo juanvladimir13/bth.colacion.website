@@ -48,6 +48,7 @@ Alias configurados en `tsconfig.json`:
 | `@content/*` | `src/content/*` | Archivos YAML con datos del evento |
 | `@datatypes/*` | `src/types/*` | Interfaces TypeScript (`datatypes.d.ts`) y declaraciones de módulos (`yml.d.ts`, `pwa.d.ts`) |
 | `@lib/*` | `src/lib/*` | Servicios y utilidades cliente (ej. capa modular `src/lib/firebase/`) |
+| `@scripts/*` | `src/scripts/*` | Scripts de navegador extraídos de las páginas (ej. `control.js`, `locutor.js`) |
 
 ### Rutas principales (`src/pages/`)
 
