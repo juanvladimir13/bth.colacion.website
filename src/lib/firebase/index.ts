@@ -14,10 +14,12 @@ export {
   getUserRole,
   onAuthChange,
   registerUserWithRole,
+  requireRoles,
   signInWithEmail,
   signInWithGoogle,
   signOutUser,
   type RegisteredUserResult,
+  type RequireRolesOptions,
 } from './auth';
 
 export type { IMockAuthUser, IUserProfile, UserRole } from './types';

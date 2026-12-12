@@ -2,6 +2,7 @@ import { getApp, getApps, initializeApp, type FirebaseApp } from 'firebase/app';
 import {
   connectAuthEmulator,
   createUserWithEmailAndPassword,
+  deleteUser,
   GoogleAuthProvider,
   inMemoryPersistence,
   initializeAuth,
@@ -101,6 +102,9 @@ export async function registerUserWithRole(
 
   try {
     await writeData<IUserProfile>(`users/${uid}`, profile);
+  } catch (error) {
+    await deleteUser(credential.user).catch(() => {});
+    throw error;
   } finally {
     if (keepCurrentSession) {
       await signOut(targetAuth).catch(() => {});
@@ -108,6 +112,52 @@ export async function registerUserWithRole(
   }
 
   return { uid, ...profile };
+}
+
+export interface RequireRolesOptions {
+  redirectTo?: string;
+  onAuthorized?: (user: User, rol: UserRole) => void;
+  onUnauthorized?: () => void;
+}
+
+export function requireRoles(
+  allowedRoles: UserRole[],
+  options: RequireRolesOptions = {},
+): Unsubscribe {
+  const { redirectTo = '/admin', onAuthorized, onUnauthorized } = options;
+  let authorizedUid: string | null = null;
+
+  const handleUnauthorized = () => {
+    authorizedUid = null;
+    if (onUnauthorized) {
+      onUnauthorized();
+    } else if (typeof window !== 'undefined') {
+      window.location.replace(redirectTo);
+    }
+  };
+
+  return onAuthChange(async (user) => {
+    if (!user) {
+      handleUnauthorized();
+      return;
+    }
+
+    try {
+      const rol = await getUserRole(user.uid);
+      if (!rol || !allowedRoles.includes(rol)) {
+        handleUnauthorized();
+        return;
+      }
+
+      if (authorizedUid !== user.uid) {
+        authorizedUid = user.uid;
+        onAuthorized?.(user, rol);
+      }
+    } catch (error) {
+      console.error('[Auth] Error al verificar rol de usuario:', error);
+      handleUnauthorized();
+    }
+  });
 }
 
 export function getAuthErrorMessage(error: unknown): string {
