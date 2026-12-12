@@ -1,13 +1,9 @@
 import {
   getAuthErrorMessage,
+  onAuthChange,
   registerUserWithRole,
-  requireRoles,
-  ROUTE_PERMISSIONS,
-  subscribeToPath,
-  type IUserProfile,
   type UserRole,
 } from "@lib/firebase";
-import type { Unsubscribe } from "firebase/database";
 
 const ALLOWED_ROLES: UserRole[] = ["admin", "control", "locutor"];
 
@@ -33,40 +29,6 @@ function clearFeedback(element: HTMLElement | null): void {
   element.hidden = true;
 }
 
-function renderUsersList(
-  listEl: HTMLUListElement,
-  emptyEl: HTMLElement | null,
-  users: Record<string, IUserProfile> | null,
-): void {
-  listEl.innerHTML = "";
-  const entries = users ? Object.values(users) : [];
-
-  if (entries.length === 0) {
-    if (emptyEl) emptyEl.hidden = false;
-    return;
-  }
-
-  if (emptyEl) emptyEl.hidden = true;
-
-  entries
-    .sort((a, b) => a.correo.localeCompare(b.correo))
-    .forEach((profile) => {
-      const li = document.createElement("li");
-      li.className = "user-item";
-
-      const emailSpan = document.createElement("span");
-      emailSpan.className = "user-email";
-      emailSpan.textContent = profile.correo;
-
-      const roleSpan = document.createElement("span");
-      roleSpan.className = "user-role";
-      roleSpan.textContent = profile.rol;
-
-      li.append(emailSpan, roleSpan);
-      listEl.appendChild(li);
-    });
-}
-
 function initRegistro(): void {
   const loadingEl = document.getElementById("registro-loading");
   const contentEl = document.getElementById("registro-content");
@@ -81,96 +43,81 @@ function initRegistro(): void {
   const submitButton = document.getElementById("register-submit") as HTMLButtonElement | null;
   const feedbackEl = document.getElementById("register-feedback");
 
-  const usersList = document.getElementById("users-list") as HTMLUListElement | null;
-  const usersEmpty = document.getElementById("users-empty");
+  let isRegistering = false;
 
-  let formBound = false;
-  let unsubscribeUsers: Unsubscribe | null = null;
+  registerForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    clearFeedback(feedbackEl);
 
-  const bindForm = () => {
-    if (formBound || !registerForm) return;
-    formBound = true;
+    const email = emailInput?.value.trim() ?? "";
+    const password = passwordInput?.value ?? "";
+    const confirmPassword = confirmPasswordInput?.value ?? "";
+    const rol = roleSelect?.value ?? "";
 
-    registerForm.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      clearFeedback(feedbackEl);
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      showFeedback(feedbackEl, "Ingresa un correo electrónico válido.", "error");
+      return;
+    }
 
-      const email = emailInput?.value.trim() ?? "";
-      const password = passwordInput?.value ?? "";
-      const confirmPassword = confirmPasswordInput?.value ?? "";
-      const rol = roleSelect?.value ?? "";
+    if (password.length < 6) {
+      showFeedback(
+        feedbackEl,
+        "La contraseña debe tener al menos 6 caracteres.",
+        "error",
+      );
+      return;
+    }
 
-      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        showFeedback(feedbackEl, "Ingresa un correo electrónico válido.", "error");
-        return;
-      }
+    if (password !== confirmPassword) {
+      showFeedback(feedbackEl, "Las contraseñas no coinciden.", "error");
+      return;
+    }
 
-      if (password.length < 6) {
-        showFeedback(
-          feedbackEl,
-          "La contraseña debe tener al menos 6 caracteres.",
-          "error",
-        );
-        return;
-      }
+    if (!isUserRole(rol)) {
+      showFeedback(feedbackEl, "Selecciona un rol válido.", "error");
+      return;
+    }
 
-      if (password !== confirmPassword) {
-        showFeedback(feedbackEl, "Las contraseñas no coinciden.", "error");
-        return;
-      }
+    isRegistering = true;
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = "Registrando...";
+    }
 
-      if (!isUserRole(rol)) {
-        showFeedback(feedbackEl, "Selecciona un rol válido.", "error");
-        return;
-      }
-
+    try {
+      await registerUserWithRole(email, password, rol, {
+        keepCurrentSession: false,
+      });
+      window.location.replace("/");
+    } catch (error) {
+      isRegistering = false;
+      console.error("[Registro] Error al registrar usuario:", error);
+      showFeedback(feedbackEl, getAuthErrorMessage(error), "error");
       if (submitButton) {
-        submitButton.disabled = true;
-        submitButton.textContent = "Registrando...";
+        submitButton.disabled = false;
+        submitButton.textContent = "Registrar usuario";
       }
+    }
+  });
 
-      try {
-        const created = await registerUserWithRole(email, password, rol, {
-          keepCurrentSession: true,
-        });
-        registerForm.reset();
-        showFeedback(
-          feedbackEl,
-          `Usuario ${created.correo} registrado con rol "${created.rol}".`,
-          "success",
-        );
-      } catch (error) {
-        console.error("[Registro] Error al registrar usuario:", error);
-        showFeedback(feedbackEl, getAuthErrorMessage(error), "error");
-      } finally {
-        if (submitButton) {
-          submitButton.disabled = false;
-          submitButton.textContent = "Registrar usuario";
+  try {
+    onAuthChange((user) => {
+      if (user) {
+        if (!isRegistering) {
+          window.location.replace("/");
         }
+        return;
       }
-    });
-  };
 
-  requireRoles(ROUTE_PERMISSIONS.registro, {
-    redirectTo: "/admin",
-    onAuthorized: () => {
       if (loadingEl) loadingEl.hidden = true;
       if (contentEl) contentEl.hidden = false;
-      bindForm();
-
-      if (usersList && !unsubscribeUsers) {
-        unsubscribeUsers = subscribeToPath<Record<string, IUserProfile>>(
-          "users",
-          (data) => {
-            renderUsersList(usersList, usersEmpty, data);
-          },
-          (error) => {
-            console.error("[Registro] Error al escuchar /users:", error);
-          },
-        );
-      }
-    },
-  });
+    });
+  } catch (error) {
+    console.error("[Registro] Error al inicializar Firebase Auth:", error);
+    if (loadingEl) loadingEl.hidden = true;
+    if (contentEl) contentEl.hidden = false;
+    showFeedback(feedbackEl, getAuthErrorMessage(error), "error");
+  }
 }
 
 if (document.readyState === "loading") {

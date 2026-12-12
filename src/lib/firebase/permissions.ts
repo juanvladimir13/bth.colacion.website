@@ -1,11 +1,10 @@
 import type { UserRole } from './types';
 
-export type AdminRouteKey = 'control' | 'locutor' | 'registro';
+export type AdminRouteKey = 'control' | 'locutor';
 
 export const ROUTE_PERMISSIONS: Record<AdminRouteKey, readonly UserRole[]> = {
   control: ['admin', 'control', 'locutor'],
   locutor: ['admin', 'locutor'],
-  registro: ['admin'],
 };
 
 export function canAccessRoute(rol: UserRole | null, route: AdminRouteKey): boolean {
@@ -19,9 +18,6 @@ export function resolveAdminRouteKey(pathname: string): AdminRouteKey | null {
   }
   if (pathname === '/admin/locutor' || pathname.startsWith('/admin/locutor/')) {
     return 'locutor';
-  }
-  if (pathname === '/admin/registro' || pathname.startsWith('/admin/registro/')) {
-    return 'registro';
   }
   return null;
 }

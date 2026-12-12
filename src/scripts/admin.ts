@@ -39,7 +39,6 @@ function initAdmin(): void {
   const sessionDenied = document.getElementById("session-denied");
   const linkControl = document.getElementById("link-control");
   const linkLocutor = document.getElementById("link-locutor");
-  const linkRegistro = document.getElementById("link-registro");
   const logoutButton = document.getElementById("logout-button") as HTMLButtonElement | null;
 
   const params = new URLSearchParams(window.location.search);
@@ -151,9 +150,6 @@ function initAdmin(): void {
       }
       if (linkLocutor) {
         linkLocutor.hidden = !canAccessRoute(rol, "locutor");
-      }
-      if (linkRegistro) {
-        linkRegistro.hidden = !canAccessRoute(rol, "registro");
       }
     });
   } catch (error) {

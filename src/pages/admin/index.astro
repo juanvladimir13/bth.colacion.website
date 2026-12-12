@@ -45,6 +45,10 @@ import BaseLayout from "@layouts/BaseLayout.astro";
           Iniciar sesión
         </button>
       </form>
+
+      <p class="auth-switch">
+        ¿No tienes cuenta? <a href="/admin/registro">Registrar usuario</a>
+      </p>
     </section>
 
     <section id="session-section" class="stack" hidden>
@@ -78,14 +82,6 @@ import BaseLayout from "@layouts/BaseLayout.astro";
             hidden
           >
             Panel de locutor
-          </a>
-          <a
-            id="link-registro"
-            href="/admin/registro"
-            class="quick-link"
-            hidden
-          >
-            Registrar usuario
           </a>
         </div>
 
@@ -284,5 +280,21 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 
   .quick-link:hover {
     background-color: var(--apple-100);
+  }
+
+  .auth-switch {
+    margin-top: 14px;
+    text-align: center;
+    font-size: var(--text-14);
+    color: var(--silver-700);
+  }
+
+  .auth-switch a {
+    color: var(--apple-700);
+    font-weight: 500;
+  }
+
+  .auth-switch a:hover {
+    color: var(--apple-900);
   }
 </style>

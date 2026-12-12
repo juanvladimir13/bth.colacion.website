@@ -5,17 +5,15 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 <BaseLayout title="Registrar usuario | BTH San Julián">
   <div class="container registro-container">
     <h2 class="title">Registrar Usuario</h2>
-    <p class="registro-subtitle">Alta de cuentas de personal autorizado</p>
+    <p class="registro-subtitle">Crear nueva cuenta de acceso</p>
 
     <div id="registro-loading" class="card loading-card">
-      <p>Verificando permisos...</p>
+      <p>Verificando sesión...</p>
     </div>
 
     <div id="registro-content" class="stack" hidden>
-      <a href="/admin" class="back-link">← Volver a Administración</a>
-
       <section class="card">
-        <h3 class="card-title">Datos del nuevo usuario</h3>
+        <h3 class="card-title">Datos del usuario</h3>
         <form id="register-form" class="form" novalidate>
           <div class="field">
             <label for="register-email">Correo electrónico</label>
@@ -24,8 +22,8 @@ import BaseLayout from "@layouts/BaseLayout.astro";
               name="email"
               type="email"
               required
-              autocomplete="off"
-              placeholder="nuevo@bthsanjulian.edu.bo"
+              autocomplete="email"
+              placeholder="usuario@bthsanjulian.edu.bo"
             />
           </div>
 
@@ -70,14 +68,10 @@ import BaseLayout from "@layouts/BaseLayout.astro";
             Registrar usuario
           </button>
         </form>
-      </section>
 
-      <section class="card">
-        <h3 class="card-title">Usuarios registrados</h3>
-        <p id="users-empty" class="empty-text" hidden>
-          No hay usuarios registrados en la base de datos.
+        <p class="auth-switch">
+          ¿Ya tienes cuenta? <a href="/admin">Iniciar sesión</a>
         </p>
-        <ul id="users-list" class="users-list"></ul>
       </section>
     </div>
   </div>
@@ -110,17 +104,6 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     display: flex;
     flex-direction: column;
     gap: 15px;
-  }
-
-  .back-link {
-    display: inline-block;
-    color: var(--apple-700);
-    font-size: var(--text-14);
-    font-weight: 500;
-  }
-
-  .back-link:hover {
-    color: var(--apple-900);
   }
 
   .card {
@@ -224,47 +207,19 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     border: 1px solid var(--apple-300);
   }
 
-  .empty-text {
-    color: var(--silver-600);
+  .auth-switch {
+    margin-top: 14px;
+    text-align: center;
     font-size: var(--text-14);
+    color: var(--silver-700);
   }
 
-  .users-list {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .users-list :global(.user-item) {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 10px;
-    border-radius: 6px;
-    border: 1px solid var(--silver-200);
-    background-color: var(--silver-50);
-  }
-
-  .users-list :global(.user-item:nth-child(odd)) {
-    background-color: var(--apple-50);
-  }
-
-  .users-list :global(.user-email) {
-    color: var(--apple-950);
-    font-size: var(--text-14);
-    word-break: break-word;
-  }
-
-  .users-list :global(.user-role) {
-    background-color: var(--white);
-    border: 1px solid var(--apple-300);
-    color: var(--apple-900);
-    border-radius: 999px;
-    padding: 2px 8px;
-    font-size: var(--text-12);
+  .auth-switch a {
+    color: var(--apple-700);
     font-weight: 500;
-    text-transform: uppercase;
-    white-space: nowrap;
+  }
+
+  .auth-switch a:hover {
+    color: var(--apple-900);
   }
 </style>
