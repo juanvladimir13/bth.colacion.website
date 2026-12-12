@@ -55,7 +55,7 @@ export default defineConfig({
           {
             name: 'Programa Especial',
             short_name: 'Programa',
-            url: '/programa-especial',
+            url: '/programa',
           },
           {
             name: 'Orden de Desfile',
@@ -65,7 +65,7 @@ export default defineConfig({
           {
             name: 'Plantel Docente',
             short_name: 'Plantel',
-            url: '/programa-especial#plantel',
+            url: '/programa#plantel',
           },
         ],
       },

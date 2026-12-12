@@ -53,7 +53,7 @@ Alias configurados en `tsconfig.json`:
 ### Rutas principales (`src/pages/`)
 
 - `/` (`index.astro`): portada institucional, listado de especialidades (`carreras.yml`) y unidades educativas (`ues.yml`).
-- `/programa-especial` (`programa-especial.astro`): orden del acto (constante `PROGRAMA_ESPECIAL` en la propia página), seguido del plantel administrativo y el plantel docente por especialidad (`docentes.yml`, ancla `#plantel`).
+- `/programa` (`programa.astro`): orden del acto (constante `PROGRAMA_ESPECIAL` en la propia página), seguido del plantel administrativo y el plantel docente por especialidad (`docentes.yml`, ancla `#plantel`).
 - `/desfile` (`desfile/index.astro`): listado de especialidades con enlace al orden de ingreso (`/desfile/[id]`).
 - `/desfile/[id]` (`desfile/[id].astro`): rutas estáticas generadas con `getStaticPaths()` a partir de `carreras.yml`; muestra docentes/paralelos (`docente-especialidad.yml`) y sus estudiantes (`estudiantes.yml`), con barra inferior fija de pestañas por paralelo (`ParaleloTabs.astro`) sincronizada por hash (`#paralelo-<clave>`).
 
@@ -96,7 +96,7 @@ Configurada en `astro.config.mjs` mediante `AstroPWAIntegration` (`@vite-pwa/ast
 
 - `carreras.yml` (`IEspecialidad[]`): `id`, `nombre`, `title`, `cantidadTitulados`, `estudiantes`. Su orden define el orden de despliegue en `/` y `/desfile`, y su `id` genera las rutas `/desfile/[id]`.
 - `ues.yml` (`IUnidadEducativa[]`): `nombre`, `estudiantes`, `cantidadTitulados`.
-- `docentes.yml` (`IDocentes[]`): listado de docentes por especialidad mostrado en `/programa-especial#plantel`. `EspecialidadDocenteItem.astro` usa `set:html`, por lo que admite etiquetas HTML simples como `<strong>Coordinador</strong>`.
+- `docentes.yml` (`IDocentes[]`): listado de docentes por especialidad mostrado en `/programa#plantel`. `EspecialidadDocenteItem.astro` usa `set:html`, por lo que admite etiquetas HTML simples como `<strong>Coordinador</strong>`.
 - `docente-especialidad.yml` (`IDocenteEspecialidad[]`): asocia cada especialidad (`id`) con sus `docentes` (`id`, `nombre`, `paralelo`).
 - `estudiantes.yml` (`IEstudiante[]`): lista plana con `id` (numérico correlativo desde `1`), `apellidos`, `nombres`, `especialidad`, `ue` y `curso_id`.
 - Existen scripts auxiliares de Python (`capitalize_yml.py`) fuera del flujo de compilación de Astro para normalización puntual de datos YAML.
