@@ -21,9 +21,10 @@
     "astro": "^7.4.14"
   },
   "devDependencies": {
-    "@rollup/plugin-yaml": "^4.1.2",
+    "@astrojs/compiler": "^4.0.0",
     "@astrojs/upgrade": "^0.8.1",
-    "@astrojs/compiler": "^4.0.0"
+    "@rollup/plugin-yaml": "^4.1.2",
+    "@vite-pwa/astro": "^2.0.5"
   },
   "overrides": {
     "@astrojs/compiler-binding": "0.5.2",
