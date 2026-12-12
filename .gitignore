@@ -4,6 +4,9 @@ dist/
 # generated types
 .astro/
 
+# firebase hosting cache
+.firebase/
+
 # dependencies
 node_modules/
 node_modules
