@@ -1,2635 +1,3162 @@
 ---
-- apellidos: Aguilar Lopes
+- id: 1
+  apellidos: Aguilar Lopes
   nombres: Percy
   especialidad: Sistemas Informáticos
   ue: Dario Mayser
   curso_id: 11
-- apellidos: Alarcon Bernal
+- id: 2
+  apellidos: Alarcon Bernal
   nombres: Hernan
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 11
-- apellidos: Aparicio Zabala
+- id: 3
+  apellidos: Aparicio Zabala
   nombres: Dayana
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 11
-- apellidos: Arancibia Torrez
+- id: 4
+  apellidos: Arancibia Torrez
   nombres: Camila Mireya
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 11
-- apellidos: Arteaga Campos
+- id: 5
+  apellidos: Arteaga Campos
   nombres: Ana Clarisa
   especialidad: Sistemas Informáticos
   ue: 27 De Abril
   curso_id: 11
-- apellidos: Balcas Condori
+- id: 6
+  apellidos: Balcas Condori
   nombres: Anahi Rocio
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 11
-- apellidos: Bress Herrera
+- id: 7
+  apellidos: Bress Herrera
   nombres: Karla
   especialidad: Sistemas Informáticos
   ue: 27 De Abril
   curso_id: 11
-- apellidos: Bustillos Llaveta
+- id: 8
+  apellidos: Bustillos Llaveta
   nombres: Omar
   especialidad: Sistemas Informáticos
   ue: José David Berríos
   curso_id: 11
-- apellidos: Caceres Chaparro
+- id: 9
+  apellidos: Caceres Chaparro
   nombres: Jhakelin
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 11
-- apellidos: Carballo Beltran
+- id: 10
+  apellidos: Carballo Beltran
   nombres: Alison Yamile
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 11
-- apellidos: Cardenas Errera
+- id: 11
+  apellidos: Cardenas Errera
   nombres: Jhou Brayan
   especialidad: Sistemas Informáticos
   ue: José David Berríos
   curso_id: 11
-- apellidos: Cardozo Mojica
+- id: 12
+  apellidos: Cardozo Mojica
   nombres: Heydi
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 11
-- apellidos: Cartagena Aramayo
+- id: 13
+  apellidos: Cartagena Aramayo
   nombres: Jose
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 11
-- apellidos: Caspa Cervantes
+- id: 14
+  apellidos: Caspa Cervantes
   nombres: Luis Anthony
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 11
-- apellidos: Castillo Torrez
+- id: 15
+  apellidos: Castillo Torrez
   nombres: Wilfredo
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 11
-- apellidos: Cervantes Condori
+- id: 16
+  apellidos: Cervantes Condori
   nombres: Diana
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 11
-- apellidos: Cervantes Ledezma
+- id: 17
+  apellidos: Cervantes Ledezma
   nombres: Luz Abigail
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 11
-- apellidos: Cespedes Campos
+- id: 18
+  apellidos: Cespedes Campos
   nombres: Dayana
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 11
-- apellidos: Cespedez Barboza
+- id: 19
+  apellidos: Cespedez Barboza
   nombres: Guido Alejandro
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 11
-- apellidos: Chauca Llavera
+- id: 20
+  apellidos: Chauca Llavera
   nombres: Ingrid
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 11
-- apellidos: Chauca Ribera
+- id: 21
+  apellidos: Chauca Ribera
   nombres: Darling
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 11
-- apellidos: Choque Lopez
+- id: 22
+  apellidos: Choque Lopez
   nombres: Cindi Vivian
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 11
-- apellidos: Chura Choque
+- id: 23
+  apellidos: Chura Choque
   nombres: Elmer Rolando
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 11
-- apellidos: Colque Arancibia
+- id: 24
+  apellidos: Colque Arancibia
   nombres: Angel
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 11
-- apellidos: Colque Ramos
+- id: 25
+  apellidos: Colque Ramos
   nombres: Wilson
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 12
-- apellidos: Colque Uribe
+- id: 26
+  apellidos: Colque Uribe
   nombres: Rubi Denisse
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 12
-- apellidos: Condori Martinez
+- id: 27
+  apellidos: Condori Martinez
   nombres: Fabiola
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 12
-- apellidos: Condori Vallejos
+- id: 28
+  apellidos: Condori Vallejos
   nombres: Nataly
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 12
-- apellidos: Corma Peñaranda
+- id: 29
+  apellidos: Corma Peñaranda
   nombres: Moises David
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 12
-- apellidos: Daza Quena
+- id: 30
+  apellidos: Daza Quena
   nombres: Anabel
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 12
-- apellidos: Diaz Santana
+- id: 31
+  apellidos: Diaz Santana
   nombres: Oriana
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 12
-- apellidos: Espinoza Ramos
+- id: 32
+  apellidos: Espinoza Ramos
   nombres: Jose Daniel
   especialidad: Sistemas Informáticos
   ue: José David Berríos
   curso_id: 12
-- apellidos: Fernandez Soto
+- id: 33
+  apellidos: Fernandez Soto
   nombres: Jheyson
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 12
-- apellidos: Flores Cartagena
+- id: 34
+  apellidos: Flores Cartagena
   nombres: Jackson
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 12
-- apellidos: Flores Lenes
+- id: 35
+  apellidos: Flores Lenes
   nombres: Lisbeth
   especialidad: Sistemas Informáticos
   ue: Dario Mayser
   curso_id: 12
-- apellidos: Galarza Choque
+- id: 36
+  apellidos: Galarza Choque
   nombres: Karen
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 12
-- apellidos: Garrado Sejas
+- id: 37
+  apellidos: Garrado Sejas
   nombres: Albaro Hilder
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 12
-- apellidos: Garrado Zarate
+- id: 38
+  apellidos: Garrado Zarate
   nombres: Jhessica
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 12
-- apellidos: Gomez Ortega
+- id: 39
+  apellidos: Gomez Ortega
   nombres: Jhanine
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 12
-- apellidos: Gomez Romero
+- id: 40
+  apellidos: Gomez Romero
   nombres: Noelia
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 12
-- apellidos: Gonzales Mendez
+- id: 41
+  apellidos: Gonzales Mendez
   nombres: Luz Judith
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 12
-- apellidos: Herrera Pinto
+- id: 42
+  apellidos: Herrera Pinto
   nombres: Amira Sheila
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 12
-- apellidos: Huanca Calle
+- id: 43
+  apellidos: Huanca Calle
   nombres: Sheila
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 12
-- apellidos: Huanca Frances
+- id: 44
+  apellidos: Huanca Frances
   nombres: Faith Maite
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 12
-- apellidos: Ibarra Janko
+- id: 45
+  apellidos: Ibarra Janko
   nombres: Dalia Anahi
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 12
-- apellidos: Juares Marcos
+- id: 46
+  apellidos: Juares Marcos
   nombres: Edson Gabriel
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 12
-- apellidos: Leon Andaluz
+- id: 47
+  apellidos: Leon Andaluz
   nombres: Noemy
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 12
-- apellidos: Leon Garcia
+- id: 48
+  apellidos: Leon Garcia
   nombres: Jan Yinsu
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 12
-- apellidos: Cortez Encinas
+- id: 49
+  apellidos: Cortez Encinas
   nombres: Andy Roman
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 13
-- apellidos: Lima Fernández
+- id: 50
+  apellidos: Lima Fernández
   nombres: Lino Daniel
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 13
-- apellidos: Lima Mamani
+- id: 51
+  apellidos: Lima Mamani
   nombres: Juan José
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 13
-- apellidos: Lomar Balanza
+- id: 52
+  apellidos: Lomar Balanza
   nombres: Liseth
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 13
-- apellidos: Lomar García
+- id: 53
+  apellidos: Lomar García
   nombres: Lizeth
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 13
-- apellidos: Mamani Cruz
+- id: 54
+  apellidos: Mamani Cruz
   nombres: Dilmer Albeiro
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 13
-- apellidos: Mamani Flores
+- id: 55
+  apellidos: Mamani Flores
   nombres: Anabel
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 13
-- apellidos: Mamani Flores
+- id: 56
+  apellidos: Mamani Flores
   nombres: Rodrigo
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 13
-- apellidos: Marlove Sejas
+- id: 57
+  apellidos: Marlove Sejas
   nombres: Miguel Angel
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 13
-- apellidos: Martinez Tarifa
+- id: 58
+  apellidos: Martinez Tarifa
   nombres: Roy Riquelme
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 13
-- apellidos: Mencias Choque
+- id: 59
+  apellidos: Mencias Choque
   nombres: Luz Rosario
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 13
-- apellidos: Mora Chorolque
+- id: 60
+  apellidos: Mora Chorolque
   nombres: Día Evelin
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 13
-- apellidos: Morales Llanque
+- id: 61
+  apellidos: Morales Llanque
   nombres: David
   especialidad: Sistemas Informáticos
   ue: Santa Clara
   curso_id: 13
-- apellidos: Murillo Valdez
+- id: 62
+  apellidos: Murillo Valdez
   nombres: Xiara
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 13
-- apellidos: Ochoa Mamani
+- id: 63
+  apellidos: Ochoa Mamani
   nombres: Katherine
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 13
-- apellidos: Oñoja López
+- id: 64
+  apellidos: Oñoja López
   nombres: Leonel
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 13
-- apellidos: Ortega Choque
+- id: 65
+  apellidos: Ortega Choque
   nombres: José Armando
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 13
-- apellidos: Ortega Mamani
+- id: 66
+  apellidos: Ortega Mamani
   nombres: María Belen
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 13
-- apellidos: Ortiz Mita
+- id: 67
+  apellidos: Ortiz Mita
   nombres: Franz Ariel
   especialidad: Sistemas Informáticos
   ue: Elizardo Pérez
   curso_id: 13
-- apellidos: Padilla Torrez
+- id: 68
+  apellidos: Padilla Torrez
   nombres: Leónidas Jerome
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 13
-- apellidos: Ramos Zoto
+- id: 69
+  apellidos: Ramos Zoto
   nombres: Bladimir
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 13
-- apellidos: Vera Olmos
+- id: 70
+  apellidos: Vera Olmos
   nombres: Nayeli
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 13
-- apellidos: Choque Villca
+- id: 71
+  apellidos: Choque Villca
   nombres: Ruth Noemi
   especialidad: Sistemas Informáticos
   ue: Patujú
   curso_id: 14
-- apellidos: Paesano Roca
+- id: 72
+  apellidos: Paesano Roca
   nombres: Fatima Paula
   especialidad: Sistemas Informáticos
   ue: Dario Mayser
   curso_id: 14
-- apellidos: Paita Quino
+- id: 73
+  apellidos: Paita Quino
   nombres: Michael
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 14
-- apellidos: Palacios Palacios
+- id: 74
+  apellidos: Palacios Palacios
   nombres: Elizabeth
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 14
-- apellidos: Palma Cuellar
+- id: 75
+  apellidos: Palma Cuellar
   nombres: Hristo Andre
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 14
-- apellidos: Paredes Lino
+- id: 76
+  apellidos: Paredes Lino
   nombres: Angel
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 14
-- apellidos: Paredes Ribera
+- id: 77
+  apellidos: Paredes Ribera
   nombres: Jhan Franco
   especialidad: Sistemas Informáticos
   ue: 27 De Abril
   curso_id: 14
-- apellidos: Peña Guerrero
+- id: 78
+  apellidos: Peña Guerrero
   nombres: Alfredo
   especialidad: Sistemas Informáticos
   ue: El Progreso
   curso_id: 14
-- apellidos: Peñaranda Peñaranda
+- id: 79
+  apellidos: Peñaranda Peñaranda
   nombres: Anjhi Mel
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 14
-- apellidos: Perez Vilamani
+- id: 80
+  apellidos: Perez Vilamani
   nombres: Kevims Mark
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 14
-- apellidos: Pinto Paz
+- id: 81
+  apellidos: Pinto Paz
   nombres: Jayden Jhiraldo
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 14
-- apellidos: Plasencia Visente
+- id: 82
+  apellidos: Plasencia Visente
   nombres: Lucinda
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 14
-- apellidos: Poiqui Hurtado
+- id: 83
+  apellidos: Poiqui Hurtado
   nombres: Oscar Diego
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 14
-- apellidos: Poveda Choque
+- id: 84
+  apellidos: Poveda Choque
   nombres: Leidy
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 14
-- apellidos: Quicaña Arias
+- id: 85
+  apellidos: Quicaña Arias
   nombres: Bianca Lizbeth
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 14
-- apellidos: Quino
+- id: 86
+  apellidos: Quino
   nombres: Sharon Liz
   especialidad: Sistemas Informáticos
   ue: 12 De Abril
   curso_id: 14
-- apellidos: Quiroga Colque
+- id: 87
+  apellidos: Quiroga Colque
   nombres: Heidy
   especialidad: Sistemas Informáticos
   ue: El Progreso
   curso_id: 14
-- apellidos: Quispe Quiroz
+- id: 88
+  apellidos: Quispe Quiroz
   nombres: Lisbeth
   especialidad: Sistemas Informáticos
   ue: Santa Clara
   curso_id: 14
-- apellidos: Ramirez Castro
+- id: 89
+  apellidos: Ramirez Castro
   nombres: Edson
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 14
-- apellidos: Reina Albino
+- id: 90
+  apellidos: Reina Albino
   nombres: Jairo Moisés
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 14
-- apellidos: Rejas Mendoza
+- id: 91
+  apellidos: Rejas Mendoza
   nombres: Litsaid Nadia
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 14
-- apellidos: Rejas Quispe
+- id: 92
+  apellidos: Rejas Quispe
   nombres: Brisa Agar
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 14
-- apellidos: Roca Cahuana
+- id: 93
+  apellidos: Roca Cahuana
   nombres: Carlos Alberto
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 14
-- apellidos: Hinojosa Roca
+- id: 94
+  apellidos: Hinojosa Roca
   nombres: Luis Alfredo
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 15
-- apellidos: Ortiz Díaz
+- id: 95
+  apellidos: Ortiz Díaz
   nombres: Melva Ida
   especialidad: Sistemas Informáticos
   ue: Santa Clara
   curso_id: 15
-- apellidos: Patricio Colque
+- id: 96
+  apellidos: Patricio Colque
   nombres: Karina
   especialidad: Sistemas Informáticos
   ue: El Progreso
   curso_id: 15
-- apellidos: Rojas Morales
+- id: 97
+  apellidos: Rojas Morales
   nombres: Jim Alexi
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 15
-- apellidos: Roman Filigrana
+- id: 98
+  apellidos: Roman Filigrana
   nombres: Dayami
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 15
-- apellidos: Romero Díaz
+- id: 99
+  apellidos: Romero Díaz
   nombres: Yoel
   especialidad: Sistemas Informáticos
   ue: José David Berríos
   curso_id: 15
-- apellidos: Saavedra Cuellar
+- id: 100
+  apellidos: Saavedra Cuellar
   nombres: Carola Erika
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 15
-- apellidos: Salazar Paco
+- id: 101
+  apellidos: Salazar Paco
   nombres: Fernanda
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 15
-- apellidos: Sánchez Crespo
+- id: 102
+  apellidos: Sánchez Crespo
   nombres: Maria Elena
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 15
-- apellidos: Sánchez Espinoza
+- id: 103
+  apellidos: Sánchez Espinoza
   nombres: Zahori Esmeralda
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 15
-- apellidos: Sejas Martínez
+- id: 104
+  apellidos: Sejas Martínez
   nombres: Luis Miguel
   especialidad: Sistemas Informáticos
   ue: José David Berríos
   curso_id: 15
-- apellidos: Sejas Mendoza
+- id: 105
+  apellidos: Sejas Mendoza
   nombres: Juan Daniel
   especialidad: Sistemas Informáticos
   ue: José David Berríos
   curso_id: 15
-- apellidos: Serrudo Santos
+- id: 106
+  apellidos: Serrudo Santos
   nombres: Brenda
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 15
-- apellidos: Siguairo Cervantes
+- id: 107
+  apellidos: Siguairo Cervantes
   nombres: Julio César
   especialidad: Sistemas Informáticos
   ue: Dario Mayser
   curso_id: 15
-- apellidos: Sullca Condori
+- id: 108
+  apellidos: Sullca Condori
   nombres: Silvia
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 15
-- apellidos: Tapia Velarde
+- id: 109
+  apellidos: Tapia Velarde
   nombres: Danna Nicol
   especialidad: Sistemas Informáticos
   ue: Juan Carlos Barrientos Pérez
   curso_id: 15
-- apellidos: Terrazas Maturano
+- id: 110
+  apellidos: Terrazas Maturano
   nombres: Lismel
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 15
-- apellidos: Trigo Sánchez
+- id: 111
+  apellidos: Trigo Sánchez
   nombres: Leonardo
   especialidad: Sistemas Informáticos
   ue: Enrique De Ossó III
   curso_id: 15
-- apellidos: Ureña Burgoa
+- id: 112
+  apellidos: Ureña Burgoa
   nombres: Yhessica
   especialidad: Sistemas Informáticos
   ue: Cnl. Ciro Mealla
   curso_id: 15
-- apellidos: Vaca Ribera
+- id: 113
+  apellidos: Vaca Ribera
   nombres: Jhoan Henrri
   especialidad: Sistemas Informáticos
   ue: 27 De Abril
   curso_id: 15
-- apellidos: Vargas Justiniano
+- id: 114
+  apellidos: Vargas Justiniano
   nombres: David
   especialidad: Sistemas Informáticos
   ue: Patujú
   curso_id: 15
-- apellidos: Vargas Orellana
+- id: 115
+  apellidos: Vargas Orellana
   nombres: Yeyson
   especialidad: Sistemas Informáticos
   ue: Elizardo Pérez
   curso_id: 15
-- apellidos: Vásquez Fajardo
+- id: 116
+  apellidos: Vásquez Fajardo
   nombres: Reyna Gissel
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 15
-- apellidos: Vega Carrasco
+- id: 117
+  apellidos: Vega Carrasco
   nombres: Aylin Disneydi
   especialidad: Sistemas Informáticos
   ue: Guillermo Jordán
   curso_id: 15
-- apellidos: Avalos Piñas
+- id: 118
+  apellidos: Avalos Piñas
   nombres: Betzaida
   especialidad: Construcción Civil
   ue: 12 De Abril
   curso_id: 19
-- apellidos: Bohorques Huanca
+- id: 119
+  apellidos: Bohorques Huanca
   nombres: Jhunior
   especialidad: Construcción Civil
   ue: El Progreso
   curso_id: 19
-- apellidos: Calizaya Miranda
+- id: 120
+  apellidos: Calizaya Miranda
   nombres: Liz Jhanina
   especialidad: Construcción Civil
   ue: Cnl. Ciro Mealla
   curso_id: 19
-- apellidos: Candia Rocha
+- id: 121
+  apellidos: Candia Rocha
   nombres: Randy Jared
   especialidad: Construcción Civil
   ue: Patujú
   curso_id: 19
-- apellidos: Chuca Layme
+- id: 122
+  apellidos: Chuca Layme
   nombres: Luis Alberto
   especialidad: Construcción Civil
   ue: El Progreso
   curso_id: 19
-- apellidos: Chusgo Cardenas
+- id: 123
+  apellidos: Chusgo Cardenas
   nombres: Luis Angel
   especialidad: Construcción Civil
   ue: Guillermo Jordán
   curso_id: 19
-- apellidos: Condo Mamani
+- id: 124
+  apellidos: Condo Mamani
   nombres: Luz Celina
   especialidad: Construcción Civil
   ue: 12 De Abril
   curso_id: 19
-- apellidos: Coro Ortiz
+- id: 125
+  apellidos: Coro Ortiz
   nombres: Abdiel Matias
   especialidad: Construcción Civil
   ue: Enrique De Ossó III
   curso_id: 19
-- apellidos: Flores Aliendre
+- id: 126
+  apellidos: Flores Aliendre
   nombres: Claudia
   especialidad: Construcción Civil
   ue: Patujú
   curso_id: 19
-- apellidos: Fuentes Serrudo
+- id: 127
+  apellidos: Fuentes Serrudo
   nombres: Rossy Susana
   especialidad: Construcción Civil
   ue: Patujú
   curso_id: 19
-- apellidos: Janco Zegarra
+- id: 128
+  apellidos: Janco Zegarra
   nombres: Alian Bismar
   especialidad: Construcción Civil
   ue: Santa Clara
   curso_id: 19
-- apellidos: Mamani Guerrero
+- id: 129
+  apellidos: Mamani Guerrero
   nombres: Efrain
   especialidad: Construcción Civil
   ue: José David Berríos
   curso_id: 19
-- apellidos: Muñoz Hurtado
+- id: 130
+  apellidos: Muñoz Hurtado
   nombres: Franco Iraldo
   especialidad: Construcción Civil
   ue: Enrique De Ossó III
   curso_id: 19
-- apellidos: Portales Zurita
+- id: 131
+  apellidos: Portales Zurita
   nombres: Jose Armando
   especialidad: Construcción Civil
   ue: José David Berríos
   curso_id: 19
-- apellidos: Sanchez Morales
+- id: 132
+  apellidos: Sanchez Morales
   nombres: Deisy
   especialidad: Construcción Civil
   ue: Gregorio López M.
   curso_id: 19
-- apellidos: Sandoval Rodas
+- id: 133
+  apellidos: Sandoval Rodas
   nombres: Andres Alejandro
   especialidad: Construcción Civil
   ue: Cnl. Ciro Mealla
   curso_id: 19
-- apellidos: Segarra Muruchi
+- id: 134
+  apellidos: Segarra Muruchi
   nombres: Miguel Angel
   especialidad: Construcción Civil
   ue: Guillermo Jordán
   curso_id: 19
-- apellidos: Soria Jordan
+- id: 135
+  apellidos: Soria Jordan
   nombres: Mariana
   especialidad: Construcción Civil
   ue: 27 De Abril
   curso_id: 19
-- apellidos: Tapia Garcia
+- id: 136
+  apellidos: Tapia Garcia
   nombres: Samir Farid
   especialidad: Construcción Civil
   ue: Guillermo Jordán
   curso_id: 19
-- apellidos: Arredondo Charupa
+- id: 137
+  apellidos: Arredondo Charupa
   nombres: Maria Del Carmen
   especialidad: Construcción Civil
   ue: Guillermo Jordán
   curso_id: 68
-- apellidos: Cazon Quispe
+- id: 138
+  apellidos: Cazon Quispe
   nombres: Pablo
   especialidad: Construcción Civil
   ue: Enrique De Ossó III
   curso_id: 68
-- apellidos: Cerezo Dadalti
+- id: 139
+  apellidos: Cerezo Dadalti
   nombres: Yaneth
   especialidad: Construcción Civil
   ue: Gregorio López M.
   curso_id: 68
-- apellidos: Delgadillo Claure
+- id: 140
+  apellidos: Delgadillo Claure
   nombres: Luis Hector
   especialidad: Construcción Civil
   ue: El Progreso
   curso_id: 68
-- apellidos: Garcia Ortega
+- id: 141
+  apellidos: Garcia Ortega
   nombres: Jasmin Araceli
   especialidad: Construcción Civil
   ue: Dario Mayser
   curso_id: 68
-- apellidos: Guzman Mendez
+- id: 142
+  apellidos: Guzman Mendez
   nombres: Olivia
   especialidad: Construcción Civil
   ue: Patujú
   curso_id: 68
-- apellidos: Higuera Vedia
+- id: 143
+  apellidos: Higuera Vedia
   nombres: Reyna
   especialidad: Construcción Civil
   ue: Juan Carlos Barrientos Pérez
   curso_id: 68
-- apellidos: La Madrid Mamani
+- id: 144
+  apellidos: La Madrid Mamani
   nombres: Luis Enrrique
   especialidad: Construcción Civil
   ue: Dario Mayser
   curso_id: 68
-- apellidos: Llanos Santos
+- id: 145
+  apellidos: Llanos Santos
   nombres: Limbert
   especialidad: Construcción Civil
   ue: José David Berríos
   curso_id: 68
-- apellidos: Lopez Morales
+- id: 146
+  apellidos: Lopez Morales
   nombres: Mayerlin
   especialidad: Construcción Civil
   ue: Dario Mayser
   curso_id: 68
-- apellidos: Martinez Piuca
+- id: 147
+  apellidos: Martinez Piuca
   nombres: Yessica
   especialidad: Construcción Civil
   ue: José David Berríos
   curso_id: 68
-- apellidos: Ramirez Fernandez
+- id: 148
+  apellidos: Ramirez Fernandez
   nombres: Monserrath
   especialidad: Construcción Civil
   ue: Dario Mayser
   curso_id: 68
-- apellidos: Romero Medina
+- id: 149
+  apellidos: Romero Medina
   nombres: Mariana
   especialidad: Construcción Civil
   ue: Guillermo Jordán
   curso_id: 68
-- apellidos: Zarco Figueroa
+- id: 150
+  apellidos: Zarco Figueroa
   nombres: Jesus
   especialidad: Construcción Civil
   ue: Juan Carlos Barrientos Pérez
   curso_id: 68
-- apellidos: Arias Yampa
+- id: 151
+  apellidos: Arias Yampa
   nombres: Danna Miley
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Bautista Quispe
+- id: 152
+  apellidos: Bautista Quispe
   nombres: Danna Melissa
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Canqui Garcilazo
+- id: 153
+  apellidos: Canqui Garcilazo
   nombres: Rocio Belen
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Choque Orosco
+- id: 154
+  apellidos: Choque Orosco
   nombres: Maitane
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Copa Torres
+- id: 155
+  apellidos: Copa Torres
   nombres: Mayerlyn Cindy
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Ferrufino Rivero
+- id: 156
+  apellidos: Ferrufino Rivero
   nombres: Brenda Clarita
   especialidad: Contaduría General
   ue: Juan Carlos Barrientos Pérez
   curso_id: 26
-- apellidos: Flores Huaylla
+- id: 157
+  apellidos: Flores Huaylla
   nombres: Stefany Alondra
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Franco Maldonado
+- id: 158
+  apellidos: Franco Maldonado
   nombres: Paola Andrea
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Guaricoma Yampa
+- id: 159
+  apellidos: Guaricoma Yampa
   nombres: Analia
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Huallpa Lopez
+- id: 160
+  apellidos: Huallpa Lopez
   nombres: Leisin
   especialidad: Contaduría General
   ue: Guillermo Jordán
   curso_id: 26
-- apellidos: Llalle Osinaga
+- id: 161
+  apellidos: Llalle Osinaga
   nombres: Madai
   especialidad: Contaduría General
   ue: Juan Carlos Barrientos Pérez
   curso_id: 26
-- apellidos: Narvaez Cutipa
+- id: 162
+  apellidos: Narvaez Cutipa
   nombres: Lionel Matias
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Quispe Cerezo
+- id: 163
+  apellidos: Quispe Cerezo
   nombres: Diana Katerine
   especialidad: Contaduría General
   ue: Juan Carlos Barrientos Pérez
   curso_id: 26
-- apellidos: Ramos Arce
+- id: 164
+  apellidos: Ramos Arce
   nombres: Luz Camila
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Ramos Velasque
+- id: 165
+  apellidos: Ramos Velasque
   nombres: Yoselin
   especialidad: Contaduría General
   ue: 12 De Abril
   curso_id: 26
-- apellidos: Ribera Fernandez
+- id: 166
+  apellidos: Ribera Fernandez
   nombres: Blanca Liseth
   especialidad: Contaduría General
   ue: Guillermo Jordán
   curso_id: 26
-- apellidos: Urzagaste Morales
+- id: 167
+  apellidos: Urzagaste Morales
   nombres: Katerine
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 26
-- apellidos: Zabaleta Condori
+- id: 168
+  apellidos: Zabaleta Condori
   nombres: Carmen Tatiana
   especialidad: Contaduría General
   ue: Patujú
   curso_id: 26
-- apellidos: Aguilar Peñaranda
+- id: 169
+  apellidos: Aguilar Peñaranda
   nombres: Rut Bani
   especialidad: Contaduría General
   ue: El Progreso
   curso_id: 27
-- apellidos: Catorceno Flores
+- id: 170
+  apellidos: Catorceno Flores
   nombres: Richard
   especialidad: Contaduría General
   ue: El Progreso
   curso_id: 27
-- apellidos: Chambi Copa
+- id: 171
+  apellidos: Chambi Copa
   nombres: Mariana Lujan
   especialidad: Contaduría General
   ue: 12 De Abril
   curso_id: 27
-- apellidos: Colque Marquez
+- id: 172
+  apellidos: Colque Marquez
   nombres: Ruth
   especialidad: Contaduría General
   ue: El Progreso
   curso_id: 27
-- apellidos: Flores Pucho
+- id: 173
+  apellidos: Flores Pucho
   nombres: Anahi
   especialidad: Contaduría General
   ue: José David Berríos
   curso_id: 27
-- apellidos: Gervacio Salinas
+- id: 174
+  apellidos: Gervacio Salinas
   nombres: Anabel Soledad
   especialidad: Contaduría General
   ue: Juan Carlos Barrientos Pérez
   curso_id: 27
-- apellidos: Huarachi Carey
+- id: 175
+  apellidos: Huarachi Carey
   nombres: Marisol
   especialidad: Contaduría General
   ue: Santa Clara
   curso_id: 27
-- apellidos: Hurtado Freudental
+- id: 176
+  apellidos: Hurtado Freudental
   nombres: Yara Evelin
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 27
-- apellidos: Janco Reaño
+- id: 177
+  apellidos: Janco Reaño
   nombres: Nathalia
   especialidad: Contaduría General
   ue: 12 De Abril
   curso_id: 27
-- apellidos: Ortiz Gutierrez
+- id: 178
+  apellidos: Ortiz Gutierrez
   nombres: Adriana
   especialidad: Contaduría General
   ue: Santa Clara
   curso_id: 27
-- apellidos: Porcel Mancilla
+- id: 179
+  apellidos: Porcel Mancilla
   nombres: Jackelin
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 27
-- apellidos: Puma Mico
+- id: 180
+  apellidos: Puma Mico
   nombres: Nelida
   especialidad: Contaduría General
   ue: Gregorio López M.
   curso_id: 27
-- apellidos: Quispe Villca
+- id: 181
+  apellidos: Quispe Villca
   nombres: Juan David
   especialidad: Contaduría General
   ue: 12 De Abril
   curso_id: 27
-- apellidos: Ramos Mamani
+- id: 182
+  apellidos: Ramos Mamani
   nombres: Julieta
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 27
-- apellidos: Rejas Flores
+- id: 183
+  apellidos: Rejas Flores
   nombres: Mirea Alizon
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 27
-- apellidos: Rojas Barahona
+- id: 184
+  apellidos: Rojas Barahona
   nombres: Pedro
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 27
-- apellidos: Villca Nina
+- id: 185
+  apellidos: Villca Nina
   nombres: Jose Angel
   especialidad: Contaduría General
   ue: El Progreso
   curso_id: 27
-- apellidos: Yucra Duran
+- id: 186
+  apellidos: Yucra Duran
   nombres: Nikol
   especialidad: Contaduría General
   ue: 12 De Abril
   curso_id: 27
-- apellidos: Zarate Sonabi
+- id: 187
+  apellidos: Zarate Sonabi
   nombres: Jhon Deyvis
   especialidad: Contaduría General
   ue: 12 De Abril
   curso_id: 27
-- apellidos: Arauz Montero
+- id: 188
+  apellidos: Arauz Montero
   nombres: Dariely
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 69
-- apellidos: Arteaga Palachay
+- id: 189
+  apellidos: Arteaga Palachay
   nombres: Alexandra
   especialidad: Contaduría General
   ue: José David Berríos
   curso_id: 69
-- apellidos: Cespedes Bohorquez
+- id: 190
+  apellidos: Cespedes Bohorquez
   nombres: Yhilber
   especialidad: Contaduría General
   ue: El Progreso
   curso_id: 69
-- apellidos: Chambi Gonzalo
+- id: 191
+  apellidos: Chambi Gonzalo
   nombres: Arley
   especialidad: Contaduría General
   ue: José David Berríos
   curso_id: 69
-- apellidos: Gareca Cuellar
+- id: 192
+  apellidos: Gareca Cuellar
   nombres: Jasmin Lucero
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 69
-- apellidos: Ibarra Ramirez
+- id: 193
+  apellidos: Ibarra Ramirez
   nombres: Ana Rocio
   especialidad: Contaduría General
   ue: Santa Clara
   curso_id: 69
-- apellidos: Jacinto Huaylla
+- id: 194
+  apellidos: Jacinto Huaylla
   nombres: Maria Lisbeth
   especialidad: Contaduría General
   ue: Santa Clara
   curso_id: 69
-- apellidos: Loza Arancibia
+- id: 195
+  apellidos: Loza Arancibia
   nombres: Matilde
   especialidad: Contaduría General
   ue: Guillermo Jordán
   curso_id: 69
-- apellidos: Miranda Rodriguez
+- id: 196
+  apellidos: Miranda Rodriguez
   nombres: Yerko Alejandro
   especialidad: Contaduría General
   ue: Guillermo Jordán
   curso_id: 69
-- apellidos: Paco Villarpando
+- id: 197
+  apellidos: Paco Villarpando
   nombres: Ismael
   especialidad: Contaduría General
   ue: Guillermo Jordán
   curso_id: 69
-- apellidos: Reynaga Zapata
+- id: 198
+  apellidos: Reynaga Zapata
   nombres: Mary Luz
   especialidad: Contaduría General
   ue: Enrique De Ossó III
   curso_id: 69
-- apellidos: Rivera Escribes
+- id: 199
+  apellidos: Rivera Escribes
   nombres: Juan Daniel
   especialidad: Contaduría General
   ue: El Progreso
   curso_id: 69
-- apellidos: Sandoval Paredes
+- id: 200
+  apellidos: Sandoval Paredes
   nombres: Dulce Heleen
   especialidad: Contaduría General
   ue: Guillermo Jordán
   curso_id: 69
-- apellidos: Terrazas Tejerina
+- id: 201
+  apellidos: Terrazas Tejerina
   nombres: Evelyn Sofia
   especialidad: Contaduría General
   ue: 12 De Abril
   curso_id: 69
-- apellidos: Tomas Bravo
+- id: 202
+  apellidos: Tomas Bravo
   nombres: Ayleen Heledy
   especialidad: Contaduría General
   ue: Juan Carlos Barrientos Pérez
   curso_id: 69
-- apellidos: Valarde Tagua
+- id: 203
+  apellidos: Valarde Tagua
   nombres: Ana Claudia
   especialidad: Contaduría General
   ue: 12 De Abril
   curso_id: 69
-- apellidos: Vallejos Muñoz
+- id: 204
+  apellidos: Vallejos Muñoz
   nombres: Jose Andres
   especialidad: Contaduría General
   ue: Cnl. Ciro Mealla
   curso_id: 69
-- apellidos: Alegria Torrico
+- id: 205
+  apellidos: Alegria Torrico
   nombres: Loyda
   especialidad: Electrónica
   ue: Dario Mayser
   curso_id: 32
-- apellidos: Caballero Mamani
+- id: 206
+  apellidos: Caballero Mamani
   nombres: Luis Albert
   especialidad: Electrónica
   ue: Dario Mayser
   curso_id: 32
-- apellidos: Cala Guzman
+- id: 207
+  apellidos: Cala Guzman
   nombres: Karen Anjhelin
   especialidad: Electrónica
   ue: Dario Mayser
   curso_id: 32
-- apellidos: Carmona Luna
+- id: 208
+  apellidos: Carmona Luna
   nombres: Beykham Kennher
   especialidad: Electrónica
   ue: Enrique De Ossó III
   curso_id: 32
-- apellidos: Caseres Socompi
+- id: 209
+  apellidos: Caseres Socompi
   nombres: Daniel
   especialidad: Electrónica
   ue: 12 De Abril
   curso_id: 32
-- apellidos: Choque Incata
+- id: 210
+  apellidos: Choque Incata
   nombres: Alexander
   especialidad: Electrónica
   ue: 12 De Abril
   curso_id: 32
-- apellidos: Cruz Fajardo
+- id: 211
+  apellidos: Cruz Fajardo
   nombres: Roberth Arlen
   especialidad: Electrónica
   ue: Guillermo Jordán
   curso_id: 32
-- apellidos: Garcia Montero
+- id: 212
+  apellidos: Garcia Montero
   nombres: Sharit
   especialidad: Electrónica
   ue: Cnl. Ciro Mealla
   curso_id: 32
-- apellidos: Hoyos Ramos
+- id: 213
+  apellidos: Hoyos Ramos
   nombres: Juan Pablo
   especialidad: Electrónica
   ue: El Progreso
   curso_id: 32
-- apellidos: Ibarra Colque
+- id: 214
+  apellidos: Ibarra Colque
   nombres: Miguel Angel
   especialidad: Electrónica
   ue: El Progreso
   curso_id: 32
-- apellidos: Mendez Amador
+- id: 215
+  apellidos: Mendez Amador
   nombres: Miguel Angel
   especialidad: Electrónica
   ue: Guillermo Jordán
   curso_id: 32
-- apellidos: Moreno Martinez
+- id: 216
+  apellidos: Moreno Martinez
   nombres: Elias
   especialidad: Electrónica
   ue: Patujú
   curso_id: 32
-- apellidos: Munejas Soto
+- id: 217
+  apellidos: Munejas Soto
   nombres: Leonel
   especialidad: Electrónica
   ue: José David Berríos
   curso_id: 32
-- apellidos: Ortuño Antezana
+- id: 218
+  apellidos: Ortuño Antezana
   nombres: Estefani
   especialidad: Electrónica
   ue: 12 De Abril
   curso_id: 32
-- apellidos: Pahuasi Crespo
+- id: 219
+  apellidos: Pahuasi Crespo
   nombres: Juan Gabriel
   especialidad: Electrónica
   ue: José David Berríos
   curso_id: 32
-- apellidos: Ramirez Vega
+- id: 220
+  apellidos: Ramirez Vega
   nombres: Arlin Fabian
   especialidad: Electrónica
   ue: Enrique De Ossó III
   curso_id: 32
-- apellidos: Rojas Ponce
+- id: 221
+  apellidos: Rojas Ponce
   nombres: Miguel Angel
   especialidad: Electrónica
   ue: Enrique De Ossó III
   curso_id: 32
-- apellidos: Soto Chiri
+- id: 222
+  apellidos: Soto Chiri
   nombres: Luis Miguel
   especialidad: Electrónica
   ue: 12 De Abril
   curso_id: 32
-- apellidos: Villarpando Rodriguez
+- id: 223
+  apellidos: Villarpando Rodriguez
   nombres: Alex Ruddy
   especialidad: Electrónica
   ue: Guillermo Jordán
   curso_id: 32
-- apellidos: Zarate Blanco
+- id: 224
+  apellidos: Zarate Blanco
   nombres: Alvaro Rodrigo
   especialidad: Electrónica
   ue: El Progreso
   curso_id: 32
-- apellidos: Blanco Lopez
+- id: 225
+  apellidos: Blanco Lopez
   nombres: Erik Axel
   especialidad: Electrónica
   ue: Dario Mayser
   curso_id: 33
-- apellidos: Cabrita Chuve
+- id: 226
+  apellidos: Cabrita Chuve
   nombres: Gilmerh Enrique
   especialidad: Electrónica
   ue: Patujú
   curso_id: 33
-- apellidos: Cala Canaza
+- id: 227
+  apellidos: Cala Canaza
   nombres: Luis Fernando
   especialidad: Electrónica
   ue: Patujú
   curso_id: 33
-- apellidos: Caquegua Ojeda
+- id: 228
+  apellidos: Caquegua Ojeda
   nombres: Ervin Ernesto
   especialidad: Electrónica
   ue: Enrique De Ossó III
   curso_id: 33
-- apellidos: Choque Mamani
+- id: 229
+  apellidos: Choque Mamani
   nombres: Monica
   especialidad: Electrónica
   ue: José David Berríos
   curso_id: 33
-- apellidos: Condori Rivera
+- id: 230
+  apellidos: Condori Rivera
   nombres: Juan Gabriel
   especialidad: Electrónica
   ue: Elizardo Pérez
   curso_id: 33
-- apellidos: Flores Jimenez
+- id: 231
+  apellidos: Flores Jimenez
   nombres: Jhon
   especialidad: Electrónica
   ue: 12 De Abril
   curso_id: 33
-- apellidos: Jacome Chucata
+- id: 232
+  apellidos: Jacome Chucata
   nombres: Aldair
   especialidad: Electrónica
   ue: José David Berríos
   curso_id: 33
-- apellidos: Jain Pinto
+- id: 233
+  apellidos: Jain Pinto
   nombres: Lucas Emmanuel
   especialidad: Electrónica
   ue: Guillermo Jordán
   curso_id: 33
-- apellidos: Loayza Quispe
+- id: 234
+  apellidos: Loayza Quispe
   nombres: Luz Clarita
   especialidad: Electrónica
   ue: 12 De Abril
   curso_id: 33
-- apellidos: Mamani Pachuri
+- id: 235
+  apellidos: Mamani Pachuri
   nombres: Kenny Eduardo
   especialidad: Electrónica
   ue: Patujú
   curso_id: 33
-- apellidos: Michel Alvarez
+- id: 236
+  apellidos: Michel Alvarez
   nombres: Franklin
   especialidad: Electrónica
   ue: Patujú
   curso_id: 33
-- apellidos: Ortiz Saucedo
+- id: 237
+  apellidos: Ortiz Saucedo
   nombres: Luis Gustavo
   especialidad: Electrónica
   ue: Dario Mayser
   curso_id: 33
-- apellidos: Quecaña Zarate
+- id: 238
+  apellidos: Quecaña Zarate
   nombres: Miguel Angel
   especialidad: Electrónica
   ue: El Progreso
   curso_id: 33
-- apellidos: Quispe Guzman
+- id: 239
+  apellidos: Quispe Guzman
   nombres: Luz Mayda Ester
   especialidad: Electrónica
   ue: Cnl. Ciro Mealla
   curso_id: 33
-- apellidos: Reyes Lima
+- id: 240
+  apellidos: Reyes Lima
   nombres: Rodrigo
   especialidad: Electrónica
   ue: Patujú
   curso_id: 33
-- apellidos: Serrudo Nina
+- id: 241
+  apellidos: Serrudo Nina
   nombres: Melisa
   especialidad: Electrónica
   ue: Guillermo Jordán
   curso_id: 33
-- apellidos: Torrico Rengifo
+- id: 242
+  apellidos: Torrico Rengifo
   nombres: Kevin
   especialidad: Electrónica
   ue: Cnl. Ciro Mealla
   curso_id: 33
-- apellidos: Cabral Padilla
+- id: 243
+  apellidos: Cabral Padilla
   nombres: Albeiro Yair
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 43
-- apellidos: Callisaya Alejo
+- id: 244
+  apellidos: Callisaya Alejo
   nombres: Anahi Angela
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 43
-- apellidos: Carata Zeballos
+- id: 245
+  apellidos: Carata Zeballos
   nombres: Juan Diego
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 43
-- apellidos: Cesari Ferrufino
+- id: 246
+  apellidos: Cesari Ferrufino
   nombres: Jorge Enrrique
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 43
-- apellidos: Condori Claros
+- id: 247
+  apellidos: Condori Claros
   nombres: Jessica Milena
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 43
-- apellidos: Corma Montero
+- id: 248
+  apellidos: Corma Montero
   nombres: Noelia
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 43
-- apellidos: Cruz Ventura
+- id: 249
+  apellidos: Cruz Ventura
   nombres: Camila
   especialidad: Gastronomía
   ue: Juan Carlos Barrientos Pérez
   curso_id: 43
-- apellidos: Curso Santos
+- id: 250
+  apellidos: Curso Santos
   nombres: Lourdes Alejandra
   especialidad: Gastronomía
   ue: Elizardo Pérez
   curso_id: 43
-- apellidos: Duran Nuñez
+- id: 251
+  apellidos: Duran Nuñez
   nombres: Maria Del Carmen
   especialidad: Gastronomía
   ue: Elizardo Pérez
   curso_id: 43
-- apellidos: Garcia Ferrufino
+- id: 252
+  apellidos: Garcia Ferrufino
   nombres: Victor Ignacio
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 43
-- apellidos: Guarejia Llanos
+- id: 253
+  apellidos: Guarejia Llanos
   nombres: Pamela
   especialidad: Gastronomía
   ue: Elizardo Pérez
   curso_id: 43
-- apellidos: Laime Siari
+- id: 254
+  apellidos: Laime Siari
   nombres: Jhenny
   especialidad: Gastronomía
   ue: El Progreso
   curso_id: 43
-- apellidos: Limachi Mendoza
+- id: 255
+  apellidos: Limachi Mendoza
   nombres: Camila Yissely
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 43
-- apellidos: Martinez Pantoja
+- id: 256
+  apellidos: Martinez Pantoja
   nombres: Sara
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 43
-- apellidos: Martinez Santos
+- id: 257
+  apellidos: Martinez Santos
   nombres: Luis Daniel
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 43
-- apellidos: Montaño Lopez
+- id: 258
+  apellidos: Montaño Lopez
   nombres: Maria Belen
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 43
-- apellidos: Nuñez Ajaye
+- id: 259
+  apellidos: Nuñez Ajaye
   nombres: Zulma
   especialidad: Gastronomía
   ue: 27 De Abril
   curso_id: 43
-- apellidos: Rios Alvis
+- id: 260
+  apellidos: Rios Alvis
   nombres: Rut Keila
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 43
-- apellidos: Romero Narvaez
+- id: 261
+  apellidos: Romero Narvaez
   nombres: Rubi Rossmina
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 43
-- apellidos: Sanchez Alvarado
+- id: 262
+  apellidos: Sanchez Alvarado
   nombres: Charly Andy
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 43
-- apellidos: Sanizo Santos
+- id: 263
+  apellidos: Sanizo Santos
   nombres: Noelia
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 43
-- apellidos: Soria Leniz
+- id: 264
+  apellidos: Soria Leniz
   nombres: Diana
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 43
-- apellidos: Uriona Roque
+- id: 265
+  apellidos: Uriona Roque
   nombres: Carmen Elenise
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 43
-- apellidos: Vidal Flores
+- id: 266
+  apellidos: Vidal Flores
   nombres: Ana Margarita
   especialidad: Gastronomía
   ue: José David Berríos
   curso_id: 43
-- apellidos: Barrientos Ambrocio
+- id: 267
+  apellidos: Barrientos Ambrocio
   nombres: Esperanza
   especialidad: Gastronomía
   ue: Juan Carlos Barrientos Pérez
   curso_id: 44
-- apellidos: Camiño Rodriguez
+- id: 268
+  apellidos: Camiño Rodriguez
   nombres: Andrea Jassmin
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Casilla Terceros
+- id: 269
+  apellidos: Casilla Terceros
   nombres: Yoselin
   especialidad: Gastronomía
   ue: Dario Mayser
   curso_id: 44
-- apellidos: Choque Vaca
+- id: 270
+  apellidos: Choque Vaca
   nombres: Orling
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 44
-- apellidos: Cuenca Velasquez
+- id: 271
+  apellidos: Cuenca Velasquez
   nombres: Lisbeth
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 44
-- apellidos: Diaz Lima
+- id: 272
+  apellidos: Diaz Lima
   nombres: Rumerht
   especialidad: Gastronomía
   ue: Elizardo Pérez
   curso_id: 44
-- apellidos: Gil Escalante
+- id: 273
+  apellidos: Gil Escalante
   nombres: Yulian
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Gonzales Pérez
+- id: 274
+  apellidos: Gonzales Pérez
   nombres: Adania
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Huayllani Arias
+- id: 275
+  apellidos: Huayllani Arias
   nombres: Lilian
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 44
-- apellidos: Ibarra Mamani
+- id: 276
+  apellidos: Ibarra Mamani
   nombres: Simsai
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Lopez Romero
+- id: 277
+  apellidos: Lopez Romero
   nombres: Carlos Daniel
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Molle Martinez
+- id: 278
+  apellidos: Molle Martinez
   nombres: Juan Daniel
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Ochoa Sejas
+- id: 279
+  apellidos: Ochoa Sejas
   nombres: Abner Aaron
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 44
-- apellidos: Olaque Paco
+- id: 280
+  apellidos: Olaque Paco
   nombres: Crys Nayely
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Pinto Torrico
+- id: 281
+  apellidos: Pinto Torrico
   nombres: Ryder Aurelio
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 44
-- apellidos: Quispe Claros
+- id: 282
+  apellidos: Quispe Claros
   nombres: Genesis Valerin
   especialidad: Gastronomía
   ue: Dario Mayser
   curso_id: 44
-- apellidos: Rengipo Ibarra
+- id: 283
+  apellidos: Rengipo Ibarra
   nombres: Bismar
   especialidad: Gastronomía
   ue: Patujú
   curso_id: 44
-- apellidos: Rodríguez Puneira
+- id: 284
+  apellidos: Rodríguez Puneira
   nombres: Alisson Tamara
   especialidad: Gastronomía
   ue: Dario Mayser
   curso_id: 44
-- apellidos: Romero Mamani
+- id: 285
+  apellidos: Romero Mamani
   nombres: Maria Rene
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Sánchez Aldana
+- id: 286
+  apellidos: Sánchez Aldana
   nombres: Soledad
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 44
-- apellidos: Saucedo Santos
+- id: 287
+  apellidos: Saucedo Santos
   nombres: Liz Milene
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Vargas Socaño
+- id: 288
+  apellidos: Vargas Socaño
   nombres: Alison
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 44
-- apellidos: Villa Velasquez
+- id: 289
+  apellidos: Villa Velasquez
   nombres: Rosivel Ingrid
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 44
-- apellidos: Bejarano Cortez
+- id: 290
+  apellidos: Bejarano Cortez
   nombres: Yeji Alison
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 45
-- apellidos: Colque Ojeda
+- id: 291
+  apellidos: Colque Ojeda
   nombres: Nahira Abril
   especialidad: Gastronomía
   ue: Dario Mayser
   curso_id: 45
-- apellidos: Cuaquira Flores
+- id: 292
+  apellidos: Cuaquira Flores
   nombres: Doris Patricia
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 45
-- apellidos: Cuti Rivera
+- id: 293
+  apellidos: Cuti Rivera
   nombres: Riseli
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 45
-- apellidos: Delgado Rivera
+- id: 294
+  apellidos: Delgado Rivera
   nombres: Paola
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 45
-- apellidos: Escalante Ortega
+- id: 295
+  apellidos: Escalante Ortega
   nombres: Karolyn Mercedes
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 45
-- apellidos: Estrada Soto
+- id: 296
+  apellidos: Estrada Soto
   nombres: Deisy
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 45
-- apellidos: Fernandez Carmona
+- id: 297
+  apellidos: Fernandez Carmona
   nombres: Rorleny
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 45
-- apellidos: Gomez Colque
+- id: 298
+  apellidos: Gomez Colque
   nombres: Reveca
   especialidad: Gastronomía
   ue: Elizardo Pérez
   curso_id: 45
-- apellidos: Gonzales Montero
+- id: 299
+  apellidos: Gonzales Montero
   nombres: Yessica
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 45
-- apellidos: Limachi Ramirez
+- id: 300
+  apellidos: Limachi Ramirez
   nombres: Luz Melani
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 45
-- apellidos: Llusco Calahuana
+- id: 301
+  apellidos: Llusco Calahuana
   nombres: Gabriel
   especialidad: Gastronomía
   ue: Patujú
   curso_id: 45
-- apellidos: Lopez Morales
+- id: 302
+  apellidos: Lopez Morales
   nombres: Yoselin
   especialidad: Gastronomía
   ue: Dario Mayser
   curso_id: 45
-- apellidos: Mamani Pacsi
+- id: 303
+  apellidos: Mamani Pacsi
   nombres: Alvaro
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 45
-- apellidos: Masabi Fernández
+- id: 304
+  apellidos: Masabi Fernández
   nombres: Luz Clarita
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 45
-- apellidos: Mejia Valdez
+- id: 305
+  apellidos: Mejia Valdez
   nombres: Francy Ivana
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 45
-- apellidos: Mojica Vaca
+- id: 306
+  apellidos: Mojica Vaca
   nombres: Albeiro Mateo
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 45
-- apellidos: Moviqui Velázquez
+- id: 307
+  apellidos: Moviqui Velázquez
   nombres: Briguith
   especialidad: Gastronomía
   ue: 27 De Abril
   curso_id: 45
-- apellidos: Ocampo Rivera
+- id: 308
+  apellidos: Ocampo Rivera
   nombres: Neydi
   especialidad: Gastronomía
   ue: José David Berríos
   curso_id: 45
-- apellidos: Pedraza Vaca
+- id: 309
+  apellidos: Pedraza Vaca
   nombres: Melani Cristina
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 45
-- apellidos: Ramos Hurtado
+- id: 310
+  apellidos: Ramos Hurtado
   nombres: Moira Celeste
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 45
-- apellidos: Rejas Loza
+- id: 311
+  apellidos: Rejas Loza
   nombres: Evelin
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 45
-- apellidos: Rivera Cayo
+- id: 312
+  apellidos: Rivera Cayo
   nombres: Victoria
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 45
-- apellidos: Rojas Fernández
+- id: 313
+  apellidos: Rojas Fernández
   nombres: Deyanira Santa Cruz
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 45
-- apellidos: Alejandro Ventura
+- id: 314
+  apellidos: Alejandro Ventura
   nombres: Aneth
   especialidad: Gastronomía
   ue: Dario Mayser
   curso_id: 46
-- apellidos: Carriazo Llanos
+- id: 315
+  apellidos: Carriazo Llanos
   nombres: Luz Clarita
   especialidad: Gastronomía
   ue: Gregorio López M.
   curso_id: 46
-- apellidos: Castro Tirado
+- id: 316
+  apellidos: Castro Tirado
   nombres: Abigail
   especialidad: Gastronomía
   ue: José David Berríos
   curso_id: 46
-- apellidos: Chavez Cartagena
+- id: 317
+  apellidos: Chavez Cartagena
   nombres: Leidy Shanely
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 46
-- apellidos: Corpa Zurita
+- id: 318
+  apellidos: Corpa Zurita
   nombres: Noelia Liceth
   especialidad: Gastronomía
   ue: Patujú
   curso_id: 46
-- apellidos: Ferrufino Zarate
+- id: 319
+  apellidos: Ferrufino Zarate
   nombres: Juventino
   especialidad: Gastronomía
   ue: José David Berríos
   curso_id: 46
-- apellidos: Fuentes Rojas
+- id: 320
+  apellidos: Fuentes Rojas
   nombres: Odil
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 46
-- apellidos: Jaldin Urzagaste
+- id: 321
+  apellidos: Jaldin Urzagaste
   nombres: Diana
   especialidad: Gastronomía
   ue: Patujú
   curso_id: 46
-- apellidos: Jaris Coraite
+- id: 322
+  apellidos: Jaris Coraite
   nombres: Lisseth Dayhana
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 46
-- apellidos: Lucas Iporo
+- id: 323
+  apellidos: Lucas Iporo
   nombres: Cristhian
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 46
-- apellidos: Nava Salvador
+- id: 324
+  apellidos: Nava Salvador
   nombres: Avigail
   especialidad: Gastronomía
   ue: Gregorio López M.
   curso_id: 46
-- apellidos: Padilla Castedo
+- id: 325
+  apellidos: Padilla Castedo
   nombres: Jasmin Yumiel
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 46
-- apellidos: Paniagua Yucra
+- id: 326
+  apellidos: Paniagua Yucra
   nombres: Monzerrat
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 46
-- apellidos: Paz Linares
+- id: 327
+  apellidos: Paz Linares
   nombres: Branko
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 46
-- apellidos: Peñaranda Montalvan
+- id: 328
+  apellidos: Peñaranda Montalvan
   nombres: Aracely
   especialidad: Gastronomía
   ue: Patujú
   curso_id: 46
-- apellidos: Porco Puma
+- id: 329
+  apellidos: Porco Puma
   nombres: Maite
   especialidad: Gastronomía
   ue: Juan Carlos Barrientos Pérez
   curso_id: 46
-- apellidos: Rivera Pacheco
+- id: 330
+  apellidos: Rivera Pacheco
   nombres: Rimer
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 46
-- apellidos: Rivera Tarifa
+- id: 331
+  apellidos: Rivera Tarifa
   nombres: Tiana Nazaly
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 46
-- apellidos: Rosales Ance
+- id: 332
+  apellidos: Rosales Ance
   nombres: Samira
   especialidad: Gastronomía
   ue: Dario Mayser
   curso_id: 46
-- apellidos: Santillan Jancko
+- id: 333
+  apellidos: Santillan Jancko
   nombres: Maritza
   especialidad: Gastronomía
   ue: José David Berríos
   curso_id: 46
-- apellidos: Santos Yampa
+- id: 334
+  apellidos: Santos Yampa
   nombres: Mariela
   especialidad: Gastronomía
   ue: Gregorio López M.
   curso_id: 46
-- apellidos: Yucra Ramos
+- id: 335
+  apellidos: Yucra Ramos
   nombres: Ruth Valentina
   especialidad: Gastronomía
   ue: Patujú
   curso_id: 46
-- apellidos: Angulo Choque
+- id: 336
+  apellidos: Angulo Choque
   nombres: Luis Eduardo
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 71
-- apellidos: Apaza Choque
+- id: 337
+  apellidos: Apaza Choque
   nombres: Sandra
   especialidad: Gastronomía
   ue: 12 De Abril
   curso_id: 71
-- apellidos: Arias Cruz
+- id: 338
+  apellidos: Arias Cruz
   nombres: Yhimy
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 71
-- apellidos: Caballero Menacho
+- id: 339
+  apellidos: Caballero Menacho
   nombres: Luis Gustavo
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 71
-- apellidos: Cordova Ance
+- id: 340
+  apellidos: Cordova Ance
   nombres: Marely
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 71
-- apellidos: Cururo Balcazar
+- id: 341
+  apellidos: Cururo Balcazar
   nombres: Valentina
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 71
-- apellidos: Flores Yampa
+- id: 342
+  apellidos: Flores Yampa
   nombres: Lizet
   especialidad: Gastronomía
   ue: Juan Carlos Barrientos Pérez
   curso_id: 71
-- apellidos: Fuentes Correa
+- id: 343
+  apellidos: Fuentes Correa
   nombres: Gualberto
   especialidad: Gastronomía
   ue: Gregorio López M.
   curso_id: 71
-- apellidos: Gallardo Toro
+- id: 344
+  apellidos: Gallardo Toro
   nombres: Celinda
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 71
-- apellidos: Gallardo Toro
+- id: 345
+  apellidos: Gallardo Toro
   nombres: Selena
   especialidad: Gastronomía
   ue: Cnl. Ciro Mealla
   curso_id: 71
-- apellidos: Huanaco Camacho
+- id: 346
+  apellidos: Huanaco Camacho
   nombres: Anyi Crisbel
   especialidad: Gastronomía
   ue: Juan Carlos Barrientos Pérez
   curso_id: 71
-- apellidos: Mamani Alpire
+- id: 347
+  apellidos: Mamani Alpire
   nombres: Michelle
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 71
-- apellidos: Merida Ortega
+- id: 348
+  apellidos: Merida Ortega
   nombres: Dorca
   especialidad: Gastronomía
   ue: Gregorio López M.
   curso_id: 71
-- apellidos: Patzi Janko
+- id: 349
+  apellidos: Patzi Janko
   nombres: Gloria
   especialidad: Gastronomía
   ue: Patujú
   curso_id: 71
-- apellidos: Quillas Choque
+- id: 350
+  apellidos: Quillas Choque
   nombres: Angie Fernanda
   especialidad: Gastronomía
   ue: José David Berríos
   curso_id: 71
-- apellidos: Quispe Cruz
+- id: 351
+  apellidos: Quispe Cruz
   nombres: Yoselin
   especialidad: Gastronomía
   ue: Juan Carlos Barrientos Pérez
   curso_id: 71
-- apellidos: Quispe Mancillas
+- id: 352
+  apellidos: Quispe Mancillas
   nombres: Roussel Avril
   especialidad: Gastronomía
   ue: José David Berríos
   curso_id: 71
-- apellidos: Rojas Quinteros
+- id: 353
+  apellidos: Rojas Quinteros
   nombres: Delia
   especialidad: Gastronomía
   ue: Guillermo Jordán
   curso_id: 71
-- apellidos: Savilla Caba
+- id: 354
+  apellidos: Savilla Caba
   nombres: Franklin
   especialidad: Gastronomía
   ue: Elizardo Pérez
   curso_id: 71
-- apellidos: Torrez Supayabe
+- id: 355
+  apellidos: Torrez Supayabe
   nombres: Shirley Vanina
   especialidad: Gastronomía
   ue: Patujú
   curso_id: 71
-- apellidos: Vaca Picha
+- id: 356
+  apellidos: Vaca Picha
   nombres: Alexander
   especialidad: Gastronomía
   ue: Enrique De Ossó III
   curso_id: 71
-- apellidos: Alvarez Ardaya
+- id: 357
+  apellidos: Alvarez Ardaya
   nombres: Adrian
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 56
-- apellidos: Barco Sandagorda
+- id: 358
+  apellidos: Barco Sandagorda
   nombres: Roly Edilson
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 56
-- apellidos: Caba Janko
+- id: 359
+  apellidos: Caba Janko
   nombres: Juan Miguel
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 56
-- apellidos: Cayoja Rodriguez
+- id: 360
+  apellidos: Cayoja Rodriguez
   nombres: Jhon Ling
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 56
-- apellidos: Cheka Gutierrez
+- id: 361
+  apellidos: Cheka Gutierrez
   nombres: Juan Gabriel
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 56
-- apellidos: Chiri Flores
+- id: 362
+  apellidos: Chiri Flores
   nombres: Orlando Franklin
   especialidad: Mecánica Automotriz
   ue: Santa Clara
   curso_id: 56
-- apellidos: Condori Alonzo
+- id: 363
+  apellidos: Condori Alonzo
   nombres: Cliver
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 56
-- apellidos: Condori Coronel
+- id: 364
+  apellidos: Condori Coronel
   nombres: Victor Hugo
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 56
-- apellidos: Contreras Chumacero
+- id: 365
+  apellidos: Contreras Chumacero
   nombres: Alex
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 56
-- apellidos: Espinoza Leon
+- id: 366
+  apellidos: Espinoza Leon
   nombres: Luis Miguel
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 56
-- apellidos: Fernandez Carvajal
+- id: 367
+  apellidos: Fernandez Carvajal
   nombres: Jhimy
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 56
-- apellidos: Guzman Choque
+- id: 368
+  apellidos: Guzman Choque
   nombres: Kevin Nelson
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 56
-- apellidos: Martinez Llavera
+- id: 369
+  apellidos: Martinez Llavera
   nombres: Remy
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 56
-- apellidos: Orellana Rios
+- id: 370
+  apellidos: Orellana Rios
   nombres: Eliot
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 56
-- apellidos: Peñaranda Mayta
+- id: 371
+  apellidos: Peñaranda Mayta
   nombres: Pedro Ramiro
   especialidad: Mecánica Automotriz
   ue: Santa Clara
   curso_id: 56
-- apellidos: Pinto Alcoba
+- id: 372
+  apellidos: Pinto Alcoba
   nombres: Jesus Adrian
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 56
-- apellidos: Poma Escobar
+- id: 373
+  apellidos: Poma Escobar
   nombres: Airthon Kevin
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 56
-- apellidos: Rojas Mamani
+- id: 374
+  apellidos: Rojas Mamani
   nombres: Juan Miguel
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 56
-- apellidos: Roman Suarez
+- id: 375
+  apellidos: Roman Suarez
   nombres: Luis Fernando
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 56
-- apellidos: Ruiz Lopez
+- id: 376
+  apellidos: Ruiz Lopez
   nombres: Luis Fernando
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 56
-- apellidos: Abrego Sequeli
+- id: 377
+  apellidos: Abrego Sequeli
   nombres: Juan Carlos
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 57
-- apellidos: Ali Huallpa
+- id: 378
+  apellidos: Ali Huallpa
   nombres: Luis Alvaro
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 57
-- apellidos: Cervantes Limachi
+- id: 379
+  apellidos: Cervantes Limachi
   nombres: Miguel Angel
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 57
-- apellidos: Cervantes Mamani
+- id: 380
+  apellidos: Cervantes Mamani
   nombres: Gabriel
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 57
-- apellidos: Choque Bohorquez
+- id: 381
+  apellidos: Choque Bohorquez
   nombres: Alan Enrrique
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 57
-- apellidos: Coca Justiniano
+- id: 382
+  apellidos: Coca Justiniano
   nombres: Jose Abelardo
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 57
-- apellidos: Diaz Mercado
+- id: 383
+  apellidos: Diaz Mercado
   nombres: Deividh Denilson
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 57
-- apellidos: Jacinto Chima
+- id: 384
+  apellidos: Jacinto Chima
   nombres: Yhon Cristian
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 57
-- apellidos: Janko Quino
+- id: 385
+  apellidos: Janko Quino
   nombres: Beymar
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 57
-- apellidos: Juarez Ortiz
+- id: 386
+  apellidos: Juarez Ortiz
   nombres: Isaac
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 57
-- apellidos: Kanque Choque
+- id: 387
+  apellidos: Kanque Choque
   nombres: Kevin
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 57
-- apellidos: Mancari Quispe
+- id: 388
+  apellidos: Mancari Quispe
   nombres: Eduardo
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 57
-- apellidos: Medina Diaz
+- id: 389
+  apellidos: Medina Diaz
   nombres: Juvenal
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 57
-- apellidos: Montero Corma
+- id: 390
+  apellidos: Montero Corma
   nombres: Eliseo
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 57
-- apellidos: Panama Rivera
+- id: 391
+  apellidos: Panama Rivera
   nombres: Alexander
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 57
-- apellidos: Rocha Cáceres
+- id: 392
+  apellidos: Rocha Cáceres
   nombres: David
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 57
-- apellidos: Rodriguez Nuñez
+- id: 393
+  apellidos: Rodriguez Nuñez
   nombres: Cristhian
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 57
-- apellidos: Rodriguez Rivera
+- id: 394
+  apellidos: Rodriguez Rivera
   nombres: Sebastian
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 57
-- apellidos: Salvatierra Orellana
+- id: 395
+  apellidos: Salvatierra Orellana
   nombres: Santiago
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 57
-- apellidos: Vale Oro
+- id: 396
+  apellidos: Vale Oro
   nombres: Maria Jose
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 57
-- apellidos: Vargas Mila
+- id: 397
+  apellidos: Vargas Mila
   nombres: Juan Gabriel
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 57
-- apellidos: Villarroel Quispe
+- id: 398
+  apellidos: Villarroel Quispe
   nombres: Freddy
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 57
-- apellidos: Choma Huanca
+- id: 399
+  apellidos: Choma Huanca
   nombres: Victor Hugo
   especialidad: Mecánica Automotriz
   ue: 12 De Abril
   curso_id: 58
-- apellidos: Choque Chavez
+- id: 400
+  apellidos: Choque Chavez
   nombres: Hugo
   especialidad: Mecánica Automotriz
   ue: El Progreso
   curso_id: 58
-- apellidos: Cruz Paniagua
+- id: 401
+  apellidos: Cruz Paniagua
   nombres: Pedro Daniel
   especialidad: Mecánica Automotriz
   ue: José David Berríos
   curso_id: 58
-- apellidos: Davalos Vargas
+- id: 402
+  apellidos: Davalos Vargas
   nombres: Deiner
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 58
-- apellidos: Figueroa Escalante
+- id: 403
+  apellidos: Figueroa Escalante
   nombres: Tihago Nayrobi
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 58
-- apellidos: Flores Felipes
+- id: 404
+  apellidos: Flores Felipes
   nombres: Whendhell  Nhewhell
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 58
-- apellidos: Fuentes Salgado
+- id: 405
+  apellidos: Fuentes Salgado
   nombres: Juan Manuel
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 58
-- apellidos: Maldonado Flores
+- id: 406
+  apellidos: Maldonado Flores
   nombres: Maria Jose
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 58
-- apellidos: Mamani Poma
+- id: 407
+  apellidos: Mamani Poma
   nombres: Jonathan David
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 58
-- apellidos: Morales Laime
+- id: 408
+  apellidos: Morales Laime
   nombres: Jhonn Ever
   especialidad: Mecánica Automotriz
   ue: El Progreso
   curso_id: 58
-- apellidos: Ortega Ortega
+- id: 409
+  apellidos: Ortega Ortega
   nombres: Thiago Alexandro
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 58
-- apellidos: Peñaranda Paco
+- id: 410
+  apellidos: Peñaranda Paco
   nombres: Jhon Henrry
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 58
-- apellidos: Prieto Mamani
+- id: 411
+  apellidos: Prieto Mamani
   nombres: Luis Anderson
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 58
-- apellidos: Puma Llanos
+- id: 412
+  apellidos: Puma Llanos
   nombres: Leonel Alfredo
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 58
-- apellidos: Rivera Polo
+- id: 413
+  apellidos: Rivera Polo
   nombres: Axel
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 58
-- apellidos: Santos Acuña
+- id: 414
+  apellidos: Santos Acuña
   nombres: Alex Gustavo
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 58
-- apellidos: Soliz Izursa
+- id: 415
+  apellidos: Soliz Izursa
   nombres: Luis Fernando
   especialidad: Mecánica Automotriz
   ue: El Progreso
   curso_id: 58
-- apellidos: Surco Herrera
+- id: 416
+  apellidos: Surco Herrera
   nombres: Fernando Jose
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 58
-- apellidos: Abrego Leite
+- id: 417
+  apellidos: Abrego Leite
   nombres: Luis Miguel
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 59
-- apellidos: Anagua Valeriano
+- id: 418
+  apellidos: Anagua Valeriano
   nombres: David
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 59
-- apellidos: Aricoma Peres
+- id: 419
+  apellidos: Aricoma Peres
   nombres: Jose Armando
   especialidad: Mecánica Automotriz
   ue: 27 De Abril
   curso_id: 59
-- apellidos: Beltran Andrade
+- id: 420
+  apellidos: Beltran Andrade
   nombres: Brandon
   especialidad: Mecánica Automotriz
   ue: 12 De Abril
   curso_id: 59
-- apellidos: Choque Montero
+- id: 421
+  apellidos: Choque Montero
   nombres: Carlos Manuel
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 59
-- apellidos: Colque Cambara
+- id: 422
+  apellidos: Colque Cambara
   nombres: Mayerli
   especialidad: Mecánica Automotriz
   ue: José David Berríos
   curso_id: 59
-- apellidos: Cruz Huaranca
+- id: 423
+  apellidos: Cruz Huaranca
   nombres: Emerson Luis
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 59
-- apellidos: Da Silva Gutierrez
+- id: 424
+  apellidos: Da Silva Gutierrez
   nombres: Andres
   especialidad: Mecánica Automotriz
   ue: El Progreso
   curso_id: 59
-- apellidos: Enriquez Vedia
+- id: 425
+  apellidos: Enriquez Vedia
   nombres: Yerco
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 59
-- apellidos: Gallardo Flores
+- id: 426
+  apellidos: Gallardo Flores
   nombres: Josue
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 59
-- apellidos: Garrion Sanchez
+- id: 427
+  apellidos: Garrion Sanchez
   nombres: Lixi Jilari
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 59
-- apellidos: Heredia Tumiri
+- id: 428
+  apellidos: Heredia Tumiri
   nombres: Rodrigo
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 59
-- apellidos: Iporre Condori
+- id: 429
+  apellidos: Iporre Condori
   nombres: David
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 59
-- apellidos: Martinez Gutierrez
+- id: 430
+  apellidos: Martinez Gutierrez
   nombres: Samuel
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 59
-- apellidos: Molle Cabeza
+- id: 431
+  apellidos: Molle Cabeza
   nombres: Jose Emanuel
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 59
-- apellidos: Ramirez Umarra
+- id: 432
+  apellidos: Ramirez Umarra
   nombres: Gerson
   especialidad: Mecánica Automotriz
   ue: Gregorio López M.
   curso_id: 59
-- apellidos: Rodriguez Coronado
+- id: 433
+  apellidos: Rodriguez Coronado
   nombres: Jose Hernan
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 59
-- apellidos: Sandoval Flores
+- id: 434
+  apellidos: Sandoval Flores
   nombres: Yeferson
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 59
-- apellidos: Vela Pachacopa
+- id: 435
+  apellidos: Vela Pachacopa
   nombres: Luis Fernando
   especialidad: Mecánica Automotriz
   ue: 27 De Abril
   curso_id: 59
-- apellidos: Vela Vargas
+- id: 436
+  apellidos: Vela Vargas
   nombres: Roy Nelson
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 59
-- apellidos: Zanabria Cruz
+- id: 437
+  apellidos: Zanabria Cruz
   nombres: Ana Jhelin
   especialidad: Mecánica Automotriz
   ue: 12 De Abril
   curso_id: 59
-- apellidos: Berrios Cespedes
+- id: 438
+  apellidos: Berrios Cespedes
   nombres: David
   especialidad: Mecánica Automotriz
   ue: Elizardo Pérez
   curso_id: 73
-- apellidos: Caballero Mollo
+- id: 439
+  apellidos: Caballero Mollo
   nombres: Carlos Daniel
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 73
-- apellidos: Campos Flores
+- id: 440
+  apellidos: Campos Flores
   nombres: Diego Enrique
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 73
-- apellidos: Cerezo Ramos
+- id: 441
+  apellidos: Cerezo Ramos
   nombres: Yeison
   especialidad: Mecánica Automotriz
   ue: Juan Carlos Barrientos Pérez
   curso_id: 73
-- apellidos: Chambi Mamani
+- id: 442
+  apellidos: Chambi Mamani
   nombres: Jair Yercon
   especialidad: Mecánica Automotriz
   ue: José David Berríos
   curso_id: 73
-- apellidos: Choque Flores
+- id: 443
+  apellidos: Choque Flores
   nombres: Alfredo
   especialidad: Mecánica Automotriz
   ue: Elizardo Pérez
   curso_id: 73
-- apellidos: Condo Cari
+- id: 444
+  apellidos: Condo Cari
   nombres: Alexander
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 73
-- apellidos: Condori Cori
+- id: 445
+  apellidos: Condori Cori
   nombres: Saño
   especialidad: Mecánica Automotriz
   ue: Elizardo Pérez
   curso_id: 73
-- apellidos: Corma Mamani
+- id: 446
+  apellidos: Corma Mamani
   nombres: Joel Adrian
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 73
-- apellidos: Crespo Caceres
+- id: 447
+  apellidos: Crespo Caceres
   nombres: Brian
   especialidad: Mecánica Automotriz
   ue: Gregorio López M.
   curso_id: 73
-- apellidos: Dorado Masabi
+- id: 448
+  apellidos: Dorado Masabi
   nombres: Pedro
   especialidad: Mecánica Automotriz
   ue: Dario Mayser
   curso_id: 73
-- apellidos: Escalante Herrera
+- id: 449
+  apellidos: Escalante Herrera
   nombres: Fabio
   especialidad: Mecánica Automotriz
   ue: Enrique De Ossó III
   curso_id: 73
-- apellidos: Escobar Rivera
+- id: 450
+  apellidos: Escobar Rivera
   nombres: Rafael
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 73
-- apellidos: Farfan Caminos
+- id: 451
+  apellidos: Farfan Caminos
   nombres: Misael Alberto
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 73
-- apellidos: Gutierrez Lopez
+- id: 452
+  apellidos: Gutierrez Lopez
   nombres: Jose Fernando
   especialidad: Mecánica Automotriz
   ue: El Progreso
   curso_id: 73
-- apellidos: Leandro Soliz
+- id: 453
+  apellidos: Leandro Soliz
   nombres: Franz
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 73
-- apellidos: Melgar Cuñanchiro
+- id: 454
+  apellidos: Melgar Cuñanchiro
   nombres: Javier
   especialidad: Mecánica Automotriz
   ue: Elizardo Pérez
   curso_id: 73
-- apellidos: Miranda Cruz
+- id: 455
+  apellidos: Miranda Cruz
   nombres: Victor Daniel
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 73
-- apellidos: Peñaranda Vasquez
+- id: 456
+  apellidos: Peñaranda Vasquez
   nombres: Julio Alexis
   especialidad: Mecánica Automotriz
   ue: Guillermo Jordán
   curso_id: 73
-- apellidos: Rodriguez Cuellar
+- id: 457
+  apellidos: Rodriguez Cuellar
   nombres: Luis Javier
   especialidad: Mecánica Automotriz
   ue: Cnl. Ciro Mealla
   curso_id: 73
-- apellidos: Tirado Vallejos
+- id: 458
+  apellidos: Tirado Vallejos
   nombres: Bismar
   especialidad: Mecánica Automotriz
   ue: 12 De Abril
   curso_id: 73
-- apellidos: Ventura Caraballo
+- id: 459
+  apellidos: Ventura Caraballo
   nombres: Isaias
   especialidad: Mecánica Automotriz
   ue: Gregorio López M.
   curso_id: 73
-- apellidos: Alvarez Sanchez
+- id: 460
+  apellidos: Alvarez Sanchez
   nombres: Lourdes
   especialidad: Textiles Y Confecciones
   ue: 12 De Abril
   curso_id: 65
-- apellidos: Cala Cisneros
+- id: 461
+  apellidos: Cala Cisneros
   nombres: Shasianne Larisa
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 65
-- apellidos: Cardozo Mojica
+- id: 462
+  apellidos: Cardozo Mojica
   nombres: Helen
   especialidad: Textiles Y Confecciones
   ue: Cnl. Ciro Mealla
   curso_id: 65
-- apellidos: Chino Orias
+- id: 463
+  apellidos: Chino Orias
   nombres: Nohelia
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 65
-- apellidos: Choque Quispe
+- id: 464
+  apellidos: Choque Quispe
   nombres: Abigail
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 65
-- apellidos: Colque Aguilar
+- id: 465
+  apellidos: Colque Aguilar
   nombres: Danna
   especialidad: Textiles Y Confecciones
   ue: Enrique De Ossó III
   curso_id: 65
-- apellidos: Condori Cuenca
+- id: 466
+  apellidos: Condori Cuenca
   nombres: Maribel
   especialidad: Textiles Y Confecciones
   ue: Santa Clara
   curso_id: 65
-- apellidos: Eloy Bohorquez
+- id: 467
+  apellidos: Eloy Bohorquez
   nombres: Diana
   especialidad: Textiles Y Confecciones
   ue: El Progreso
   curso_id: 65
-- apellidos: Flores Ibarra
+- id: 468
+  apellidos: Flores Ibarra
   nombres: Hilda
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 65
-- apellidos: Lira Flores
+- id: 469
+  apellidos: Lira Flores
   nombres: Pedro Luis
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 65
-- apellidos: Loayza Quispe
+- id: 470
+  apellidos: Loayza Quispe
   nombres: Agustin
   especialidad: Textiles Y Confecciones
   ue: 12 De Abril
   curso_id: 65
-- apellidos: Lopez Rojas
+- id: 471
+  apellidos: Lopez Rojas
   nombres: Rossmery
   especialidad: Textiles Y Confecciones
   ue: Dario Mayser
   curso_id: 65
-- apellidos: Loza Arias
+- id: 472
+  apellidos: Loza Arias
   nombres: Edith
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 65
-- apellidos: Machaca Portillo
+- id: 473
+  apellidos: Machaca Portillo
   nombres: Carol Jhenifer
   especialidad: Textiles Y Confecciones
   ue: Enrique De Ossó III
   curso_id: 65
-- apellidos: Macias Juaniquina
+- id: 474
+  apellidos: Macias Juaniquina
   nombres: Anahi
   especialidad: Textiles Y Confecciones
   ue: El Progreso
   curso_id: 65
-- apellidos: Marca Sanchez
+- id: 475
+  apellidos: Marca Sanchez
   nombres: Andrea
   especialidad: Textiles Y Confecciones
   ue: Dario Mayser
   curso_id: 65
-- apellidos: Martinez Ayala
+- id: 476
+  apellidos: Martinez Ayala
   nombres: Diana
   especialidad: Textiles Y Confecciones
   ue: Enrique De Ossó III
   curso_id: 65
-- apellidos: Oscosiri Huarayo
+- id: 477
+  apellidos: Oscosiri Huarayo
   nombres: Yaneth Evelin
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 65
-- apellidos: Plata Guzmán
+- id: 478
+  apellidos: Plata Guzmán
   nombres: Mariela
   especialidad: Textiles Y Confecciones
   ue: Santa Clara
   curso_id: 65
-- apellidos: Puneira Lopez
+- id: 479
+  apellidos: Puneira Lopez
   nombres: Salma Milagro
   especialidad: Textiles Y Confecciones
   ue: Dario Mayser
   curso_id: 65
-- apellidos: Ramos Pacsi
+- id: 480
+  apellidos: Ramos Pacsi
   nombres: Guisela
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 65
-- apellidos: Salazar Puma
+- id: 481
+  apellidos: Salazar Puma
   nombres: Norma
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 65
-- apellidos: Unger Wiebe
+- id: 482
+  apellidos: Unger Wiebe
   nombres: Maria Teresa
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 65
-- apellidos: Wira Enriquez
+- id: 483
+  apellidos: Wira Enriquez
   nombres: Maria Elena
   especialidad: Textiles Y Confecciones
   ue: 12 De Abril
   curso_id: 65
-- apellidos: Yabochicae Arriague
+- id: 484
+  apellidos: Yabochicae Arriague
   nombres: Raidel
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 65
-- apellidos: Arancibia Limachi
+- id: 485
+  apellidos: Arancibia Limachi
   nombres: Dianet
   especialidad: Textiles Y Confecciones
   ue: Gregorio López M.
   curso_id: 66
-- apellidos: Avilez Vargas
+- id: 486
+  apellidos: Avilez Vargas
   nombres: Licenia
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 66
-- apellidos: Barba Campos
+- id: 487
+  apellidos: Barba Campos
   nombres: Anyeli Nayeli
   especialidad: Textiles Y Confecciones
   ue: Juan Carlos Barrientos Pérez
   curso_id: 66
-- apellidos: Barja Renteria
+- id: 488
+  apellidos: Barja Renteria
   nombres: Belinda
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 66
-- apellidos: Berrios Cespedes
+- id: 489
+  apellidos: Berrios Cespedes
   nombres: Diana
   especialidad: Textiles Y Confecciones
   ue: Elizardo Pérez
   curso_id: 66
-- apellidos: Condori Romero
+- id: 490
+  apellidos: Condori Romero
   nombres: Carmen Rosa
   especialidad: Textiles Y Confecciones
   ue: Santa Clara
   curso_id: 66
-- apellidos: Cruz Rios
+- id: 491
+  apellidos: Cruz Rios
   nombres: Carla Lorena
   especialidad: Textiles Y Confecciones
   ue: Cnl. Ciro Mealla
   curso_id: 66
-- apellidos: Escalante
+- id: 492
+  apellidos: Escalante
   nombres: Amalia
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 66
-- apellidos: Huanaco Rosado
+- id: 493
+  apellidos: Huanaco Rosado
   nombres: Laura Karina
   especialidad: Textiles Y Confecciones
   ue: Juan Carlos Barrientos Pérez
   curso_id: 66
-- apellidos: Leito Albino
+- id: 494
+  apellidos: Leito Albino
   nombres: Roly
   especialidad: Textiles Y Confecciones
   ue: Juan Carlos Barrientos Pérez
   curso_id: 66
-- apellidos: Lino Ortiz
+- id: 495
+  apellidos: Lino Ortiz
   nombres: Gustavo Adolfo
   especialidad: Textiles Y Confecciones
   ue: Juan Carlos Barrientos Pérez
   curso_id: 66
-- apellidos: Lopez Guarachi
+- id: 496
+  apellidos: Lopez Guarachi
   nombres: Brenda Nicol
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 66
-- apellidos: Marcos Flores
+- id: 497
+  apellidos: Marcos Flores
   nombres: Evelin
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 66
-- apellidos: Puma Soto
+- id: 498
+  apellidos: Puma Soto
   nombres: Jennifer
   especialidad: Textiles Y Confecciones
   ue: Enrique De Ossó III
   curso_id: 66
-- apellidos: Rios Quecaña
+- id: 499
+  apellidos: Rios Quecaña
   nombres: Lizet
   especialidad: Textiles Y Confecciones
   ue: El Progreso
   curso_id: 66
-- apellidos: Rios Torrez
+- id: 500
+  apellidos: Rios Torrez
   nombres: Roxana
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 66
-- apellidos: Rojas Navillo
+- id: 501
+  apellidos: Rojas Navillo
   nombres: Naydi
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 66
-- apellidos: Saucedo Flores
+- id: 502
+  apellidos: Saucedo Flores
   nombres: Maria Nely
   especialidad: Textiles Y Confecciones
   ue: Juan Carlos Barrientos Pérez
   curso_id: 66
-- apellidos: Tiaqui Mamani
+- id: 503
+  apellidos: Tiaqui Mamani
   nombres: Noelia
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 66
-- apellidos: Vargas Aricoma
+- id: 504
+  apellidos: Vargas Aricoma
   nombres: Marcy Mishel
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 66
-- apellidos: Vargas Martinez
+- id: 505
+  apellidos: Vargas Martinez
   nombres: Miriam
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 66
-- apellidos: Vedia Chauca
+- id: 506
+  apellidos: Vedia Chauca
   nombres: Geidy
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 66
-- apellidos: Ventura Huarachi
+- id: 507
+  apellidos: Ventura Huarachi
   nombres: Mayli
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 66
-- apellidos: Arias Michaga
+- id: 508
+  apellidos: Arias Michaga
   nombres: Darli
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 75
-- apellidos: Balanza Gonzales
+- id: 509
+  apellidos: Balanza Gonzales
   nombres: Rider
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 75
-- apellidos: Caceres Orias
+- id: 510
+  apellidos: Caceres Orias
   nombres: Yara Michel
   especialidad: Textiles Y Confecciones
   ue: Enrique De Ossó III
   curso_id: 75
-- apellidos: Colque Leandro
+- id: 511
+  apellidos: Colque Leandro
   nombres: Francisca
   especialidad: Textiles Y Confecciones
   ue: Elizardo Pérez
   curso_id: 75
-- apellidos: Colque Peñaranda
+- id: 512
+  apellidos: Colque Peñaranda
   nombres: Claudia
   especialidad: Textiles Y Confecciones
   ue: Elizardo Pérez
   curso_id: 75
-- apellidos: Corma Rivera
+- id: 513
+  apellidos: Corma Rivera
   nombres: Deysi
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 75
-- apellidos: Cruz Arenas
+- id: 514
+  apellidos: Cruz Arenas
   nombres: Rosa Linda
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 75
-- apellidos: Cruz Quispe
+- id: 515
+  apellidos: Cruz Quispe
   nombres: Edith
   especialidad: Textiles Y Confecciones
   ue: 12 De Abril
   curso_id: 75
-- apellidos: Ibarra Mendoza
+- id: 516
+  apellidos: Ibarra Mendoza
   nombres: Hector
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 75
-- apellidos: Montoya Cori
+- id: 517
+  apellidos: Montoya Cori
   nombres: Juan Miguel
   especialidad: Textiles Y Confecciones
   ue: Juan Carlos Barrientos Pérez
   curso_id: 75
-- apellidos: Ortiz Mariscal
+- id: 518
+  apellidos: Ortiz Mariscal
   nombres: Jaime
   especialidad: Textiles Y Confecciones
   ue: Patujú
   curso_id: 75
-- apellidos: Pachacopa Rodriguez
+- id: 519
+  apellidos: Pachacopa Rodriguez
   nombres: Nayeli
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 75
-- apellidos: Peñaranda Ondarza
+- id: 520
+  apellidos: Peñaranda Ondarza
   nombres: Juan Miguel
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 75
-- apellidos: Perez Perez
+- id: 521
+  apellidos: Perez Perez
   nombres: Juan Jose
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 75
-- apellidos: Pinto Mamani
+- id: 522
+  apellidos: Pinto Mamani
   nombres: Eva
   especialidad: Textiles Y Confecciones
   ue: Juan Carlos Barrientos Pérez
   curso_id: 75
-- apellidos: Rodriguez Nina
+- id: 523
+  apellidos: Rodriguez Nina
   nombres: Natividad
   especialidad: Textiles Y Confecciones
   ue: Juan Carlos Barrientos Pérez
   curso_id: 75
-- apellidos: Taborga Rojas
+- id: 524
+  apellidos: Taborga Rojas
   nombres: Luis Eduardo
   especialidad: Textiles Y Confecciones
   ue: Guillermo Jordán
   curso_id: 75
-- apellidos: Vallejos Yucra
+- id: 525
+  apellidos: Vallejos Yucra
   nombres: Yasmilde
   especialidad: Textiles Y Confecciones
   ue: Cnl. Ciro Mealla
   curso_id: 75
-- apellidos: Vargas Rojas
+- id: 526
+  apellidos: Vargas Rojas
   nombres: Leydi
   especialidad: Textiles Y Confecciones
   ue: José David Berríos
   curso_id: 75
-- apellidos: Villegas Arispe
+- id: 527
+  apellidos: Villegas Arispe
   nombres: Marioly
   especialidad: Textiles Y Confecciones
   ue: Juan Carlos Barrientos Pérez

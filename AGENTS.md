@@ -98,7 +98,7 @@ Configurada en `astro.config.mjs` mediante `AstroPWAIntegration` (`@vite-pwa/ast
 - `ues.yml` (`IUnidadEducativa[]`): `nombre`, `estudiantes`, `cantidadTitulados`.
 - `docentes.yml` (`IDocentes[]`): listado de docentes por especialidad para `/plantel`. `EspecialidadDocenteItem.astro` usa `set:html`, por lo que admite etiquetas HTML simples como `<strong>Coordinador</strong>`.
 - `docente-especialidad.yml` (`IDocenteEspecialidad[]`): asocia cada especialidad (`id`) con sus `docentes` (`id`, `nombre`, `paralelo`).
-- `estudiantes.yml` (`IEstudiante[]`): lista plana con `apellidos`, `nombres`, `especialidad`, `ue` y `curso_id`.
+- `estudiantes.yml` (`IEstudiante[]`): lista plana con `id` (numérico correlativo desde `1`), `apellidos`, `nombres`, `especialidad`, `ue` y `curso_id`.
 - Existen scripts auxiliares de Python (`capitalize_yml.py`) fuera del flujo de compilación de Astro para normalización puntual de datos YAML.
 
 ### Integridad referencial obligatoria
