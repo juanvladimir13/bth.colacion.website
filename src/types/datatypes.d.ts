@@ -27,6 +27,7 @@ export interface IDocentes {
 export interface IUnidadEducativa {
   nombre: string
   estudiantes: number
+  cantidadTitulados?: number
 }
 
 export interface IEstudiante {
