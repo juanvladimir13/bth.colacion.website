@@ -1,4 +1,6 @@
-import { subscribeToPath, updateData } from "@lib/firebase";
+import { requireRoles, subscribeToPath, updateData } from "@lib/firebase";
+
+let initialized = false;
 
 const updateAssistance = (data) => {
   if (!data) return;
@@ -72,6 +74,9 @@ const updateRegistered = (userId, value) => {
 };
 
 const initLocutor = () => {
+  if (initialized) return;
+  initialized = true;
+
   const checkboxes = document.querySelectorAll("[type='checkbox']");
   checkboxes.forEach((checkbox) => {
     checkbox.addEventListener("change", (evt) => {
@@ -89,8 +94,17 @@ const initLocutor = () => {
   onListener();
 };
 
+const startLocutorGuard = () => {
+  requireRoles(["admin", "locutor"], {
+    redirectTo: "/admin",
+    onAuthorized: () => {
+      initLocutor();
+    },
+  });
+};
+
 if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", initLocutor, { once: true });
+  document.addEventListener("DOMContentLoaded", startLocutorGuard, { once: true });
 } else {
-  initLocutor();
+  startLocutorGuard();
 }

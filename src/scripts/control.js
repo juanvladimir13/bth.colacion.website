@@ -1,4 +1,6 @@
-import { subscribeToPath, updateData } from "@lib/firebase";
+import { requireRoles, subscribeToPath, updateData } from "@lib/firebase";
+
+let initialized = false;
 
 const updateEstudiante = (userId, value) => {
   const databaseName = document.title;
@@ -50,6 +52,9 @@ const onListener = () => {
 };
 
 const initControl = () => {
+  if (initialized) return;
+  initialized = true;
+
   const radios = document.querySelectorAll("[type='radio']");
   radios.forEach((radio) => {
     radio.addEventListener("change", (evt) => {
@@ -65,8 +70,17 @@ const initControl = () => {
   onListener();
 };
 
+const startControlGuard = () => {
+  requireRoles(["admin", "control"], {
+    redirectTo: "/admin",
+    onAuthorized: () => {
+      initControl();
+    },
+  });
+};
+
 if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", initControl, { once: true });
+  document.addEventListener("DOMContentLoaded", startControlGuard, { once: true });
 } else {
-  initControl();
+  startControlGuard();
 }

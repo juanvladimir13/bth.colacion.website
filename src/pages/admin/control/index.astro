@@ -10,4 +10,8 @@ import Especialidades from "@components/especialidad/Especialidades.astro";
     <h2 class="title">Listado para control de ingreso</h2>
     <Especialidades especialidades={ESPECIALIDADES} baseUrl="/admin/control" />
   </div>
+  <script>
+    import { requireRoles } from "@lib/firebase";
+    requireRoles(["admin", "control"], { redirectTo: "/admin" });
+  </script>
 </BaseLayout>
