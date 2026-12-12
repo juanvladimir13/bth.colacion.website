@@ -1,11 +1,14 @@
 ---
-const {programa} = Astro.props;
+interface Props {
+  programa: string[];
+}
+
+const { programa } = Astro.props;
 ---
 <section>
   <ol>
-    {programa.map((item:string, index:number) => (<li set:html={item}/>))}
+    {programa.map((item) => (<li set:html={item} />))}
   </ol>
-  
 </section>
 
 <style>

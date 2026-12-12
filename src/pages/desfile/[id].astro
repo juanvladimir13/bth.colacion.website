@@ -7,6 +7,7 @@ import type {
   IDocenteEspecialidad,
   IDocente,
   IEspecialidad,
+  IEstudiante,
 } from "@datatypes/datatypes";
 
 import BaseLayout from "@layouts/BaseLayout.astro";
@@ -30,7 +31,7 @@ interface Props {
 const getEstudiantesByDocenteId = (docenteId: number) => {
   return {
     estudiantes: ESTUDIANTES.filter(
-      (estudiante) => estudiante.curso_id === docenteId,
+      (estudiante: IEstudiante) => estudiante.curso_id === docenteId,
     ),
   };
 };
@@ -58,7 +59,7 @@ const { especialidad } = Astro.props;
         >
           <Curso docente={docente}>
             {getEstudiantesByDocenteId(docente.id).estudiantes.map(
-              (estudiante, index) => (
+              (estudiante: IEstudiante, index: number) => (
                 <EstudianteSingleItem
                   estudiante={estudiante}
                   addBackground={(index + 1) % 2 != 0}

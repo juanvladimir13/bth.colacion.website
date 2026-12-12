@@ -30,10 +30,11 @@ export interface IUnidadEducativa {
 }
 
 export interface IEstudiante {
-  id: number
+  id?: number
   nombres: string
   apellidos: string
-  ue: string,
+  especialidad?: string
+  ue: string
   curso_id?: number
 }
 
