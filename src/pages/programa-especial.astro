@@ -1,4 +1,10 @@
 ---
+import DOCENTES from "@content/docentes.yml";
+
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Programa from "@components/Programa.astro";
+import EspecialidadDocente from "@components/especialidad/EspecialidadDocente.astro";
+
 export const PROGRAMA_ESPECIAL: string[] = [
   'Ingreso del Director Distrital de San Julián y Directores',
   'Ingreso de maestros del Módulo Tecnológico Productivo BTH San Julián',
@@ -15,29 +21,65 @@ export const PROGRAMA_ESPECIAL: string[] = [
   'Brindis de Honor a cargo de la MSc. Viviana Mamani Laura',
   'Canción de despedida y desconcentración'
 ];
-
-import BaseLayout from "@layouts/BaseLayout.astro";
-import Programa from "@components/Programa.astro";
 ---
 
 <BaseLayout title="Programa especial">
   <div class="container">
-    <h2 class="title">Programa Especial</h2>
-    <h3 class="subtitle">Acto de entrega de títulos </h3>
+    <h2 class="title programa-title">Programa Especial</h2>
+    <h3 class="programa-subtitle">Acto de entrega de títulos</h3>
     <Programa programa={PROGRAMA_ESPECIAL} />
+
+    <div id="plantel" class="plantel-section">
+      <h2 class="title">Plantel Administrativo</h2>
+      <section class="plantel-admin">
+        <h3 class="subtitle">DIRECTOR</h3>
+        <p>MSc. Elías Rodríguez Delgado</p>
+        <h3 class="subtitle">SECRETARIA</h3>
+        <p>Sra. Yessica García García</p>
+        <h3 class="subtitle">PORTERA</h3>
+        <p>Sra. Mónica María Verbo Rodríguez</p>
+        <h3 class="subtitle">SERENO</h3>
+        <p>Sr. Marcelino Mico Alvarez</p>
+      </section>
+
+      <h2 class="title">Plantel Docente</h2>
+      <EspecialidadDocente docentes={DOCENTES} />
+    </div>
   </div>
 </BaseLayout>
 
 <style>
-  h2 {
+  .programa-title {
     margin: 0px;
   }
-  .subtitle {
+
+  .programa-subtitle {
     text-align: center;
     color: var(--apple-950);
-    text-align: center;
     font-size: var(--text-18);
     font-weight: 300;
     margin-bottom: 15px;
+  }
+
+  .plantel-section {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--silver-200);
+  }
+
+  .plantel-admin {
+    margin-bottom: 10px;
+    color: var(--apple-950);
+    font-weight: 300;
+  }
+
+  .plantel-admin > p {
+    font-size: var(--text-18);
+    padding-left: 15px;
+    margin-bottom: 0px;
+  }
+
+  .plantel-admin > h3 {
+    margin-bottom: 0px;
   }
 </style>

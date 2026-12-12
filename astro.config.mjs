@@ -65,7 +65,7 @@ export default defineConfig({
           {
             name: 'Plantel Docente',
             short_name: 'Plantel',
-            url: '/plantel',
+            url: '/programa-especial#plantel',
           },
         ],
       },
