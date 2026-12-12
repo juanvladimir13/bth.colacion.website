@@ -114,38 +114,52 @@ export async function registerUserWithRole(
   return { uid, ...profile };
 }
 
+export type UnauthorizedReason = 'unauthenticated' | 'forbidden';
+
 export interface RequireRolesOptions {
   redirectTo?: string;
   onAuthorized?: (user: User, rol: UserRole) => void;
-  onUnauthorized?: () => void;
+  onUnauthorized?: (reason: UnauthorizedReason) => void;
 }
 
 export function requireRoles(
-  allowedRoles: UserRole[],
+  allowedRoles: readonly UserRole[],
   options: RequireRolesOptions = {},
 ): Unsubscribe {
   const { redirectTo = '/admin', onAuthorized, onUnauthorized } = options;
   let authorizedUid: string | null = null;
 
-  const handleUnauthorized = () => {
+  const handleUnauthorized = (reason: UnauthorizedReason) => {
     authorizedUid = null;
     if (onUnauthorized) {
-      onUnauthorized();
-    } else if (typeof window !== 'undefined') {
-      window.location.replace(redirectTo);
+      onUnauthorized(reason);
+      return;
+    }
+
+    if (typeof window !== 'undefined') {
+      if (reason === 'unauthenticated') {
+        const currentTarget = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+        const separator = redirectTo.includes('?') ? '&' : '?';
+        window.location.replace(
+          `${redirectTo}${separator}next=${encodeURIComponent(currentTarget)}`,
+        );
+      } else {
+        const separator = redirectTo.includes('?') ? '&' : '?';
+        window.location.replace(`${redirectTo}${separator}denied=1`);
+      }
     }
   };
 
   return onAuthChange(async (user) => {
     if (!user) {
-      handleUnauthorized();
+      handleUnauthorized('unauthenticated');
       return;
     }
 
     try {
       const rol = await getUserRole(user.uid);
       if (!rol || !allowedRoles.includes(rol)) {
-        handleUnauthorized();
+        handleUnauthorized('forbidden');
         return;
       }
 
@@ -155,7 +169,7 @@ export function requireRoles(
       }
     } catch (error) {
       console.error('[Auth] Error al verificar rol de usuario:', error);
-      handleUnauthorized();
+      handleUnauthorized('forbidden');
     }
   });
 }

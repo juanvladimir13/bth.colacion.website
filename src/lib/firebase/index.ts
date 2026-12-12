@@ -20,7 +20,17 @@ export {
   signOutUser,
   type RegisteredUserResult,
   type RequireRolesOptions,
+  type UnauthorizedReason,
 } from './auth';
+
+export {
+  canAccessPath,
+  canAccessRoute,
+  isSafeInternalAdminPath,
+  resolveAdminRouteKey,
+  ROUTE_PERMISSIONS,
+  type AdminRouteKey,
+} from './permissions';
 
 export type { IMockAuthUser, IUserProfile, UserRole } from './types';
 
