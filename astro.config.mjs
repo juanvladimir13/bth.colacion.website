@@ -6,6 +6,7 @@ import path from 'node:path';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://actograduacion-bthsanjulian.web.app',
   integrations: [
     AstroPWAIntegration({
       registerType: 'autoUpdate',

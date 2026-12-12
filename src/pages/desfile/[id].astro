@@ -44,7 +44,10 @@ const teachers = DOCENTE_ESPECIALIDAD.find(
 const { especialidad } = Astro.props;
 ---
 
-<BaseLayout title={especialidad.nombre.toLowerCase()}>
+<BaseLayout
+  title={`Desfile - ${especialidad.nombre} | BTH San Julián`}
+  description={`Orden de ingreso y nómina de egresados de ${especialidad.nombre} (${especialidad.cantidadTitulados} titulados) - Módulo Tecnológico Productivo BTH San Julián.`}
+>
   <div class="container desfile-container">
     <h2 class="title">{especialidad.nombre}</h2>
     <p class="subtitle">Orden de ingreso</p>

@@ -2,10 +2,35 @@
 import Header from "@components/Header.astro";
 import { pwaInfo } from "virtual:pwa-info";
 import "../styles/global.css";
-const { title = "BTH San Julián" } = Astro.props;
-const SITE_URL = "https://actograduacion-bthsanjulian.web.app";
-const DESCRIPTION = "Acto de entrega de títulos | BTH San Julián";
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  imageAlt?: string;
+  type?: "website" | "article";
+  noindex?: boolean;
+}
+
+const SITE_URL = Astro.site?.origin ?? "https://actograduacion-bthsanjulian.web.app";
+const DEFAULT_TITLE = "Acto de Colación | BTH San Julián";
+const DEFAULT_DESCRIPTION =
+  "Acto de colación y entrega de títulos a nivel Técnico Medio - Módulo Tecnológico Productivo BTH San Julián.";
+const DEFAULT_IMAGE = "/og-image.png";
+const DEFAULT_IMAGE_ALT =
+  "Módulo Tecnológico Productivo BTH San Julián - Acto de Colación y Entrega de Títulos";
+
+const {
+  title = DEFAULT_TITLE,
+  description = DEFAULT_DESCRIPTION,
+  image = DEFAULT_IMAGE,
+  imageAlt = DEFAULT_IMAGE_ALT,
+  type = "website",
+  noindex = false,
+} = Astro.props;
+
 const canonicalUrl = new URL(Astro.url.pathname, SITE_URL).href;
+const ogImageUrl = new URL(image, SITE_URL).href;
 ---
 
 <!doctype html>
@@ -27,23 +52,32 @@ const canonicalUrl = new URL(Astro.url.pathname, SITE_URL).href;
       href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
       rel="stylesheet"
     />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
     <meta name="author" content="Juan Vladimir" />
-    <meta name="description" content={DESCRIPTION} />
+    <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:locale" content="es_BO" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={type} />
     <meta property="og:site_name" content="Módulo Tecnológico Productivo BTH San Julián" />
     <meta property="og:title" content={title} />
-    <meta property="og:description" content={DESCRIPTION} />
+    <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:secure_url" content={ogImageUrl} />
     <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:height" content="768" />
-    <meta property="og:image:width" content="611" />
-    <meta
-      property="og:image"
-      content="https://res.cloudinary.com/juanvladimir13/image/upload/v1747596461/bth/escudo-bth-2025.png"
-    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={imageAlt} />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="twitter:image:alt" content={imageAlt} />
+
     <title>{title}</title>
   </head>
   <body>
