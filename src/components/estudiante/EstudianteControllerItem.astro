@@ -9,11 +9,12 @@ const { estudiante, addBackground = false } = Astro.props;
 const { id, nombres, apellidos } = estudiante;
 
 const elementId = `estudiante-${id}`;
+const fullName = `${apellidos} ${nombres}`;
 ---
 
 <div class:list={["estudiante-container", { addBackground: addBackground }]}>
   <p class="estudiante-nombre">
-    {apellidos} {nombres}
+    {fullName}
   </p>
   <input
     type="radio"
@@ -22,6 +23,7 @@ const elementId = `estudiante-${id}`;
     value="P"
     data-id={id}
     data-puntual={id}
+    aria-label={`Puntual: ${fullName}`}
   />
   <input
     type="radio"
@@ -30,17 +32,17 @@ const elementId = `estudiante-${id}`;
     value="A"
     data-id={id}
     data-atrasado={id}
+    aria-label={`Atrasado: ${fullName}`}
   />
 </div>
 
 <style>
   .estudiante-container {
-    height: 50px;
-    padding-left: 10px;
-    padding-right: 10px;
+    min-height: 50px;
+    padding: 6px 10px;
     display: grid;
     grid-template-columns: 1fr 20px 20px;
-    column-gap: 5px;
+    column-gap: 8px;
     align-items: center;
   }
 
@@ -51,19 +53,7 @@ const elementId = `estudiante-${id}`;
   .estudiante-nombre {
     color: var(--apple-950);
     font-size: var(--text-20);
-    line-height: var(--text-20);
-  }
-
-  .estudiante-ue {
-    color: var(--silver-500);
-    font-size: var(--text-18);
-  }
-
-  .estudiante-estado {
-    width: 20px;
-    height: 20px;
-    background-blend-mode: normal;
-    border-radius: 10px;
+    line-height: 1.15;
   }
 
   .checkbox {

@@ -12,27 +12,31 @@ const { id, nombres, apellidos, ue } = estudiante;
 const classEstado = online
   ? "estudiante-estado online"
   : "estudiante-estado offline";
+const fullName = `${apellidos} ${nombres}`;
 ---
 
 <div class:list={["estudiante-container", { addBackground: addBackground }]}>
   <div class="estudiante">
-    <p class="estudiante-nombre" id=`estudiante-nombre-${id}`>
-      {apellidos} {nombres}
+    <p class="estudiante-nombre" id={`estudiante-nombre-${id}`}>
+      {fullName}
     </p>
     <p class="estudiante-ue">{ue}</p>
   </div>
   <span class={classEstado} data-registered={id}></span>
-  <input type="checkbox" id=`data-checkbox-${id}` />
+  <input
+    type="checkbox"
+    id={`data-checkbox-${id}`}
+    aria-label={`Título entregado: ${fullName}`}
+  />
 </div>
 
 <style>
   .estudiante-container {
-    height: 70px;
-    padding-left: 10px;
-    padding-right: 10px;
+    min-height: 70px;
+    padding: 6px 10px;
     display: grid;
     grid-template-columns: 1fr 20px 20px;
-    column-gap: 5px;
+    column-gap: 8px;
     align-items: center;
     background-color: var(--silver-50);
   }
@@ -44,13 +48,14 @@ const classEstado = online
   .estudiante-nombre {
     color: var(--apple-950);
     font-size: var(--text-20);
-    line-height: var(--text-20);
+    line-height: 1.15;
     margin-bottom: 3px;
   }
 
   .estudiante-ue {
     color: var(--silver-500);
     font-size: var(--text-18);
+    line-height: 1.15;
   }
 
   .estudiante-estado {

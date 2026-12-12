@@ -18,9 +18,8 @@ const { nombres, apellidos, ue } = estudiante;
 
 <style>
   .estudiante-container {
-    height: 50px;
-    padding-left: 10px;
-    padding-right: 10px;
+    min-height: 50px;
+    padding: 6px 10px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -34,19 +33,13 @@ const { nombres, apellidos, ue } = estudiante;
   .estudiante-nombre {
     color: var(--apple-950);
     font-size: var(--text-18);
-    line-height: var(--text-18);
+    line-height: 1.2;
     margin-bottom: 3px;
   }
 
   .estudiante-ue {
     color: var(--silver-500);
     font-size: var(--text-base);
-  }
-
-  .estudiante-estado {
-    width: 20px;
-    height: 20px;
-    background-blend-mode: normal;
-    border-radius: 10px;
+    line-height: 1.2;
   }
 </style>
