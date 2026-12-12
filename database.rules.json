@@ -12,7 +12,7 @@
       ".read": true,
       "$estudianteId": {
         "assistance": {
-          ".write": "auth != null && (root.child('users').child(auth.uid).child('rol').val() === 'admin' || root.child('users').child(auth.uid).child('rol').val() === 'control')",
+          ".write": "auth != null && (root.child('users').child(auth.uid).child('rol').val() === 'admin' || root.child('users').child(auth.uid).child('rol').val() === 'control' || root.child('users').child(auth.uid).child('rol').val() === 'locutor')",
           ".validate": "newData.isString() && (newData.val() === '' || newData.val() === 'P' || newData.val() === 'A')"
         },
         "registered": {
