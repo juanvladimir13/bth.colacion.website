@@ -1,46 +1,21 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.1/firebase-app.js";
-import {
-  getDatabase,
-  ref,
-  update,
-  onValue,
-} from "https://www.gstatic.com/firebasejs/10.12.1/firebase-database.js";
-
-const firebaseConfig = {
-  apiKey: "AIzaSyDMqMR1VQjtzZQqqTUvPak0or8goZhQphk",
-  authDomain: "bth-san-julian-e1397.firebaseapp.com",
-  databaseURL: "https://bth-san-julian-e1397-default-rtdb.firebaseio.com",
-  projectId: "bth-san-julian-e1397",
-  storageBucket: "bth-san-julian-e1397.appspot.com",
-  messagingSenderId: "236594009526",
-  appId: "1:236594009526:web:471ae96b4d8164cef55d17",
-  measurementId: "G-JX1ZPQE3NX",
-};
-
-const app = initializeApp(firebaseConfig);
-const database = getDatabase(app);
+import { subscribeToPath, updateData } from "@lib/firebase";
 
 const updateEstudiante = (userId, value) => {
   const databaseName = document.title;
-  const userRef = ref(database, `${databaseName}/${userId}`);
-
-  update(userRef, { assistance: value })
-    .then(() => { })
-    .catch((error) => { });
-};
-
-const onListener = () => {
-  const databaseName = document.title;
-  const dataRef = ref(database, `${databaseName}`);
-  onValue(dataRef, (snapshot) => {
-    const data = snapshot.val();
-    updateAssistance(data);
-  });
+  updateData(`${databaseName}/${userId}`, { assistance: value }).catch(
+    (error) => {
+      console.error("[Control] Error al actualizar asistencia:", error);
+    },
+  );
 };
 
 const updateAssistance = (data) => {
+  if (!data) return;
+
   for (const key in data) {
     const estudiante = data[key];
+    if (!estudiante) continue;
+
     const assistancePuntual = document.querySelector(
       `[data-puntual="${key}"]`,
     );
@@ -49,33 +24,49 @@ const updateAssistance = (data) => {
     );
 
     if (assistanceAtrasado && assistancePuntual) {
-      if (estudiante.assistance == "") {
-        assistancePuntual.removeAttribute("checked");
-        assistanceAtrasado.removeAttribute("checked");
-      }
-
-      if (estudiante.assistance == "P" && !assistancePuntual.checked) {
+      if (estudiante.assistance === "") {
+        assistancePuntual.checked = false;
+        assistanceAtrasado.checked = false;
+      } else if (estudiante.assistance === "P" && !assistancePuntual.checked) {
         assistancePuntual.checked = true;
-      }
-
-      if (estudiante.assistance == "A" && !assistanceAtrasado.checked) {
+      } else if (estudiante.assistance === "A" && !assistanceAtrasado.checked) {
         assistanceAtrasado.checked = true;
       }
     }
   }
 };
 
-addEventListener("load", () => {
-  const estudiantesHTML = document.querySelectorAll("[type='radio']");
-  const estudiantes = Array.from(estudiantesHTML);
+const onListener = () => {
+  const databaseName = document.title;
+  subscribeToPath(
+    databaseName,
+    (data) => {
+      updateAssistance(data);
+    },
+    (error) => {
+      console.error("[Control] Error al escuchar Realtime Database:", error);
+    },
+  );
+};
 
-  estudiantes.forEach((estudiante) => {
-    estudiante.addEventListener("change", (evt) => {
-      const id = evt.target.getAttribute("data-id");
-      const value = evt.target.value;
-      updateEstudiante(id, value);
+const initControl = () => {
+  const radios = document.querySelectorAll("[type='radio']");
+  radios.forEach((radio) => {
+    radio.addEventListener("change", (evt) => {
+      const target = evt.target;
+      const id = target.getAttribute("data-id");
+      const value = target.value;
+      if (id) {
+        updateEstudiante(id, value);
+      }
     });
   });
 
   onListener();
-});
+};
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initControl, { once: true });
+} else {
+  initControl();
+}

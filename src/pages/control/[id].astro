@@ -71,6 +71,9 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
     }
   </div>
   <ParaleloTabs docentes={teachers!.docentes} />
+  <script>
+    import "@scripts/control.js";
+  </script>
 </BaseLayout>
 
 <style>
@@ -90,7 +93,3 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
     margin-bottom: 15px;
   }
 </style>
-
-<script type="module">
-  import "@scripts/control.js";
-</script>

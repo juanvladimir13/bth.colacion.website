@@ -1,47 +1,20 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.1/firebase-app.js";
-import {
-  getDatabase,
-  ref,
-  onValue,
-  update,
-} from "https://www.gstatic.com/firebasejs/10.12.1/firebase-database.js";
-
-const firebaseConfig = {
-  apiKey: "AIzaSyDMqMR1VQjtzZQqqTUvPak0or8goZhQphk",
-  authDomain: "bth-san-julian-e1397.firebaseapp.com",
-  databaseURL: "https://bth-san-julian-e1397-default-rtdb.firebaseio.com",
-  projectId: "bth-san-julian-e1397",
-  storageBucket: "bth-san-julian-e1397.appspot.com",
-  messagingSenderId: "236594009526",
-  appId: "1:236594009526:web:471ae96b4d8164cef55d17",
-  measurementId: "G-JX1ZPQE3NX",
-};
-
-const app = initializeApp(firebaseConfig);
-const database = getDatabase(app);
-
-const onListener = () => {
-  const databaseName = document.title;
-  const dataRef = ref(database, `${databaseName}`);
-  onValue(dataRef, (snapshot) => {
-    const data = snapshot.val();
-    updateAssistance(data);
-  });
-};
+import { subscribeToPath, updateData } from "@lib/firebase";
 
 const updateAssistance = (data) => {
+  if (!data) return;
+
   for (const key in data) {
     const estudiante = data[key];
+    if (!estudiante) continue;
 
     const checkedElement = document.getElementById(`data-checkbox-${key}`);
-    if (checkedElement && checkedElement.checked !== estudiante.registered) {
-      checkedElement.checked = estudiante.registered;
+    if (checkedElement && checkedElement.checked !== Boolean(estudiante.registered)) {
+      checkedElement.checked = Boolean(estudiante.registered);
     }
 
-    if (estudiante.registered) {
-      const nombre = document.getElementById(`estudiante-nombre-${key}`);
-      if (!nombre.classList.contains("estudiante-through"))
-        nombre.classList.add("estudiante-through");
+    const nombre = document.getElementById(`estudiante-nombre-${key}`);
+    if (nombre) {
+      nombre.classList.toggle("estudiante-through", Boolean(estudiante.registered));
     }
 
     const onlineElement = document.querySelector(
@@ -50,16 +23,13 @@ const updateAssistance = (data) => {
 
     if (onlineElement) {
       let className = "offline";
-      if (estudiante.assistance == "P") {
+      if (estudiante.assistance === "P") {
         className = "online";
-      }
-
-      if (estudiante.assistance == "A") {
+      } else if (estudiante.assistance === "A") {
         className = "late";
       }
 
-      const online = onlineElement.classList.item(1);
-      if (online != className) {
+      if (!onlineElement.classList.contains(className)) {
         onlineElement.classList.remove("online", "offline", "late");
         onlineElement.classList.add(className);
       }
@@ -67,46 +37,60 @@ const updateAssistance = (data) => {
   }
 };
 
+const onListener = () => {
+  const databaseName = document.title;
+  subscribeToPath(
+    databaseName,
+    (data) => {
+      updateAssistance(data);
+    },
+    (error) => {
+      console.error("[Locutor] Error al escuchar Realtime Database:", error);
+    },
+  );
+};
+
 const updateRegistered = (userId, value) => {
   const databaseName = document.title;
-  const userRef = ref(database, `${databaseName}/${userId}`);
-  const $assitance = document.querySelector(`[data-registered="${userId}"]`);
+  const assistanceEl = document.querySelector(`[data-registered="${userId}"]`);
 
-  if ($assitance.classList.contains("online")) {
-    update(userRef, { registered: value })
-      .then(() => { })
-      .catch((error) => {
-        return false;
-      });
+  if (assistanceEl && assistanceEl.classList.contains("online")) {
+    updateData(`${databaseName}/${userId}`, { registered: value }).catch(
+      (error) => {
+        console.error("[Locutor] Error al actualizar registro:", error);
+      },
+    );
 
     const nombre = document.getElementById(`estudiante-nombre-${userId}`);
-    if (value) {
-      if (!nombre.classList.contains("estudiante-through")) {
-        nombre.classList.add("estudiante-through");
-      }
-      return true;
-    } else {
-      if (nombre.classList.contains("estudiante-through")) {
-        nombre.classList.remove("estudiante-through");
-      }
-      return false;
+    if (nombre) {
+      nombre.classList.toggle("estudiante-through", Boolean(value));
     }
+    return Boolean(value);
   }
+
   return false;
 };
 
-addEventListener("load", () => {
-  const estudiantesHTML = document.querySelectorAll("[type='checkbox']");
-  const estudiantes = Array.from(estudiantesHTML);
+const initLocutor = () => {
+  const checkboxes = document.querySelectorAll("[type='checkbox']");
+  checkboxes.forEach((checkbox) => {
+    checkbox.addEventListener("change", (evt) => {
+      const target = evt.target;
+      const idKey = target.getAttribute("id");
+      const match = idKey ? idKey.match(/\d+/) : null;
+      if (!match) return;
 
-  estudiantes.forEach((estudiante) => {
-    estudiante.addEventListener("change", (evt) => {
-      const idKey = evt.target.getAttribute("id");
-      const id = idKey.match(/\d+/)[0];
-      const value = evt.target.checked;
-      evt.target.checked = updateRegistered(id, value);
+      const id = match[0];
+      const value = target.checked;
+      target.checked = updateRegistered(id, value);
     });
   });
 
   onListener();
-});
+};
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initLocutor, { once: true });
+} else {
+  initLocutor();
+}
