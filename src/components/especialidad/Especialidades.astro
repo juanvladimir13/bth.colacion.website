@@ -1,6 +1,11 @@
 ---
+import DOCENTE_ESPECIALIDAD from "@content/docente-especialidad.yml";
 import Especialidad from "./Especialidad.astro";
-import type { IEspecialidad } from "@datatypes/datatypes";
+import type {
+  IDocente,
+  IDocenteEspecialidad,
+  IEspecialidad,
+} from "@datatypes/datatypes";
 
 interface Props {
   especialidades: IEspecialidad[];
@@ -8,6 +13,13 @@ interface Props {
 }
 
 const { especialidades, baseUrl } = Astro.props;
+
+const docentesPorEspecialidad = new Map<number, IDocente[]>(
+  (DOCENTE_ESPECIALIDAD as IDocenteEspecialidad[]).map((item) => [
+    item.id,
+    item.docentes,
+  ]),
+);
 ---
 
 {
@@ -17,6 +29,7 @@ const { especialidades, baseUrl } = Astro.props;
       index={index + 1}
       baseUrl={baseUrl}
       addBackground={(index + 1) % 2 == 0}
+      docentes={docentesPorEspecialidad.get(especialidad.id) ?? []}
     />
   ))
 }

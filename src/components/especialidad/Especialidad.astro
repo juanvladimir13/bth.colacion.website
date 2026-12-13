@@ -1,61 +1,173 @@
 ---
-import type { IEspecialidad } from "@datatypes/datatypes";
+import type { IDocente, IEspecialidad } from "@datatypes/datatypes";
 
 interface Props {
   especialidad: IEspecialidad;
   index: number;
   baseUrl: string;
   addBackground: boolean;
+  docentes?: IDocente[];
 }
-const { especialidad, index, baseUrl, addBackground = false } = Astro.props;
+
+const {
+  especialidad,
+  index,
+  baseUrl,
+  addBackground = false,
+  docentes = [],
+} = Astro.props;
 const { id, nombre, cantidadTitulados } = especialidad;
 ---
 
-<a
-  href={`${baseUrl}/${id}`}
-  class:list={["carrera-item", { carreraBackground: addBackground }]}
->
-  <p><span>{index}</span> {nombre}</p>
-  <p>
-    <span>{cantidadTitulados}</span>
-    <img src="/img/birrete.svg" alt="" height="22" />
-  </p>
-</a>
+<article class:list={["carrera-item", { carreraBackground: addBackground }]}>
+  <a href={`${baseUrl}/${id}`} class="carrera-link">
+    <p class="carrera-nombre">
+      <span class="carrera-index">{index}</span> {nombre}
+    </p>
+    <p class="carrera-titulados">
+      <span>{cantidadTitulados}</span>
+      <img src="/img/birrete.svg" alt="" height="22" />
+    </p>
+  </a>
+  {
+    docentes.length > 0 && (
+      <div class="paralelos-row">
+        <span class="paralelos-label">Paralelos:</span>
+        <nav class="paralelos-list" aria-label={`Paralelos de ${nombre}`}>
+          {docentes.map((docente: IDocente) => (
+            <a
+              href={`${baseUrl}/${id}#paralelo-${docente.paralelo.toLowerCase()}`}
+              class="paralelo-chip"
+              aria-label={`${nombre}, paralelo ${docente.paralelo}`}
+              title={`Paralelo ${docente.paralelo} - ${docente.nombre}`}
+            >
+              {docente.paralelo}
+            </a>
+          ))}
+        </nav>
+      </div>
+    )
+  }
+</article>
 
 <style>
   .carrera-item {
-    height: 50px;
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0px 10px;
-    color: var(--apple-950);
     border-radius: 8px;
     border: 1px solid var(--silver-200);
     margin-bottom: 10px;
     background-color: var(--silver-50);
+    overflow: hidden;
   }
 
   .carreraBackground {
     background-color: var(--apple-50);
   }
 
-  .carrera-item > p {
+  .carrera-link {
+    min-height: 50px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 10px;
+    color: var(--apple-950);
+    transition: background-color 0.15s ease;
+  }
+
+  .carrera-link:hover {
+    background-color: var(--silver-100);
+  }
+
+  .carreraBackground .carrera-link:hover {
+    background-color: var(--apple-100);
+  }
+
+  .carrera-link:focus-visible {
+    outline: 2px solid var(--apple-600);
+    outline-offset: -2px;
+  }
+
+  .carrera-nombre,
+  .carrera-titulados {
     font-size: var(--text-base);
     display: flex;
     align-items: center;
     gap: 3px;
   }
 
-  .carrera-item > p > span {
+  .carrera-titulados {
+    flex-shrink: 0;
+  }
+
+  .carrera-index,
+  .carrera-titulados > span {
     font-size: var(--text-22);
     padding-left: 5px;
     padding-right: 5px;
     line-height: 0px;
   }
 
-  .carrera-item > span {
-    font-size: var(--text-20);
+  .paralelos-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 7px 10px;
+    border-top: 1px solid var(--silver-200);
+  }
+
+  .carreraBackground .paralelos-row {
+    border-top-color: var(--apple-200);
+  }
+
+  .paralelos-label {
+    font-size: var(--text-12);
+    color: var(--silver-800);
+    font-weight: 500;
+    flex-shrink: 0;
+  }
+
+  .paralelos-list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .paralelo-chip {
+    min-width: 32px;
+    height: 30px;
+    padding: 0 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    border: 1px solid var(--apple-300);
+    background-color: var(--white);
+    color: var(--apple-900);
+    font-size: var(--text-14);
+    font-weight: 500;
+    line-height: 1;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      background-color 0.15s ease,
+      border-color 0.15s ease,
+      color 0.15s ease;
+  }
+
+  .paralelo-chip:hover {
+    background-color: var(--apple-100);
+    border-color: var(--apple-500);
+  }
+
+  .paralelo-chip:active {
+    background-color: var(--apple-600);
+    border-color: var(--apple-600);
+    color: var(--white);
+  }
+
+  .paralelo-chip:focus-visible {
+    outline: 2px solid var(--apple-600);
+    outline-offset: 1px;
   }
 </style>
