@@ -9,6 +9,7 @@ import {
 let initialized = false;
 let dbKey = "";
 const syncedAssistance = new Map();
+const syncedRegistered = new Map();
 
 const showFeedback = (message) => {
   const el = document.getElementById("control-feedback");
@@ -34,10 +35,20 @@ const applyAssistanceToRadios = (userId, value) => {
 };
 
 const updateEstudiante = (userId, value) => {
-  if (!dbKey) return;
+  const previousValue = syncedAssistance.get(userId) ?? "";
+  if (!dbKey) {
+    applyAssistanceToRadios(userId, previousValue);
+    return;
+  }
   clearFeedback();
 
-  const previousValue = syncedAssistance.get(userId) ?? "";
+  const isRegistered = syncedRegistered.get(userId) ?? false;
+  // Evita pasar de presente (P) a atrasado (A) si el título ya figura como entregado.
+  if (previousValue === "P" && value === "A" && isRegistered) {
+    applyAssistanceToRadios(userId, previousValue);
+    return;
+  }
+
   updateData(`${dbKey}/${userId}`, { assistance: value })
     .then(() => {
       syncedAssistance.set(userId, value);
@@ -58,7 +69,9 @@ const updateAssistance = (data) => {
     if (!key) return;
     const estudiante = snapshot[key];
     const assistance = typeof estudiante?.assistance === "string" ? estudiante.assistance : "";
+    const isRegistered = Boolean(estudiante?.registered);
     syncedAssistance.set(key, assistance);
+    syncedRegistered.set(key, isRegistered);
     applyAssistanceToRadios(key, assistance);
   });
 };
@@ -82,7 +95,7 @@ const initControl = () => {
   if (initialized) return;
   initialized = true;
 
-  const radios = document.querySelectorAll("[type='radio']");
+  const radios = document.querySelectorAll("#control-content input[type='radio'][data-id]");
   radios.forEach((radio) => {
     radio.addEventListener("change", (evt) => {
       const target = evt.target;
