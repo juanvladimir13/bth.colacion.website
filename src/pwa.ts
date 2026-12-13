@@ -1,11 +1,13 @@
 import { registerSW } from 'virtual:pwa-register';
 
 const CACHE_MAX_AGE_MS = 6 * 60 * 60 * 1000; // 6 horas
-const CHECK_INTERVAL_MS = 30 * 60 * 1000; // 30 minutos
+const CHECK_INTERVAL_MS = 15 * 60 * 1000; // 15 minutos
 const NETWORK_TIMEOUT_MS = 5000;
 const LAST_CACHE_UPDATE_KEY = 'pwa:last-cache-update';
 
 let isPurging = false;
+let isCheckingUpdate = false;
+let swRegistration: ServiceWorkerRegistration | undefined;
 
 function readLastCacheUpdate(): number | null {
   try {
@@ -113,11 +115,29 @@ async function purgeExpiredCacheIfNeeded(): Promise<boolean> {
   }
 }
 
-async function checkAndReloadIfPurged(): Promise<void> {
+async function checkForSwUpdate(): Promise<void> {
+  if (isPurging || isCheckingUpdate) return;
+  if (!navigator.onLine || !swRegistration) return;
+  if (swRegistration.installing || swRegistration.waiting) return;
+
+  isCheckingUpdate = true;
+  try {
+    await swRegistration.update();
+  } catch {
+    // Ignorar errores transitorios de red durante la verificación
+  } finally {
+    isCheckingUpdate = false;
+  }
+}
+
+async function checkCacheAndUpdates(): Promise<void> {
   const purged = await purgeExpiredCacheIfNeeded();
   if (purged) {
     window.location.reload();
+    return;
   }
+
+  await checkForSwUpdate();
 }
 
 async function initPwa(): Promise<void> {
@@ -129,6 +149,10 @@ async function initPwa(): Promise<void> {
 
   registerSW({
     immediate: true,
+    updateViaCache: 'none',
+    onRegisteredSW(_swScriptUrl, registration) {
+      swRegistration = registration;
+    },
     onOfflineReady() {
       writeLastCacheUpdate();
       console.info('[PWA] Aplicación lista para funcionar sin conexión.');
@@ -144,16 +168,18 @@ async function initPwa(): Promise<void> {
 
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') {
-      void checkAndReloadIfPurged();
+      void checkCacheAndUpdates();
     }
   });
 
   window.addEventListener('online', () => {
-    void checkAndReloadIfPurged();
+    void checkCacheAndUpdates();
   });
 
   window.setInterval(() => {
-    void checkAndReloadIfPurged();
+    if (document.visibilityState === 'visible') {
+      void checkCacheAndUpdates();
+    }
   }, CHECK_INTERVAL_MS);
 }
 
