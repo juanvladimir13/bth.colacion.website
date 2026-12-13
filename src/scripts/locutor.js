@@ -79,17 +79,15 @@ const onListener = () => {
 };
 
 const updateRegistered = (userId, value) => {
-  if (!dbKey) return false;
+  const previousValue = syncedRegistered.get(userId) ?? false;
+  if (!dbKey) return previousValue;
   clearFeedback();
 
   const assistanceEl = document.querySelector(`[data-registered="${userId}"]`);
-  const isPresent =
-    assistanceEl &&
-    (assistanceEl.classList.contains("online") || assistanceEl.classList.contains("late"));
+  const isOnline = Boolean(assistanceEl?.classList.contains("online"));
 
-  // Permite desmarcar siempre para no dejar registros bloqueados; marcar exige presencia (P o A).
-  if (!value || isPresent) {
-    const previousValue = syncedRegistered.get(userId) ?? false;
+  // Permite desmarcar siempre para no dejar registros bloqueados; marcar exige estado online (P).
+  if (!value || isOnline) {
     applyRegisteredState(userId, value);
 
     updateData(`${dbKey}/${userId}`, { registered: Boolean(value) })
@@ -112,7 +110,9 @@ const initLocutor = () => {
   if (initialized) return;
   initialized = true;
 
-  const checkboxes = document.querySelectorAll("[type='checkbox']");
+  const checkboxes = document.querySelectorAll(
+    "#locutor-content input[type='checkbox'][id^='data-checkbox-']",
+  );
   checkboxes.forEach((checkbox) => {
     checkbox.addEventListener("change", (evt) => {
       const target = evt.target;
