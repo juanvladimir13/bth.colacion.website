@@ -54,8 +54,8 @@ Alias configurados en `tsconfig.json`:
 
 ### Rutas principales (`src/pages/`)
 
-- `/` (`index.astro`): portada institucional, listado de especialidades (`carreras.yml`) y unidades educativas (`ues.yml`).
-- `/programa` (`programa.astro`): orden del acto (constante `PROGRAMA_ESPECIAL` en la propia página), seguido del plantel administrativo y el plantel docente por especialidad (`docentes.yml`, ancla `#plantel`).
+- `/` (`index.astro`): portada institucional y orden del acto (*Programa Especial*, constante `PROGRAMA_ESPECIAL` en la propia página).
+- `/plantel` (`plantel.astro`): plantel administrativo y plantel docente por especialidad (`docentes.yml`, contenedor `#plantel`).
 - `/desfile` (`desfile/index.astro`): listado de especialidades con enlace al orden de ingreso (`/desfile/[id]`).
 - `/desfile/[id]` (`desfile/[id].astro`): rutas estáticas generadas con `getStaticPaths()` a partir de `carreras.yml`; muestra docentes/paralelos (`docente-especialidad.yml`) y sus estudiantes (`estudiantes.yml`), con barra inferior fija de pestañas por paralelo (`ParaleloTabs.astro`) sincronizada por hash (`#paralelo-<clave>`).
 - `/admin` (`admin/index.astro`): inicio de sesión con correo/contraseña (`admin.ts`), marcado con `noindex={true}`; si ya existe sesión con rol válido redirige a `?next=` o `/admin/control`.
@@ -81,7 +81,7 @@ Configurada en `astro.config.mjs` mediante `AstroPWAIntegration` (`@vite-pwa/ast
 - Usar siempre el *named export* `AstroPWAIntegration` y la opción `generateSW` (no `workbox`, que está deprecada en v2).
 - `registerType: 'autoUpdate'` e `injectRegister: false`: el registro del Service Worker se realiza explícitamente en `src/pwa.ts` (`virtual:pwa-register`), importado desde `src/layouts/BaseLayout.astro`.
 - El enlace `<link rel="manifest">` se inyecta en `BaseLayout.astro` vía `pwaInfo` (`virtual:pwa-info`). Los tipos de ambos módulos virtuales están declarados en `src/types/pwa.d.ts` (`@unplugin-pwa/core/info` y `@unplugin-pwa/core/vanillajs`).
-- `generateSW` precachea páginas HTML/CSS/JS y `includeAssets` (activos usados del sitio), aplica `experimental.directoryAndTrailingSlashHandler: true`, excluye `/__/*` con `navigateFallbackDenylist: [/^\/__\//]` para no interferir con Firebase Hosting/Auth, y cachea Google Fonts mediante `runtimeCaching`.
+- `generateSW` precachea páginas HTML/CSS/JS (excluyendo `404.html` con `globIgnores`) e `includeAssets` (activos usados del sitio) en paralelo (`parallel.enabled: true`), aplica `experimental.directoryAndTrailingSlashHandler: true`, ignora parámetros de consulta al resolver el precache (`ignoreURLParametersMatching: [/.*/]`), desactiva el fallback de SPA (`navigateFallback: null`) para no secuestrar rutas 404 ni `/__/*`, y cachea Google Fonts mediante `runtimeCaching`.
 - `devOptions.enabled` está en `false`: para probar la PWA en local, compilar con `bun run build` y servir con `bun run preview`.
 
 ## Firebase (Hosting, Realtime Database y Authentication)

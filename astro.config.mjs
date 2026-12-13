@@ -56,7 +56,7 @@ export default defineConfig({
           {
             name: 'Programa Especial',
             short_name: 'Programa',
-            url: '/programa',
+            url: '/',
           },
           {
             name: 'Orden de Desfile',
@@ -66,15 +66,20 @@ export default defineConfig({
           {
             name: 'Plantel Docente',
             short_name: 'Plantel',
-            url: '/programa#plantel',
+            url: '/plantel',
           },
         ],
       },
       generateSW: {
         globPatterns: ['**/*.{js,css,html}'],
-        navigateFallback: '/',
-        navigateFallbackDenylist: [/^\/__\//],
+        globIgnores: ['**/node_modules/**/*', '**/404.html'],
+        navigateFallback: null,
+        ignoreURLParametersMatching: [/.*/],
         cleanupOutdatedCaches: true,
+        parallel: {
+          enabled: true,
+          concurrency: 6,
+        },
         runtimeCaching: [
           {
             urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
@@ -84,6 +89,9 @@ export default defineConfig({
               expiration: {
                 maxEntries: 10,
                 maxAgeSeconds: 60 * 60 * 24 * 365,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
               },
             },
           },
