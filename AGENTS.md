@@ -58,7 +58,7 @@ Alias configurados en `tsconfig.json`:
 - `/programa` (`programa.astro`): orden del acto (constante `PROGRAMA_ESPECIAL` en la propia página), seguido del plantel administrativo y el plantel docente por especialidad (`docentes.yml`, ancla `#plantel`).
 - `/desfile` (`desfile/index.astro`): listado de especialidades con enlace al orden de ingreso (`/desfile/[id]`).
 - `/desfile/[id]` (`desfile/[id].astro`): rutas estáticas generadas con `getStaticPaths()` a partir de `carreras.yml`; muestra docentes/paralelos (`docente-especialidad.yml`) y sus estudiantes (`estudiantes.yml`), con barra inferior fija de pestañas por paralelo (`ParaleloTabs.astro`) sincronizada por hash (`#paralelo-<clave>`).
-- `/admin` (`admin/index.astro`): inicio de sesión con correo/contraseña (`admin.ts`), marcado con `noindex={true}`; si ya existe sesión con rol válido redirige a `?next=` o `/`.
+- `/admin` (`admin/index.astro`): inicio de sesión con correo/contraseña (`admin.ts`), marcado con `noindex={true}`; si ya existe sesión con rol válido redirige a `?next=` o `/admin/control`.
 - `/admin/control` y `/admin/control/[id]`: control de puntualidad (`P`/`A`) en Realtime Database usando `data-db-key`, protegido con `requireRoles(ROUTE_PERMISSIONS.control)` (`admin`, `control`, `locutor`).
 - `/admin/locutor` y `/admin/locutor/[id]`: lectura en tiempo real del estado de ingreso y marcado de entrega de título (`registered`), protegido con `requireRoles(ROUTE_PERMISSIONS.locutor)` (`admin`, `locutor`).
 - `/404` (`404.astro`): página de error 404 en español (`noindex={true}`).

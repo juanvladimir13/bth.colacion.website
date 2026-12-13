@@ -8,6 +8,8 @@ import {
   type UserRole,
 } from "@lib/firebase";
 
+const DEFAULT_ADMIN_REDIRECT = "/admin/control";
+
 function showFeedback(element: HTMLElement | null, message: string): void {
   if (!element) return;
   element.textContent = message;
@@ -89,6 +91,8 @@ function initAdmin(): void {
       }
 
       if (loginSection) loginSection.hidden = true;
+      if (noRoleSection) noRoleSection.hidden = true;
+      if (loadingEl) loadingEl.hidden = false;
 
       let rol: UserRole | null = null;
       try {
@@ -108,6 +112,11 @@ function initAdmin(): void {
 
       if (nextTarget && canAccessPath(rol, nextTarget)) {
         window.location.replace(nextTarget);
+        return;
+      }
+
+      if (canAccessPath(rol, DEFAULT_ADMIN_REDIRECT)) {
+        window.location.replace(DEFAULT_ADMIN_REDIRECT);
         return;
       }
 
