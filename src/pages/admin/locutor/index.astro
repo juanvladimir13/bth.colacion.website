@@ -10,7 +10,7 @@ import Especialidad from "@components/especialidad/Especialidades.astro";
     <p>Verificando permisos...</p>
   </div>
 
-  <div id="locutor-index-content" class="container" hidden>
+  <div id="locutor-index-content" class="container cards-page" hidden>
     <h2 class="title">Listado para Locutor</h2>
     <Especialidad especialidades={ESPECIALIDADES} baseUrl="/admin/locutor" />
   </div>
@@ -32,6 +32,20 @@ import Especialidad from "@components/especialidad/Especialidades.astro";
 </BaseLayout>
 
 <style>
+  .cards-page {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto calc(36px + env(safe-area-inset-bottom));
+    padding: 0 12px;
+  }
+
+  @media screen and (min-width: 400px) {
+    .cards-page {
+      padding: 0 16px;
+    }
+  }
+
   .guard-loading {
     text-align: center;
     color: var(--silver-700);

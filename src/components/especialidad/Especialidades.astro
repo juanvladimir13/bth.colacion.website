@@ -39,6 +39,12 @@ const docentesPorEspecialidad = new Map<number, IDocente[]>(
   .especialidades-list {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 10px;
+  }
+
+  @media screen and (min-width: 400px) {
+    .especialidades-list {
+      gap: 12px;
+    }
   }
 </style>

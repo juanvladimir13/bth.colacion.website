@@ -16,7 +16,7 @@ const totalTitulados = especialidades.reduce(
   title="Orden de Desfile | BTH San Julián"
   description="Orden de ingreso por especialidad para el acto de entrega de títulos a nivel Técnico Medio del Módulo Tecnológico Productivo BTH San Julián."
 >
-  <div class="container">
+  <div class="container desfile-page">
     <div class="desfile-header">
       <h2 class="title">Acto de entrega de títulos</h2>
       <p class="subtitle">Orden de ingreso</p>
@@ -29,11 +29,19 @@ const totalTitulados = especialidades.reduce(
 </BaseLayout>
 
 <style>
+  .desfile-page {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto calc(36px + env(safe-area-inset-bottom));
+    padding: 0 12px;
+  }
+
   .desfile-header {
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-bottom: 16px;
+    margin-bottom: 12px;
   }
 
   h2 {
@@ -43,9 +51,9 @@ const totalTitulados = especialidades.reduce(
   .subtitle {
     text-align: center;
     color: var(--apple-950);
-    font-size: var(--text-18);
+    font-size: var(--text-base);
     font-weight: 300;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
   }
 
   .desfile-summary {
@@ -55,7 +63,22 @@ const totalTitulados = especialidades.reduce(
     background-color: var(--apple-100);
     border: 1px solid var(--apple-200);
     border-radius: 999px;
-    padding: 4px 12px;
+    padding: 3px 11px;
     line-height: 1.2;
+  }
+
+  @media screen and (min-width: 400px) {
+    .desfile-page {
+      padding: 0 16px;
+    }
+
+    .desfile-header {
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      font-size: var(--text-18);
+      margin-bottom: 8px;
+    }
   }
 </style>

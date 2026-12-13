@@ -77,13 +77,18 @@ const nombreFormateado = formatEspecialidadNombre(nombre);
 </article>
 
 <style>
+  .carrera-item,
+  .carrera-item * {
+    box-sizing: border-box;
+  }
+
   .carrera-item {
-    padding: 16px;
-    border-radius: 20px;
+    padding: 12px 14px 14px;
+    border-radius: 16px;
     border: 1px solid var(--silver-100);
     background-color: var(--white);
     box-shadow:
-      0 2px 10px rgba(6, 45, 19, 0.06),
+      0 2px 8px rgba(6, 45, 19, 0.06),
       0 1px 2px rgba(6, 45, 19, 0.03);
     transition:
       border-color 0.15s ease,
@@ -97,11 +102,12 @@ const nombreFormateado = formatEspecialidadNombre(nombre);
   .carrera-link {
     display: flex;
     align-items: center;
-    gap: 14px;
-    margin: -6px -6px 0;
-    padding: 6px;
-    border-radius: 14px;
+    gap: 11px;
+    margin: -4px -4px 0;
+    padding: 4px;
+    border-radius: 12px;
     color: var(--apple-950);
+    touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
     transition: background-color 0.15s ease;
   }
@@ -116,12 +122,12 @@ const nombreFormateado = formatEspecialidadNombre(nombre);
   }
 
   .carrera-index {
-    width: 46px;
-    height: 46px;
-    border-radius: 13px;
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
     background-color: var(--apple-900);
     color: var(--white);
-    font-size: var(--text-20);
+    font-size: var(--text-18);
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     display: inline-flex;
@@ -135,22 +141,23 @@ const nombreFormateado = formatEspecialidadNombre(nombre);
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: 2px;
   }
 
   .carrera-nombre {
-    font-size: 1.125rem;
+    font-size: 1.025rem;
     font-weight: 700;
     color: var(--apple-950);
     line-height: 1.2;
     letter-spacing: -0.01em;
+    overflow-wrap: break-word;
   }
 
   .carrera-meta {
-    font-size: 0.9375rem;
+    font-size: var(--text-14);
     font-weight: 400;
     color: var(--silver-900);
-    line-height: 1.25;
+    line-height: 1.2;
   }
 
   .carrera-count {
@@ -162,12 +169,12 @@ const nombreFormateado = formatEspecialidadNombre(nombre);
   .paralelos-section {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    margin-top: 14px;
+    gap: 7px;
+    margin-top: 10px;
   }
 
   .paralelos-label {
-    font-size: var(--text-14);
+    font-size: 0.8125rem;
     font-weight: 500;
     color: var(--silver-900);
     line-height: 1.2;
@@ -176,23 +183,24 @@ const nombreFormateado = formatEspecialidadNombre(nombre);
   .paralelos-list {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 10px;
+    gap: 8px;
   }
 
   .paralelo-chip {
     min-width: 0;
-    height: 52px;
+    height: 42px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border-radius: 14px;
+    border-radius: 11px;
     border: 1.5px solid var(--apple-200);
     border-color: color-mix(in srgb, var(--apple-700) 35%, var(--white));
     background-color: var(--apple-50);
     color: var(--apple-900);
-    font-size: var(--text-18);
+    font-size: var(--text-base);
     font-weight: 700;
     line-height: 1;
+    touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
     transition:
       background-color 0.15s ease,
@@ -216,7 +224,7 @@ const nombreFormateado = formatEspecialidadNombre(nombre);
   @media (hover: hover) {
     .carrera-item:hover {
       box-shadow:
-        0 4px 14px rgba(6, 45, 19, 0.08),
+        0 4px 12px rgba(6, 45, 19, 0.08),
         0 1px 3px rgba(6, 45, 19, 0.04);
     }
 
@@ -231,9 +239,9 @@ const nombreFormateado = formatEspecialidadNombre(nombre);
     }
   }
 
-  @media screen and (max-width: 360px) {
+  @media screen and (min-width: 400px) {
     .carrera-item {
-      padding: 14px;
+      padding: 14px 16px 16px;
       border-radius: 18px;
     }
 
@@ -242,28 +250,78 @@ const nombreFormateado = formatEspecialidadNombre(nombre);
     }
 
     .carrera-index {
-      width: 42px;
-      height: 42px;
+      width: 44px;
+      height: 44px;
       border-radius: 12px;
-      font-size: var(--text-18);
+      font-size: var(--text-20);
     }
 
     .carrera-nombre {
-      font-size: var(--text-base);
+      font-size: var(--text-18);
     }
 
     .carrera-meta {
+      font-size: 0.9375rem;
+    }
+
+    .paralelos-section {
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .paralelos-label {
       font-size: var(--text-14);
     }
 
     .paralelos-list {
-      gap: 8px;
+      gap: 10px;
     }
 
     .paralelo-chip {
       height: 46px;
-      border-radius: 12px;
+      border-radius: 13px;
+      font-size: var(--text-18);
+    }
+  }
+
+  @media screen and (max-width: 359px) {
+    .carrera-item {
+      padding: 11px 12px 12px;
+      border-radius: 15px;
+    }
+
+    .carrera-link {
+      gap: 10px;
+    }
+
+    .carrera-index {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
       font-size: var(--text-base);
+    }
+
+    .carrera-nombre {
+      font-size: 0.95rem;
+    }
+
+    .carrera-meta {
+      font-size: var(--text-12);
+    }
+
+    .paralelos-section {
+      gap: 6px;
+      margin-top: 9px;
+    }
+
+    .paralelos-list {
+      gap: 6px;
+    }
+
+    .paralelo-chip {
+      height: 40px;
+      border-radius: 10px;
+      font-size: 0.95rem;
     }
   }
 
