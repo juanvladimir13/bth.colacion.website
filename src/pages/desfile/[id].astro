@@ -14,6 +14,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 import Curso from "@components/Curso.astro";
 import EstudianteSingleItem from "@components/estudiante/EstudianteSingleItem.astro";
 import ParaleloTabs from "@components/ParaleloTabs.astro";
+import { formatEspecialidadNombre, formatParalelosResumen } from "@lib/format";
 
 export async function getStaticPaths() {
   return ESPECIALIDADES.map((especialidad: IEspecialidad) => {
@@ -42,11 +43,14 @@ const teachers = DOCENTE_ESPECIALIDAD.find(
 );
 
 const { especialidad } = Astro.props;
+const nombreFormateado = formatEspecialidadNombre(especialidad.nombre);
+const paralelosResumen = formatParalelosResumen(teachers!.docentes);
+const paralelosDetalle = paralelosResumen ? ` en ${paralelosResumen}` : "";
 ---
 
 <BaseLayout
-  title={`Desfile - ${especialidad.nombre} | BTH San Julián`}
-  description={`Orden de ingreso y nómina de egresados de ${especialidad.nombre} (${especialidad.cantidadTitulados} titulados) - Módulo Tecnológico Productivo BTH San Julián.`}
+  title={`${nombreFormateado} - Orden de Desfile | BTH San Julián`}
+  description={`Orden de ingreso y nómina de ${especialidad.cantidadTitulados} egresados de ${nombreFormateado}${paralelosDetalle}, con docentes y unidades educativas — BTH San Julián.`}
 >
   <div class="container desfile-container">
     <h2 class="title">{especialidad.nombre}</h2>

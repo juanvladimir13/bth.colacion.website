@@ -14,6 +14,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 import Curso from "@components/Curso.astro";
 import EstudianteItem from "@components/estudiante/EstudianteItem.astro";
 import ParaleloTabs from "@components/ParaleloTabs.astro";
+import { formatEspecialidadNombre, formatParalelosResumen } from "@lib/format";
 
 export async function getStaticPaths() {
   return ESPECIALIDADES.map((especialidad: IEspecialidad) => {
@@ -34,6 +35,9 @@ const { especialidad } = Astro.props;
 const teachers = DOCENTE_ESPECIALIDAD.find(
   (esp: IDocenteEspecialidad) => esp.id === Number(id),
 );
+const nombreFormateado = formatEspecialidadNombre(especialidad.nombre);
+const paralelosResumen = formatParalelosResumen(teachers!.docentes);
+const paralelosDetalle = paralelosResumen ? ` en ${paralelosResumen}` : "";
 
 const getEstudiantesByDocenteId = (docenteId: number) => {
   return {
@@ -44,7 +48,11 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
 };
 ---
 
-<BaseLayout title={`Locutor - ${especialidad.nombre} | BTH San Julián`} noindex={true}>
+<BaseLayout
+  title={`Locutor - ${nombreFormateado} | BTH San Julián`}
+  description={`Panel de locutor de ${nombreFormateado}: seguimiento de ingreso y entrega de títulos para ${especialidad.cantidadTitulados} titulados${paralelosDetalle} — BTH San Julián.`}
+  noindex={true}
+>
   <div id="locutor-loading" class="container guard-loading">
     <p>Verificando permisos...</p>
   </div>

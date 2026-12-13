@@ -14,6 +14,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 import Curso from "@components/Curso.astro";
 import EstudianteControllerItem from "@components/estudiante/EstudianteControllerItem.astro";
 import ParaleloTabs from "@components/ParaleloTabs.astro";
+import { formatEspecialidadNombre, formatParalelosResumen } from "@lib/format";
 
 export async function getStaticPaths() {
   return ESPECIALIDADES.map((especialidad: IEspecialidad) => {
@@ -34,6 +35,10 @@ const { especialidad } = Astro.props;
 const teachers = DOCENTE_ESPECIALIDAD.find(
   (esp: IDocenteEspecialidad) => esp.id === Number(id),
 );
+const nombreFormateado = formatEspecialidadNombre(especialidad.nombre);
+const paralelosResumen = formatParalelosResumen(teachers!.docentes);
+const paralelosDetalle = paralelosResumen ? ` en ${paralelosResumen}` : "";
+
 const getEstudiantesByDocenteId = (docenteId: number) => {
   return {
     estudiantes: ESTUDIANTES.filter(
@@ -43,7 +48,11 @@ const getEstudiantesByDocenteId = (docenteId: number) => {
 };
 ---
 
-<BaseLayout title={`Control - ${especialidad.nombre} | BTH San Julián`} noindex={true}>
+<BaseLayout
+  title={`Control - ${nombreFormateado} | BTH San Julián`}
+  description={`Control de ingreso y asistencia en tiempo real para ${nombreFormateado}: ${especialidad.cantidadTitulados} titulados${paralelosDetalle} — BTH San Julián.`}
+  noindex={true}
+>
   <div id="control-loading" class="container guard-loading">
     <p>Verificando permisos...</p>
   </div>

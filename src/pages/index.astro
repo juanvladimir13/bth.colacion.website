@@ -1,9 +1,6 @@
 ---
-import DOCENTES from "@content/docentes.yml";
-
 import BaseLayout from "@layouts/BaseLayout.astro";
 import Programa from "@components/Programa.astro";
-import EspecialidadDocente from "@components/especialidad/EspecialidadDocente.astro";
 
 export const PROGRAMA_ESPECIAL: string[] = [
   "Ingreso del Director Distrital de San Julián y Directores de Unidades Educativas",
@@ -26,8 +23,8 @@ export const PROGRAMA_ESPECIAL: string[] = [
 ---
 
 <BaseLayout
-  title="Programa Especial y Plantel | BTH San Julián"
-  description="Orden del acto de entrega de títulos, plantel administrativo y plantel docente por especialidad del Módulo Tecnológico Productivo BTH San Julián."
+  title="Programa Especial - Acto de Colación | BTH San Julián"
+  description={`Programa oficial con los ${PROGRAMA_ESPECIAL.length} puntos del acto de colación y entrega de títulos a nivel Técnico Medio del Módulo Tecnológico Productivo BTH San Julián.`}
 >
   <div class="container">
     <h2>Módulo Tecnológico Productivo</h2>

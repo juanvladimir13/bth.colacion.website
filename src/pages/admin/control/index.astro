@@ -1,18 +1,29 @@
 ---
 import ESPECIALIDADES from "@content/carreras.yml";
+import type { IEspecialidad } from "@datatypes/datatypes";
 
 import BaseLayout from "@layouts/BaseLayout.astro";
 import Especialidades from "@components/especialidad/Especialidades.astro";
+
+const especialidades = ESPECIALIDADES as IEspecialidad[];
+const totalTitulados = especialidades.reduce(
+  (sum: number, esp: IEspecialidad) => sum + esp.cantidadTitulados,
+  0,
+);
 ---
 
-<BaseLayout title="Control de ingreso | BTH San Julián" noindex={true}>
+<BaseLayout
+  title="Control de Ingreso | BTH San Julián"
+  description={`Listado de las ${especialidades.length} especialidades (${totalTitulados} titulados) para el control de ingreso y asistencia en tiempo real — BTH San Julián.`}
+  noindex={true}
+>
   <div id="control-index-loading" class="container guard-loading">
     <p>Verificando permisos...</p>
   </div>
 
   <div id="control-index-content" class="container cards-page" hidden>
     <h2 class="title">Listado para control de ingreso</h2>
-    <Especialidades especialidades={ESPECIALIDADES} baseUrl="/admin/control" />
+    <Especialidades especialidades={especialidades} baseUrl="/admin/control" />
   </div>
 
   <script>

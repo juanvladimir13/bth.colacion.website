@@ -1,13 +1,23 @@
 ---
 import DOCENTES from "@content/docentes.yml";
+import type { IDocentes } from "@datatypes/datatypes";
 
 import BaseLayout from "@layouts/BaseLayout.astro";
 import EspecialidadDocente from "@components/especialidad/EspecialidadDocente.astro";
+
+const docentesPorEspecialidad = DOCENTES as IDocentes[];
+const totalEspecialidades = docentesPorEspecialidad.length;
+const totalDocentes = docentesPorEspecialidad.reduce(
+  (sum: number, item: IDocentes) =>
+    sum +
+    item.docentes.filter((entry: string) => !entry.trim().startsWith("<")).length,
+  0,
+);
 ---
 
 <BaseLayout
-  title="Programa Especial y Plantel | BTH San Julián"
-  description="Orden del acto de entrega de títulos, plantel administrativo y plantel docente por especialidad del Módulo Tecnológico Productivo BTH San Julián."
+  title="Plantel Administrativo y Docente | BTH San Julián"
+  description={`Conoce al plantel administrativo y a los ${totalDocentes} docentes y coordinadores de las ${totalEspecialidades} especialidades del Módulo Tecnológico Productivo BTH San Julián.`}
 >
   <div class="container">
     <div id="plantel" class="plantel-section">

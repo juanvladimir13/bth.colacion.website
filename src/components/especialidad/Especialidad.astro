@@ -1,5 +1,6 @@
 ---
 import type { IDocente, IEspecialidad } from "@datatypes/datatypes";
+import { formatEspecialidadNombre } from "@lib/format";
 
 interface Props {
   especialidad: IEspecialidad;
@@ -7,31 +8,6 @@ interface Props {
   baseUrl: string;
   docentes?: IDocente[];
 }
-
-const LOWERCASE_WORDS = new Set([
-  "y",
-  "e",
-  "de",
-  "del",
-  "en",
-  "la",
-  "las",
-  "el",
-  "los",
-]);
-
-const formatEspecialidadNombre = (raw: string): string =>
-  raw
-    .trim()
-    .split(/\s+/)
-    .map((word, idx) => {
-      const lower = word.toLocaleLowerCase("es");
-      if (idx > 0 && LOWERCASE_WORDS.has(lower)) {
-        return lower;
-      }
-      return lower.charAt(0).toLocaleUpperCase("es") + lower.slice(1);
-    })
-    .join(" ");
 
 const { especialidad, index, baseUrl, docentes = [] } = Astro.props;
 const { id, nombre, cantidadTitulados } = especialidad;
