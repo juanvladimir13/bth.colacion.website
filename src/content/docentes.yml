@@ -1,68 +1,66 @@
 - id: 1
   especialidad: "SISTEMAS INFORMÁTICOS"
   docentes:
-    - "Lic. Eleuteria Rocha León"
-    - "Lic. Maritza Huallpa Quispe"
-    - "Lic. Luis Edmundo Mamani Paredez"
-    - "Lic. Silvina Mayerlin Velasquez Gutierrez"
-    - "Ing. Juan Vladimir Ramirez Flores"
-    - "Lic. Juan Martinez Mamani"
+    - Lic. Maritza Huallpa Quispe
+    - Lic. Luis Edmundo Mamani Paredes
+    - Lic. Elías Belmonte Chauca
+    - Ing. Juan Vladimir Ramirez Flores
+    - Lic. Juan Martínez Mamani
     - "<strong>Coordinador</strong>"
-    - "Lic. Elias Belmonte Chauca"
-
+    - Lic. Silvina Mayerlin Velásquez G.
 - id: 2
   especialidad: "CONSTRUCCIÓN CIVIL"
   docentes:
-    - "Lic. Yolanda Flores Bejarano"
-    - "Tec. Alberth Mamani Gutierrez"
+    - Lic. Yolanda Flores Bejarano
+    - Ing. Robert Hayhua Arenas
     - "<strong>Coordinador</strong>"
     - "Lic. Richard Vasquez Pérez"
-
 - id: 3
   especialidad: "CONTADURÍA GENERAL"
   docentes:
-    - "Lic. Teófilo Gabriel Camiño Santos"
-    - "Lic. Luis Rimberto Yelma Cisneros"
-    - "Lic. Martha Colque Ali"
+    - Lic. Daniela Gladys Santiestevan
+    - Lic. Teófilo Gabriel Camiño Satos
+    - Lic. Miguel Ángel Méndez Aviz
     - "<strong>Coordinador</strong>"
-    - "Lic. Pablo Vargas Duran"
-
+    - Lic. Martha Colque Ali
 - id: 4
   especialidad: "ELECTRÓNICA"
   docentes:
-    - "Tec. Fanny Landivar Burgos"
-    - "Ing. Juan Marco Uño Cruz"
+    - Tec. Ruth Solemi Bravo Condori
+    - Lic. Luis Reynaldo Hurtado
+    - Ing. Guido Ariel Mollo Victorio
     - "<strong>Coordinador</strong>"
     - "Lic. Favio Esteban Suárez Pizarro"
 
 - id: 5
   especialidad: "GASTRONOMÍA"
   docentes:
-    - "Lic. Leonor Vaca Bellido"
-    - "Lic. Vianca Niyeli Gutierrez Reynaga"
-    - "Tec. Hernan Alvares Rodriguez"
-    - "Lic. Dorcas Villarpando Diaz"
-    - "Lic. Carla Patricia Palenque Cazón"
-    - "Lic. Esther Tarifa Tarifa"
+    - Lic. Norma Hinojosa Onofre
+    - Lic. Vianca Niyeli Gutiérrez Reynaga
+    - Lic. Leonor Vaca Bellido
+    - Lic. Arminda Albis Calizaya
+    - Lic. Esther Tarifa Tarifa
+    - Lic. Dorcas Villarpando Diaz
+    - Tec. Hernán Alvares Rodríguez
     - "<strong>Coordinador</strong>"
-    - "Lic. Arminda Albis Calizaya"
-
+    - Lic. Carla Patricia Palenque Cazón
 - id: 6
   especialidad: "MECÁNICA AUTOMOTRIZ"
   docentes:
-    - "Tec. Felipe Gonzales Condori"
-    - "Lic. Roly Callejas Rivera"
-    - "Lic. Wilber Calderón Vallejos"
-    - "Tec. Alexander Ramos Diaz"
-    - "Tec. Rider Ramirez Alfonzo"
+    - Lic. Roly Callejas Rivera
+    - Tec. Juan Daniel Chambi Juares
+    - Tec. Manuel Ugarte Ricaldez
+    - Tec. Rider Ramirez Alfonzo
+    - Tec. Juan Carlos Mercado Rodríguez
+    - Ing. Luis Fernando Rivera Cruz
     - "<strong>Coordinador</strong>"
     - "Lic. Ismael Zuna Condori"
-
 - id: 7
   especialidad: "TEXTILES Y CONFECCIONES"
   docentes:
-    - "Lic. Florinda Rodríguez Vargas"
-    - "Tec. Sulma Vallejos Higuera"
-    - "Lic. Evarista Diaz Vargas"
+    - Lic. Florinda Rodríguez Vargas
+    - Tec. Vicenta Ribera Vallejos
+    - Lic. Vidal Quecaña García
+    - Lic. Yolanda Callahuara Clemente
     - "<strong>Coordinador</strong>"
-    - "Lic. Vidal Quecaña Garcia"
+    - Lic. Evarista Diaz Vargas
