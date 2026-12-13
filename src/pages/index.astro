@@ -1,14 +1,33 @@
 ---
-import ESPECIALIDADES from "@content/carreras.yml";
-import UNIDADES_EDUCATIVAS from "@content/ues.yml";
-import type { IEspecialidad, IUnidadEducativa } from "@datatypes/datatypes";
+import DOCENTES from "@content/docentes.yml";
 
 import BaseLayout from "@layouts/BaseLayout.astro";
+import Programa from "@components/Programa.astro";
+import EspecialidadDocente from "@components/especialidad/EspecialidadDocente.astro";
+
+export const PROGRAMA_ESPECIAL: string[] = [
+"Ingreso del Director Distrital de San Julián y Directores de Unidades Educativas",
+"Ingreso de maestros del Módulo Tecnológico Productivo BTH San Julián",
+"Ingreso de los flamantes egresados por carrera y entrega de títulos a nivel Técnico Medio",
+"Ingreso y entrega del estandarte por parte del mejor estudiante de 6to año Coro Ortiz Abdiel Matías a la estudiante destacada de 5to año Cururo Balcázar Cecilia",
+"Himno al Estado Plurinacional de Bolivia",
+"Palabras de bienvenida por el MSc. Elías Rodríguez Delgado Director del Módulo Tecnológico Productivo San Julián",
+"Himno al departamento de Santa Cruz",
+"Palabras de circunstancia por el presidente de la Junta Distrital de padres de familia",
+"Himno a San Julián",
+"Palabras a cargo del Presidente del Concejo Municipal",
+"Entrega de reconocimientos y recuerdos a las autoridades e invitados por los coordinadores de carrera",
+"Palabras de despedida por el mejor estudiante de 6to año el estudiante Coro Ortiz Abdiel Matías de la carrera de Construcción Civil",
+"Palabras por el Honorable Alcalde Municipal de San Julián Dr. Carlos Vaca García",
+"Palabras por el Director Distrital de Educación de San Julián Lic. José Luis Gil Chávez",
+"Brindis de Honor",
+"Canción de despedida y desconcentración"
+];
 ---
 
 <BaseLayout
-  title="Acto de Colación | BTH San Julián"
-  description="Acto de colación y entrega de títulos a nivel Técnico Medio del Módulo Tecnológico Productivo BTH San Julián. Especialidades y unidades educativas participantes."
+  title="Programa Especial y Plantel | BTH San Julián"
+  description="Orden del acto de entrega de títulos, plantel administrativo y plantel docente por especialidad del Módulo Tecnológico Productivo BTH San Julián."
 >
   <div class="container">
     <h2>Módulo Tecnológico Productivo</h2>
@@ -18,46 +37,47 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     <div id="escudo-container">
       <img src="/img/escudo-bth.png" alt="Escudo BTH San Julián" width="150" />
     </div>
-
-    <h2 class="title">ESPECIALIDADES</h2>
-    <ul>
-      {
-        ESPECIALIDADES.map((especialidad: IEspecialidad, index: number) => (
-          <li
-            class:list={[
-              "especialidad-item",
-              { backgroundListSilver: (index + 1) % 2 == 0, backgroundListApple: (index + 1) % 2 != 0},
-            ]}
-          >
-            <span>{especialidad.nombre}</span>
-            <span>{especialidad.estudiantes}</span>
-            <img src="/img/people.svg" alt="people" height="24" />
-          </li>
-        ))
-      }
-    </ul>
-
-    <h2 class="title">UNIDADES EDUCATIVAS</h2>
-    <ul>
-      {
-        UNIDADES_EDUCATIVAS.map((ue: IUnidadEducativa, index: number) => (
-          <li
-          class:list={[
-              "especialidad-item",
-              { backgroundListSilver: (index + 1) % 2 == 0, backgroundListApple: (index + 1) % 2 != 0 },
-            ]}
-          >
-            <span>{ue.nombre}</span>
-            <span>{ue.estudiantes}</span>
-            <img src="/img/people.svg" alt="people" height="24" />
-          </li>
-        ))
-      }
-    </ul>
+    <h2 class="title programa-title">Programa Especial</h2>
+    <h3 class="programa-subtitle">Acto de entrega de títulos</h3>
+    <Programa programa={PROGRAMA_ESPECIAL} />
   </div>
 </BaseLayout>
 
 <style>
+  .programa-title {
+    margin: 0px;
+  }
+
+  .programa-subtitle {
+    text-align: center;
+    color: var(--apple-950);
+    font-size: var(--text-18);
+    font-weight: 300;
+    margin-bottom: 15px;
+  }
+
+  .plantel-section {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--silver-200);
+  }
+
+  .plantel-admin {
+    margin-bottom: 10px;
+    color: var(--apple-950);
+    font-weight: 300;
+  }
+
+  .plantel-admin > p {
+    font-size: var(--text-18);
+    padding-left: 15px;
+    margin-bottom: 0px;
+  }
+
+  .plantel-admin > h3 {
+    margin-bottom: 0px;
+  }
+
   h2,
   h3 {
     text-align: center;

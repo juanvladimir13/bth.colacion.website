@@ -2,25 +2,7 @@
 import DOCENTES from "@content/docentes.yml";
 
 import BaseLayout from "@layouts/BaseLayout.astro";
-import Programa from "@components/Programa.astro";
 import EspecialidadDocente from "@components/especialidad/EspecialidadDocente.astro";
-
-export const PROGRAMA_ESPECIAL: string[] = [
-  'Ingreso del Director Distrital de San Julián y Directores',
-  'Ingreso de maestros del Módulo Tecnológico Productivo BTH San Julián',
-  'Ingreso de los flamantes egresados por carrera y entrega de títulos a nivel Técnico Medio',
-  'Ingreso y entrega del estandarte a cargo de la estudiante Calderón Salazar Aneth Verónica a la estudiante destacada de Quinto Año Rivera Tarifa Tiana Nazaly',
-  'Himno al Estado Plurinacional de Bolivia',
-  'Palabras de bienvenida por el MSc. Elías Rodríguez Delgado Director del Módulo Tecnológico Productivo San Julián',
-  'Himno a Santa Cruz',
-  'Palabras a cargo del Presidente del Concejo Benito Vela Vargas',
-  'Himno a San Julián',
-  'Palabras de despedida a cargo de la estudiante Calderón Salazar Aneth',
-  'Palabras por el Honorable Alcalde Municipal de San Julián Lic. Wili Calderón Coca',
-  'Palabras por el Director Distrital de Educación de San Julián Lic. José Luis Gil Chávez',
-  'Brindis de Honor a cargo de la MSc. Viviana Mamani Laura',
-  'Canción de despedida y desconcentración'
-];
 ---
 
 <BaseLayout
@@ -28,17 +10,13 @@ export const PROGRAMA_ESPECIAL: string[] = [
   description="Orden del acto de entrega de títulos, plantel administrativo y plantel docente por especialidad del Módulo Tecnológico Productivo BTH San Julián."
 >
   <div class="container">
-    <h2 class="title programa-title">Programa Especial</h2>
-    <h3 class="programa-subtitle">Acto de entrega de títulos</h3>
-    <Programa programa={PROGRAMA_ESPECIAL} />
-
     <div id="plantel" class="plantel-section">
       <h2 class="title">Plantel Administrativo</h2>
       <section class="plantel-admin">
         <h3 class="subtitle">DIRECTOR</h3>
         <p>MSc. Elías Rodríguez Delgado</p>
         <h3 class="subtitle">SECRETARIA</h3>
-        <p>Sra. Yessica García García</p>
+        <p>Tec. Yilda Alejo Bolivar</p>
         <h3 class="subtitle">PORTERA</h3>
         <p>Sra. Mónica María Verbo Rodríguez</p>
         <h3 class="subtitle">SERENO</h3>
@@ -67,7 +45,6 @@ export const PROGRAMA_ESPECIAL: string[] = [
   .plantel-section {
     margin-top: 25px;
     padding-top: 20px;
-    border-top: 1px solid var(--silver-200);
   }
 
   .plantel-admin {
