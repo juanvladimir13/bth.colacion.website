@@ -5,34 +5,64 @@ interface Props {
   especialidad: IEspecialidad;
   index: number;
   baseUrl: string;
-  addBackground: boolean;
   docentes?: IDocente[];
 }
 
-const {
-  especialidad,
-  index,
-  baseUrl,
-  addBackground = false,
-  docentes = [],
-} = Astro.props;
+const { especialidad, index, baseUrl, docentes = [] } = Astro.props;
 const { id, nombre, cantidadTitulados } = especialidad;
 ---
 
-<article class:list={["carrera-item", { carreraBackground: addBackground }]}>
-  <a href={`${baseUrl}/${id}`} class="carrera-link">
-    <p class="carrera-nombre">
-      <span class="carrera-index">{index}</span> {nombre}
-    </p>
-    <p class="carrera-titulados">
-      <span>{cantidadTitulados}</span>
-      <img src="/img/birrete.svg" alt="" height="22" />
-    </p>
+<article class="carrera-item">
+  <a
+    href={`${baseUrl}/${id}`}
+    class="carrera-link"
+    aria-label={`Orden ${index}: ${nombre}, ${cantidadTitulados} titulados`}
+  >
+    <span class="carrera-index" aria-hidden="true">{index}</span>
+    <div class="carrera-info">
+      <h3 class="carrera-nombre">{nombre}</h3>
+      <p class="carrera-meta">
+        <svg
+          class="carrera-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          width="15"
+          height="15"
+          fill="currentColor"
+          viewBox="0 0 16 16"
+          aria-hidden="true"
+        >
+          <path
+            d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917zM8 8.46 1.758 5.965 8 3.052l6.242 2.913z"
+          ></path>
+          <path
+            d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466zm-.068 1.873.22-.748 3.496 1.311a.5.5 0 0 0 .352 0l3.496-1.311.22.748L8 12.46z"
+          ></path>
+        </svg>
+        <span>
+          <strong class="carrera-count">{cantidadTitulados}</strong> titulados
+        </span>
+      </p>
+    </div>
+    <svg
+      class="carrera-chevron"
+      xmlns="http://www.w3.org/2000/svg"
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
   </a>
   {
     docentes.length > 0 && (
       <div class="paralelos-row">
-        <span class="paralelos-label">Paralelos:</span>
+        <span class="paralelos-label">Paralelos</span>
         <nav class="paralelos-list" aria-label={`Paralelos de ${nombre}`}>
           {docentes.map((docente: IDocente) => (
             <a
@@ -52,33 +82,34 @@ const { id, nombre, cantidadTitulados } = especialidad;
 
 <style>
   .carrera-item {
-    border-radius: 8px;
+    border-radius: 12px;
     border: 1px solid var(--silver-200);
-    margin-bottom: 10px;
-    background-color: var(--silver-50);
+    background-color: var(--white);
+    box-shadow:
+      0 1px 3px rgba(6, 45, 19, 0.06),
+      0 1px 2px rgba(6, 45, 19, 0.03);
     overflow: hidden;
+    transition:
+      border-color 0.15s ease,
+      box-shadow 0.15s ease;
   }
 
-  .carreraBackground {
-    background-color: var(--apple-50);
+  .carrera-item:focus-within {
+    border-color: var(--apple-400);
   }
 
   .carrera-link {
-    min-height: 50px;
+    min-height: 62px;
     display: flex;
-    gap: 10px;
     align-items: center;
-    justify-content: space-between;
-    padding: 6px 10px;
+    gap: 12px;
+    padding: 12px 14px;
     color: var(--apple-950);
+    -webkit-tap-highlight-color: transparent;
     transition: background-color 0.15s ease;
   }
 
-  .carrera-link:hover {
-    background-color: var(--silver-100);
-  }
-
-  .carreraBackground .carrera-link:hover {
+  .carrera-link:active {
     background-color: var(--apple-100);
   }
 
@@ -87,87 +118,180 @@ const { id, nombre, cantidadTitulados } = especialidad;
     outline-offset: -2px;
   }
 
-  .carrera-nombre,
-  .carrera-titulados {
-    font-size: var(--text-base);
-    display: flex;
+  .carrera-index {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: var(--apple-100);
+    color: var(--apple-800);
+    font-size: var(--text-14);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    display: inline-flex;
     align-items: center;
-    gap: 3px;
-  }
-
-  .carrera-titulados {
+    justify-content: center;
     flex-shrink: 0;
   }
 
-  .carrera-index,
-  .carrera-titulados > span {
-    font-size: var(--text-22);
-    padding-left: 5px;
-    padding-right: 5px;
-    line-height: 0px;
+  .carrera-info {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .carrera-nombre {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--apple-950);
+    line-height: 1.25;
+    letter-spacing: 0.01em;
+  }
+
+  .carrera-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: var(--text-12);
+    color: var(--silver-800);
+    line-height: 1.2;
+  }
+
+  .carrera-icon {
+    color: var(--apple-700);
+    flex-shrink: 0;
+  }
+
+  .carrera-count {
+    font-weight: 500;
+    color: var(--apple-900);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .carrera-chevron {
+    color: var(--silver-500);
+    flex-shrink: 0;
+    transition:
+      transform 0.15s ease,
+      color 0.15s ease;
   }
 
   .paralelos-row {
     display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-    padding: 7px 10px;
-    border-top: 1px solid var(--silver-200);
-  }
-
-  .carreraBackground .paralelos-row {
-    border-top-color: var(--apple-200);
+    flex-direction: column;
+    gap: 7px;
+    padding: 10px 14px 12px;
+    background-color: var(--apple-50);
+    border-top: 1px solid var(--apple-100);
   }
 
   .paralelos-label {
-    font-size: var(--text-12);
-    color: var(--silver-800);
+    font-size: var(--text-10);
+    color: var(--apple-800);
     font-weight: 500;
-    flex-shrink: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    line-height: 1;
   }
 
   .paralelos-list {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 6px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
   }
 
   .paralelo-chip {
-    min-width: 32px;
-    height: 30px;
-    padding: 0 8px;
+    min-width: 0;
+    height: 38px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border-radius: 6px;
-    border: 1px solid var(--apple-300);
+    border-radius: 8px;
+    border: 1px solid var(--apple-200);
     background-color: var(--white);
     color: var(--apple-900);
-    font-size: var(--text-14);
-    font-weight: 500;
+    font-size: var(--text-base);
+    font-weight: 700;
     line-height: 1;
+    box-shadow: 0 1px 2px rgba(6, 45, 19, 0.05);
     -webkit-tap-highlight-color: transparent;
     transition:
       background-color 0.15s ease,
       border-color 0.15s ease,
-      color 0.15s ease;
-  }
-
-  .paralelo-chip:hover {
-    background-color: var(--apple-100);
-    border-color: var(--apple-500);
+      color 0.15s ease,
+      transform 0.1s ease;
   }
 
   .paralelo-chip:active {
     background-color: var(--apple-600);
     border-color: var(--apple-600);
     color: var(--white);
+    transform: scale(0.97);
   }
 
   .paralelo-chip:focus-visible {
     outline: 2px solid var(--apple-600);
     outline-offset: 1px;
+  }
+
+  @media (hover: hover) {
+    .carrera-item:hover {
+      border-color: var(--apple-300);
+      box-shadow: 0 4px 10px rgba(6, 45, 19, 0.08);
+    }
+
+    .carrera-link:hover {
+      background-color: var(--apple-50);
+    }
+
+    .carrera-link:hover .carrera-chevron {
+      color: var(--apple-700);
+      transform: translateX(2px);
+    }
+
+    .paralelo-chip:hover {
+      background-color: var(--apple-100);
+      border-color: var(--apple-500);
+      color: var(--apple-950);
+    }
+  }
+
+  @media screen and (max-width: 360px) {
+    .carrera-link {
+      gap: 10px;
+      padding: 11px 12px;
+    }
+
+    .carrera-index {
+      width: 30px;
+      height: 30px;
+    }
+
+    .carrera-nombre {
+      font-size: var(--text-14);
+    }
+
+    .paralelos-row {
+      padding: 9px 12px 11px;
+    }
+
+    .paralelos-list {
+      gap: 6px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .carrera-item,
+    .carrera-link,
+    .carrera-chevron,
+    .paralelo-chip {
+      transition: none;
+    }
+
+    .carrera-link:hover .carrera-chevron,
+    .paralelo-chip:active {
+      transform: none;
+    }
   }
 </style>

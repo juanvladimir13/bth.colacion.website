@@ -1,8 +1,15 @@
 ---
 import ESPECIALIDADES from "@content/carreras.yml";
+import type { IEspecialidad } from "@datatypes/datatypes";
 
 import BaseLayout from "@layouts/BaseLayout.astro";
-import Especialidad from "@components/especialidad/Especialidades.astro";
+import Especialidades from "@components/especialidad/Especialidades.astro";
+
+const especialidades = ESPECIALIDADES as IEspecialidad[];
+const totalTitulados = especialidades.reduce(
+  (sum: number, esp: IEspecialidad) => sum + esp.cantidadTitulados,
+  0,
+);
 ---
 
 <BaseLayout
@@ -10,13 +17,25 @@ import Especialidad from "@components/especialidad/Especialidades.astro";
   description="Orden de ingreso por especialidad para el acto de entrega de títulos a nivel Técnico Medio del Módulo Tecnológico Productivo BTH San Julián."
 >
   <div class="container">
-    <h2 class="title">Acto de entrega de títulos</h2>
-    <p class="subtitle">Orden de ingreso</p>
-    <Especialidad especialidades={ESPECIALIDADES} baseUrl="/desfile" />
+    <div class="desfile-header">
+      <h2 class="title">Acto de entrega de títulos</h2>
+      <p class="subtitle">Orden de ingreso</p>
+      <p class="desfile-summary">
+        {especialidades.length} especialidades · {totalTitulados} titulados
+      </p>
+    </div>
+    <Especialidades especialidades={especialidades} baseUrl="/desfile" />
   </div>
 </BaseLayout>
 
 <style>
+  .desfile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
   h2 {
     margin: 0px;
   }
@@ -24,9 +43,19 @@ import Especialidad from "@components/especialidad/Especialidades.astro";
   .subtitle {
     text-align: center;
     color: var(--apple-950);
-    text-align: center;
     font-size: var(--text-18);
     font-weight: 300;
-    margin-bottom: 15px;
+    margin-bottom: 8px;
+  }
+
+  .desfile-summary {
+    font-size: var(--text-12);
+    font-weight: 500;
+    color: var(--apple-800);
+    background-color: var(--apple-100);
+    border: 1px solid var(--apple-200);
+    border-radius: 999px;
+    padding: 4px 12px;
+    line-height: 1.2;
   }
 </style>

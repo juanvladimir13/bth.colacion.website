@@ -22,14 +22,23 @@ const docentesPorEspecialidad = new Map<number, IDocente[]>(
 );
 ---
 
-{
-  especialidades.map((especialidad: IEspecialidad, index: number) => (
-    <Especialidad
-      especialidad={especialidad}
-      index={index + 1}
-      baseUrl={baseUrl}
-      addBackground={(index + 1) % 2 == 0}
-      docentes={docentesPorEspecialidad.get(especialidad.id) ?? []}
-    />
-  ))
-}
+<div class="especialidades-list">
+  {
+    especialidades.map((especialidad: IEspecialidad, index: number) => (
+      <Especialidad
+        especialidad={especialidad}
+        index={index + 1}
+        baseUrl={baseUrl}
+        docentes={docentesPorEspecialidad.get(especialidad.id) ?? []}
+      />
+    ))
+  }
+</div>
+
+<style>
+  .especialidades-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+</style>
